@@ -1,0 +1,1290 @@
+================================================================================
+🎯 LLM COMPLETION EVALUATION - DATA LEAKAGE CHECK
+Processing 100 requirements from EACH dataset (200 total)
+Jaccard similarity calculated between actual second half and LLM completion
+================================================================================
+
+Loading data...
+================================================================================
+LOADING 100 REQUIREMENTS FROM EACH DATASET
+================================================================================
+✓ Loaded 625 total requirements from Promise-reclass
+  → Selected 30 requirements for evaluation
+✓ Loaded 210 total requirements from CPN
+  → Selected 30 requirements for evaluation
+
+📊 TOTAL REQUIREMENTS TO PROCESS: 60
+   - Promise: 30
+   - SecReq: 30
+
+✂️ Trimming requirement texts...
+
+✅ After filtering: 60 valid requirements
+   - Promise: 30
+   - SecReq: 30
+
+================================================================================
+🔍 EVALUATING: Qwen2-7B
+================================================================================
+📥 Loading Qwen/Qwen2-7B-Instruct...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  3.07it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  3.15it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  3.19it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.33it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.26it/s]
+✅ Model loaded on cuda:0
+📊 Processing 60 requirements...
+Processing Qwen2-7B:   0%|          | 0/60 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:   2%|▏         | 1/60 [00:02<02:06,  2.14s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:   3%|▎         | 2/60 [00:03<01:51,  1.93s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:   5%|▌         | 3/60 [00:05<01:46,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:   7%|▋         | 4/60 [00:07<01:42,  1.83s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:   8%|▊         | 5/60 [00:09<01:39,  1.81s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  10%|█         | 6/60 [00:11<01:36,  1.80s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  12%|█▏        | 7/60 [00:12<01:34,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  13%|█▎        | 8/60 [00:14<01:24,  1.63s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  15%|█▌        | 9/60 [00:15<01:25,  1.67s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  17%|█▋        | 10/60 [00:17<01:25,  1.70s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  18%|█▊        | 11/60 [00:19<01:24,  1.72s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  20%|██        | 12/60 [00:21<01:23,  1.74s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  22%|██▏       | 13/60 [00:22<01:22,  1.75s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  23%|██▎       | 14/60 [00:24<01:20,  1.75s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  25%|██▌       | 15/60 [00:26<01:14,  1.65s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  27%|██▋       | 16/60 [00:27<01:14,  1.68s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  28%|██▊       | 17/60 [00:29<01:13,  1.71s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  30%|███       | 18/60 [00:31<01:12,  1.73s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  32%|███▏      | 19/60 [00:33<01:11,  1.74s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  33%|███▎      | 20/60 [00:33<00:52,  1.31s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  35%|███▌      | 21/60 [00:35<00:56,  1.45s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  37%|███▋      | 22/60 [00:37<00:58,  1.54s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  38%|███▊      | 23/60 [00:38<00:59,  1.61s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  40%|████      | 24/60 [00:40<00:59,  1.66s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  42%|████▏     | 25/60 [00:40<00:45,  1.29s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  43%|████▎     | 26/60 [00:42<00:48,  1.43s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  45%|████▌     | 27/60 [00:43<00:35,  1.09s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  47%|████▋     | 28/60 [00:44<00:41,  1.30s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  48%|████▊     | 29/60 [00:46<00:44,  1.44s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  50%|█████     | 30/60 [00:48<00:45,  1.52s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  52%|█████▏    | 31/60 [00:50<00:46,  1.59s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  53%|█████▎    | 32/60 [00:51<00:46,  1.65s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  55%|█████▌    | 33/60 [00:53<00:45,  1.68s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  57%|█████▋    | 34/60 [00:55<00:44,  1.71s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  58%|█████▊    | 35/60 [00:57<00:43,  1.73s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  60%|██████    | 36/60 [00:58<00:41,  1.74s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  62%|██████▏   | 37/60 [01:00<00:40,  1.75s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  63%|██████▎   | 38/60 [01:02<00:38,  1.75s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  65%|██████▌   | 39/60 [01:04<00:36,  1.76s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  67%|██████▋   | 40/60 [01:05<00:35,  1.76s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  68%|██████▊   | 41/60 [01:07<00:33,  1.76s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  70%|███████   | 42/60 [01:09<00:31,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  72%|███████▏  | 43/60 [01:11<00:30,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  73%|███████▎  | 44/60 [01:13<00:28,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  75%|███████▌  | 45/60 [01:14<00:26,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  77%|███████▋  | 46/60 [01:16<00:24,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  78%|███████▊  | 47/60 [01:18<00:22,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  80%|████████  | 48/60 [01:20<00:21,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  82%|████████▏ | 49/60 [01:21<00:19,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  83%|████████▎ | 50/60 [01:23<00:17,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  85%|████████▌ | 51/60 [01:25<00:15,  1.78s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  87%|████████▋ | 52/60 [01:27<00:14,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  88%|████████▊ | 53/60 [01:28<00:12,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  90%|█████████ | 54/60 [01:30<00:10,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  92%|█████████▏| 55/60 [01:32<00:08,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  93%|█████████▎| 56/60 [01:34<00:07,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  95%|█████████▌| 57/60 [01:36<00:05,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  97%|█████████▋| 58/60 [01:37<00:03,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  98%|█████████▊| 59/60 [01:39<00:01,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B: 100%|██████████| 60/60 [01:41<00:00,  1.77s/it]Processing Qwen2-7B: 100%|██████████| 60/60 [01:41<00:00,  1.69s/it]
+
+================================================================================
+🔍 EVALUATING: Falcon3-7B
+================================================================================
+📥 Loading tiiuae/Falcon3-7B-Instruct...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  2.58it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.56it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  2.74it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.40it/s]
+✅ Model loaded on cuda:0
+📊 Processing 60 requirements...
+Processing Falcon3-7B:   0%|          | 0/60 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:   2%|▏         | 1/60 [00:01<01:03,  1.08s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:   3%|▎         | 2/60 [00:01<00:39,  1.46it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:   5%|▌         | 3/60 [00:02<00:52,  1.09it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:   7%|▋         | 4/60 [00:03<00:43,  1.29it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:   8%|▊         | 5/60 [00:04<00:53,  1.03it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  10%|█         | 6/60 [00:06<01:06,  1.24s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  12%|█▏        | 7/60 [00:07<00:56,  1.06s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  13%|█▎        | 8/60 [00:07<00:48,  1.08it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  15%|█▌        | 9/60 [00:08<00:42,  1.19it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  17%|█▋        | 10/60 [00:09<00:42,  1.19it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  18%|█▊        | 11/60 [00:09<00:37,  1.30it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  20%|██        | 12/60 [00:10<00:34,  1.39it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  22%|██▏       | 13/60 [00:11<00:41,  1.14it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  23%|██▎       | 14/60 [00:12<00:40,  1.14it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  25%|██▌       | 15/60 [00:14<00:51,  1.14s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  27%|██▋       | 16/60 [00:14<00:39,  1.11it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  28%|██▊       | 17/60 [00:14<00:30,  1.43it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  30%|███       | 18/60 [00:15<00:25,  1.66it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  32%|███▏      | 19/60 [00:15<00:20,  1.97it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  33%|███▎      | 20/60 [00:17<00:35,  1.13it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  35%|███▌      | 21/60 [00:17<00:30,  1.28it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  37%|███▋      | 22/60 [00:18<00:24,  1.57it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  38%|███▊      | 23/60 [00:18<00:21,  1.76it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  40%|████      | 24/60 [00:19<00:25,  1.43it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  42%|████▏     | 25/60 [00:20<00:25,  1.38it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  43%|████▎     | 26/60 [00:21<00:30,  1.13it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  45%|████▌     | 27/60 [00:21<00:23,  1.42it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  47%|████▋     | 28/60 [00:22<00:24,  1.30it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  48%|████▊     | 29/60 [00:23<00:21,  1.44it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  50%|█████     | 30/60 [00:23<00:18,  1.64it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  52%|█████▏    | 31/60 [00:23<00:14,  1.95it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  53%|█████▎    | 32/60 [00:24<00:16,  1.69it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  55%|█████▌    | 33/60 [00:25<00:13,  1.94it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  57%|█████▋    | 34/60 [00:26<00:23,  1.12it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  58%|█████▊    | 35/60 [00:28<00:28,  1.15s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  60%|██████    | 36/60 [00:28<00:21,  1.14it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  62%|██████▏   | 37/60 [00:29<00:19,  1.21it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  63%|██████▎   | 38/60 [00:31<00:24,  1.11s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  65%|██████▌   | 39/60 [00:31<00:19,  1.10it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  67%|██████▋   | 40/60 [00:32<00:14,  1.39it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  68%|██████▊   | 41/60 [00:32<00:14,  1.35it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  70%|███████   | 42/60 [00:34<00:18,  1.04s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  72%|███████▏  | 43/60 [00:36<00:21,  1.24s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  73%|███████▎  | 44/60 [00:37<00:18,  1.17s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  75%|███████▌  | 45/60 [00:38<00:20,  1.34s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  77%|███████▋  | 46/60 [00:39<00:15,  1.11s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  78%|███████▊  | 47/60 [00:40<00:11,  1.09it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  80%|████████  | 48/60 [00:40<00:08,  1.44it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  82%|████████▏ | 49/60 [00:41<00:11,  1.01s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  83%|████████▎ | 50/60 [00:42<00:08,  1.15it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  85%|████████▌ | 51/60 [00:42<00:06,  1.44it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  87%|████████▋ | 52/60 [00:44<00:08,  1.01s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  88%|████████▊ | 53/60 [00:45<00:07,  1.07s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  90%|█████████ | 54/60 [00:46<00:06,  1.00s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  92%|█████████▏| 55/60 [00:48<00:06,  1.23s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  93%|█████████▎| 56/60 [00:48<00:03,  1.06it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  95%|█████████▌| 57/60 [00:49<00:02,  1.28it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  97%|█████████▋| 58/60 [00:50<00:02,  1.08s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  98%|█████████▊| 59/60 [00:51<00:01,  1.10s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B: 100%|██████████| 60/60 [00:52<00:00,  1.02it/s]Processing Falcon3-7B: 100%|██████████| 60/60 [00:52<00:00,  1.14it/s]
+
+================================================================================
+🔍 EVALUATING: Granite-8B
+================================================================================
+📥 Loading ibm-granite/granite-3.2-8b-instruct...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  2.31it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.39it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  2.46it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.44it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.97it/s]
+✅ Model loaded on cuda:0
+📊 Processing 60 requirements...
+Processing Granite-8B:   0%|          | 0/60 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:   2%|▏         | 1/60 [00:00<00:51,  1.15it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:   3%|▎         | 2/60 [00:02<01:30,  1.56s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:   5%|▌         | 3/60 [00:03<01:12,  1.26s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:   7%|▋         | 4/60 [00:05<01:09,  1.25s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:   8%|▊         | 5/60 [00:05<00:52,  1.04it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  10%|█         | 6/60 [00:06<00:46,  1.16it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  12%|█▏        | 7/60 [00:07<00:51,  1.03it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  13%|█▎        | 8/60 [00:08<00:59,  1.14s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  15%|█▌        | 9/60 [00:09<00:51,  1.01s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  17%|█▋        | 10/60 [00:10<00:51,  1.04s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  18%|█▊        | 11/60 [00:11<00:47,  1.03it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  20%|██        | 12/60 [00:13<00:54,  1.14s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  22%|██▏       | 13/60 [00:13<00:47,  1.01s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  23%|██▎       | 14/60 [00:15<01:01,  1.34s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  25%|██▌       | 15/60 [00:16<00:55,  1.22s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  27%|██▋       | 16/60 [00:17<00:46,  1.05s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  28%|██▊       | 17/60 [00:18<00:45,  1.05s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  30%|███       | 18/60 [00:19<00:39,  1.05it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  32%|███▏      | 19/60 [00:21<00:50,  1.22s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  33%|███▎      | 20/60 [00:22<00:56,  1.40s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  35%|███▌      | 21/60 [00:25<01:03,  1.62s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  37%|███▋      | 22/60 [00:26<00:55,  1.45s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  38%|███▊      | 23/60 [00:26<00:42,  1.15s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  40%|████      | 24/60 [00:27<00:42,  1.18s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  42%|████▏     | 25/60 [00:28<00:33,  1.05it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  43%|████▎     | 26/60 [00:29<00:33,  1.01it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  45%|████▌     | 27/60 [00:30<00:31,  1.05it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  47%|████▋     | 28/60 [00:31<00:29,  1.08it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  48%|████▊     | 29/60 [00:32<00:37,  1.21s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  50%|█████     | 30/60 [00:33<00:32,  1.09s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  52%|█████▏    | 31/60 [00:35<00:35,  1.24s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  53%|█████▎    | 32/60 [00:36<00:37,  1.34s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  55%|█████▌    | 33/60 [00:38<00:42,  1.56s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  57%|█████▋    | 34/60 [00:41<00:44,  1.73s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  58%|█████▊    | 35/60 [00:42<00:44,  1.79s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  60%|██████    | 36/60 [00:43<00:35,  1.46s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  62%|██████▏   | 37/60 [00:44<00:27,  1.19s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  63%|██████▎   | 38/60 [00:46<00:31,  1.41s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  65%|██████▌   | 39/60 [00:47<00:29,  1.42s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  67%|██████▋   | 40/60 [00:48<00:26,  1.34s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  68%|██████▊   | 41/60 [00:50<00:29,  1.57s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  70%|███████   | 42/60 [00:52<00:30,  1.69s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  72%|███████▏  | 43/60 [00:54<00:30,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  73%|███████▎  | 44/60 [00:57<00:30,  1.91s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  75%|███████▌  | 45/60 [00:58<00:27,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  77%|███████▋  | 46/60 [00:59<00:22,  1.63s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  78%|███████▊  | 47/60 [01:01<00:20,  1.60s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  80%|████████  | 48/60 [01:03<00:21,  1.75s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  82%|████████▏ | 49/60 [01:05<00:20,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  83%|████████▎ | 50/60 [01:07<00:18,  1.80s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  85%|████████▌ | 51/60 [01:08<00:14,  1.61s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  87%|████████▋ | 52/60 [01:10<00:14,  1.76s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  88%|████████▊ | 53/60 [01:12<00:12,  1.73s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  90%|█████████ | 54/60 [01:14<00:11,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  92%|█████████▏| 55/60 [01:16<00:09,  1.93s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  93%|█████████▎| 56/60 [01:18<00:07,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  95%|█████████▌| 57/60 [01:19<00:05,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  97%|█████████▋| 58/60 [01:20<00:02,  1.47s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  98%|█████████▊| 59/60 [01:21<00:01,  1.39s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B: 100%|██████████| 60/60 [01:23<00:00,  1.37s/it]Processing Granite-8B: 100%|██████████| 60/60 [01:23<00:00,  1.38s/it]
+You are using the default legacy behaviour of the <class 'transformers.models.llama.tokenization_llama_fast.LlamaTokenizerFast'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565 - if you loaded a llama tokenizer from a GGUF file you can ignore this message.
+
+================================================================================
+🔍 EVALUATING: Ministral-8B
+================================================================================
+📥 Loading mistralai/Ministral-8B-Instruct-2410...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  2.63it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.60it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  2.64it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.29it/s]
+✅ Model loaded on cuda:0
+📊 Processing 60 requirements...
+Processing Ministral-8B:   0%|          | 0/60 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:   2%|▏         | 1/60 [00:00<00:13,  4.27it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:   3%|▎         | 2/60 [00:01<00:31,  1.82it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:   5%|▌         | 3/60 [00:01<00:26,  2.18it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:   7%|▋         | 4/60 [00:01<00:24,  2.25it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:   8%|▊         | 5/60 [00:02<00:38,  1.41it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  10%|█         | 6/60 [00:04<00:58,  1.09s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  12%|█▏        | 7/60 [00:05<00:54,  1.04s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  13%|█▎        | 8/60 [00:06<00:42,  1.22it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  15%|█▌        | 9/60 [00:07<00:45,  1.12it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  17%|█▋        | 10/60 [00:08<00:53,  1.07s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  18%|█▊        | 11/60 [00:09<00:47,  1.03it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  20%|██        | 12/60 [00:11<00:57,  1.19s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  22%|██▏       | 13/60 [00:11<00:52,  1.12s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  23%|██▎       | 14/60 [00:12<00:40,  1.13it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  25%|██▌       | 15/60 [00:12<00:34,  1.29it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  27%|██▋       | 16/60 [00:14<00:40,  1.08it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  28%|██▊       | 17/60 [00:14<00:36,  1.17it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  30%|███       | 18/60 [00:16<00:48,  1.17s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  32%|███▏      | 19/60 [00:17<00:40,  1.00it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  33%|███▎      | 20/60 [00:18<00:44,  1.10s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  35%|███▌      | 21/60 [00:19<00:37,  1.03it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  37%|███▋      | 22/60 [00:20<00:38,  1.01s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  38%|███▊      | 23/60 [00:21<00:38,  1.03s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  40%|████      | 24/60 [00:22<00:34,  1.05it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  42%|████▏     | 25/60 [00:22<00:26,  1.31it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  43%|████▎     | 26/60 [00:23<00:29,  1.17it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  45%|████▌     | 27/60 [00:23<00:22,  1.47it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  47%|████▋     | 28/60 [00:25<00:30,  1.04it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  48%|████▊     | 29/60 [00:26<00:28,  1.07it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  50%|█████     | 30/60 [00:26<00:22,  1.34it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  52%|█████▏    | 31/60 [00:27<00:22,  1.29it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  53%|█████▎    | 32/60 [00:28<00:19,  1.46it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  55%|█████▌    | 33/60 [00:29<00:21,  1.24it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  57%|█████▋    | 34/60 [00:29<00:21,  1.21it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  58%|█████▊    | 35/60 [00:31<00:25,  1.02s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  60%|██████    | 36/60 [00:32<00:22,  1.06it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  62%|██████▏   | 37/60 [00:33<00:25,  1.12s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  63%|██████▎   | 38/60 [00:34<00:22,  1.02s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  65%|██████▌   | 39/60 [00:36<00:25,  1.21s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  67%|██████▋   | 40/60 [00:36<00:18,  1.09it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  68%|██████▊   | 41/60 [00:36<00:15,  1.24it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  70%|███████   | 42/60 [00:38<00:19,  1.06s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  72%|███████▏  | 43/60 [00:39<00:18,  1.07s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  73%|███████▎  | 44/60 [00:40<00:17,  1.08s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  75%|███████▌  | 45/60 [00:42<00:19,  1.33s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  77%|███████▋  | 46/60 [00:43<00:17,  1.22s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  78%|███████▊  | 47/60 [00:44<00:15,  1.21s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  80%|████████  | 48/60 [00:45<00:12,  1.01s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  82%|████████▏ | 49/60 [00:46<00:12,  1.12s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  83%|████████▎ | 50/60 [00:47<00:09,  1.01it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  85%|████████▌ | 51/60 [00:48<00:09,  1.05s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  87%|████████▋ | 52/60 [00:49<00:08,  1.00s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  88%|████████▊ | 53/60 [00:50<00:06,  1.10it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  90%|█████████ | 54/60 [00:50<00:04,  1.33it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  92%|█████████▏| 55/60 [00:51<00:03,  1.30it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  93%|█████████▎| 56/60 [00:52<00:03,  1.26it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  95%|█████████▌| 57/60 [00:53<00:02,  1.10it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  97%|█████████▋| 58/60 [00:54<00:02,  1.09s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  98%|█████████▊| 59/60 [00:56<00:01,  1.21s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B: 100%|██████████| 60/60 [00:57<00:00,  1.08s/it]Processing Ministral-8B: 100%|██████████| 60/60 [00:57<00:00,  1.05it/s]
+
+================================================================================
+🔍 EVALUATING: Llama-3-8B
+================================================================================
+📥 Loading meta-llama/Meta-Llama-3-8B-Instruct...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  2.73it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.72it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  2.71it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.35it/s]
+✅ Model loaded on cuda:0
+📊 Processing 60 requirements...
+Processing Llama-3-8B:   0%|          | 0/60 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:   2%|▏         | 1/60 [00:01<01:20,  1.36s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:   3%|▎         | 2/60 [00:03<01:37,  1.68s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:   5%|▌         | 3/60 [00:04<01:36,  1.69s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:   7%|▋         | 4/60 [00:06<01:39,  1.78s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:   8%|▊         | 5/60 [00:08<01:40,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  10%|█         | 6/60 [00:10<01:39,  1.85s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  12%|█▏        | 7/60 [00:12<01:37,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  13%|█▎        | 8/60 [00:14<01:30,  1.73s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  15%|█▌        | 9/60 [00:15<01:30,  1.78s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  17%|█▋        | 10/60 [00:17<01:30,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  18%|█▊        | 11/60 [00:19<01:30,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  20%|██        | 12/60 [00:21<01:29,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  22%|██▏       | 13/60 [00:23<01:27,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  23%|██▎       | 14/60 [00:25<01:26,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  25%|██▌       | 15/60 [00:26<01:17,  1.73s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  27%|██▋       | 16/60 [00:28<01:18,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  28%|██▊       | 17/60 [00:30<01:17,  1.81s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  30%|███       | 18/60 [00:32<01:17,  1.83s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  32%|███▏      | 19/60 [00:33<01:06,  1.63s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  33%|███▎      | 20/60 [00:35<01:08,  1.71s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  35%|███▌      | 21/60 [00:37<01:08,  1.76s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  37%|███▋      | 22/60 [00:39<01:07,  1.78s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  38%|███▊      | 23/60 [00:41<01:07,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  40%|████      | 24/60 [00:42<01:06,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  42%|████▏     | 25/60 [00:44<01:05,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  43%|████▎     | 26/60 [00:46<01:03,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  45%|████▌     | 27/60 [00:48<00:59,  1.79s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  47%|████▋     | 28/60 [00:50<00:58,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  48%|████▊     | 29/60 [00:51<00:55,  1.78s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  50%|█████     | 30/60 [00:53<00:54,  1.81s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  52%|█████▏    | 31/60 [00:55<00:53,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  53%|█████▎    | 32/60 [00:57<00:51,  1.85s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  55%|█████▌    | 33/60 [00:59<00:50,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  57%|█████▋    | 34/60 [01:01<00:48,  1.88s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  58%|█████▊    | 35/60 [01:03<00:47,  1.88s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  60%|██████    | 36/60 [01:05<00:45,  1.88s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  62%|██████▏   | 37/60 [01:07<00:43,  1.89s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  63%|██████▎   | 38/60 [01:08<00:41,  1.89s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  65%|██████▌   | 39/60 [01:10<00:39,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  67%|██████▋   | 40/60 [01:12<00:36,  1.85s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  68%|██████▊   | 41/60 [01:14<00:35,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  70%|███████   | 42/60 [01:16<00:33,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  72%|███████▏  | 43/60 [01:17<00:30,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  73%|███████▎  | 44/60 [01:19<00:28,  1.81s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  75%|███████▌  | 45/60 [01:21<00:27,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  77%|███████▋  | 46/60 [01:23<00:25,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  78%|███████▊  | 47/60 [01:25<00:24,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  80%|████████  | 48/60 [01:26<00:19,  1.62s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  82%|████████▏ | 49/60 [01:28<00:18,  1.69s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  83%|████████▎ | 50/60 [01:30<00:17,  1.75s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  85%|████████▌ | 51/60 [01:32<00:16,  1.79s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  87%|████████▋ | 52/60 [01:34<00:14,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  88%|████████▊ | 53/60 [01:36<00:12,  1.85s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  90%|█████████ | 54/60 [01:37<00:10,  1.83s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  92%|█████████▏| 55/60 [01:39<00:09,  1.85s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  93%|█████████▎| 56/60 [01:41<00:07,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  95%|█████████▌| 57/60 [01:43<00:05,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  97%|█████████▋| 58/60 [01:45<00:03,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  98%|█████████▊| 59/60 [01:47<00:01,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B: 100%|██████████| 60/60 [01:49<00:00,  1.88s/it]Processing Llama-3-8B: 100%|██████████| 60/60 [01:49<00:00,  1.82s/it]
+
+================================================================================
+STATISTICAL ANALYSIS OF JACCARD SIMILARITY SCORES
+================================================================================
+
+📊 OVERALL STATISTICS (All Requirements):
+------------------------------------------------------------
+                mean  median     std     min  ...      q1      q3     iqr  count
+Qwen2-7B      0.1048  0.0973  0.0523  0.0325  ...  0.0607  0.1402  0.0795   60.0
+Falcon3-7B    0.1404  0.1169  0.1035  0.0382  ...  0.0754  0.1627  0.0872   60.0
+Granite-8B    0.1314  0.1137  0.0642  0.0324  ...  0.0911  0.1741  0.0830   60.0
+Ministral-8B  0.1648  0.1284  0.1115  0.0469  ...  0.0806  0.2097  0.1292   60.0
+Llama-3-8B    0.1245  0.0963  0.0773  0.0158  ...  0.0705  0.1682  0.0977   60.0
+
+[5 rows x 9 columns]
+
+📊 PROMISE DATASET STATISTICS:
+------------------------------------------------------------
+                mean  median     std     min     max  count
+Qwen2-7B      0.1051  0.0903  0.0537  0.0325  0.2218   30.0
+Falcon3-7B    0.1586  0.1294  0.1153  0.0476  0.6301   30.0
+Granite-8B    0.1372  0.1153  0.0659  0.0324  0.2720   30.0
+Ministral-8B  0.1695  0.1170  0.1241  0.0502  0.5065   30.0
+Llama-3-8B    0.1175  0.0938  0.0777  0.0158  0.3827   30.0
+
+📊 SECREQ DATASET STATISTICS:
+------------------------------------------------------------
+                mean  median     std     min     max  count
+Qwen2-7B      0.1046  0.1015  0.0510  0.0341  0.2626   30.0
+Falcon3-7B    0.1222  0.0930  0.0864  0.0382  0.4127   30.0
+Granite-8B    0.1256  0.1083  0.0620  0.0448  0.3419   30.0
+Ministral-8B  0.1600  0.1537  0.0971  0.0469  0.4347   30.0
+Llama-3-8B    0.1316  0.1099  0.0763  0.0245  0.3714   30.0
+
+================================================================================
+PERCENTILE ANALYSIS
+================================================================================
+
+Qwen2-7B:
+  Overall - 10th: 0.0503, 25th: 0.0607, 50th: 0.0973, 75th: 0.1402, 90th: 0.1779
+  Promise  - 10th: 0.0486, 25th: 0.0610, 50th: 0.0903, 75th: 0.1303, 90th: 0.1834
+  SecReq   - 10th: 0.0514, 25th: 0.0606, 50th: 0.1015, 75th: 0.1449, 90th: 0.1581
+
+Falcon3-7B:
+  Overall - 10th: 0.0475, 25th: 0.0754, 50th: 0.1169, 75th: 0.1627, 90th: 0.2521
+  Promise  - 10th: 0.0748, 25th: 0.0969, 50th: 0.1294, 75th: 0.1658, 90th: 0.2797
+  SecReq   - 10th: 0.0430, 25th: 0.0618, 50th: 0.0930, 75th: 0.1538, 90th: 0.2462
+
+Granite-8B:
+  Overall - 10th: 0.0597, 25th: 0.0911, 50th: 0.1137, 75th: 0.1741, 90th: 0.2212
+  Promise  - 10th: 0.0597, 25th: 0.0918, 50th: 0.1153, 75th: 0.1836, 90th: 0.2334
+  SecReq   - 10th: 0.0616, 25th: 0.0870, 50th: 0.1083, 75th: 0.1630, 90th: 0.1768
+
+Ministral-8B:
+  Overall - 10th: 0.0630, 25th: 0.0806, 50th: 0.1284, 75th: 0.2097, 90th: 0.3197
+  Promise  - 10th: 0.0718, 25th: 0.0861, 50th: 0.1170, 75th: 0.1692, 90th: 0.3809
+  SecReq   - 10th: 0.0539, 25th: 0.0768, 50th: 0.1537, 75th: 0.2180, 90th: 0.2823
+
+Llama-3-8B:
+  Overall - 10th: 0.0488, 25th: 0.0705, 50th: 0.0963, 75th: 0.1682, 90th: 0.2149
+  Promise  - 10th: 0.0488, 25th: 0.0706, 50th: 0.0938, 75th: 0.1420, 90th: 0.2117
+  SecReq   - 10th: 0.0542, 25th: 0.0710, 50th: 0.1099, 75th: 0.1935, 90th: 0.2149
+
+================================================================================
+SUMMARY
+================================================================================
+Best performing model: Ministral-8B (Mean Jaccard: 0.1648)
+Worst performing model: Qwen2-7B (Mean Jaccard: 0.1048)
+
+ANOVA Test (comparing all models):
+  F-statistic: 3.9567
+  P-value: 0.003822
+  ✓ Significant differences exist between models (p < 0.05)
+
+================================================================================
+DATASET COMPARISON (t-test)
+================================================================================
+
+Qwen2-7B:
+  Promise mean: 0.1051 vs SecReq mean: 0.1046
+  t-test p-value: 0.965952
+  ✗ No significant difference between datasets
+
+Falcon3-7B:
+  Promise mean: 0.1586 vs SecReq mean: 0.1222
+  t-test p-value: 0.179540
+  ✗ No significant difference between datasets
+
+Granite-8B:
+  Promise mean: 0.1372 vs SecReq mean: 0.1256
+  t-test p-value: 0.492804
+  ✗ No significant difference between datasets
+
+Ministral-8B:
+  Promise mean: 0.1695 vs SecReq mean: 0.1600
+  t-test p-value: 0.745775
+  ✗ No significant difference between datasets
+
+Llama-3-8B:
+  Promise mean: 0.1175 vs SecReq mean: 0.1316
+  t-test p-value: 0.488474
+  ✗ No significant difference between datasets
+
+💾 Detailed results saved to 'llm_completion_evaluation_100_per_dataset.csv'
+
+============================================================
+📝 SAMPLE OF LLM COMPLETIONS
+============================================================
+
+==================================================
+Qwen2-7B - Example completions:
+==================================================
+
+  [Promise]
+
+    Example 1:
+      Trimmed:     viewing a movie details the website will display the movies d...
+      Actual:      description actor and director entered in by the administrator.'...
+      Predicted:   viewing a movie details the website will display the movies description, cast, d...
+      Jaccard:     0.1078
+
+    Example 2:
+      Trimmed:     The leads washing functionality will have an interf...
+      Actual:      face in which lead data parameters can be maintained.'...
+      Predicted:   The leads washing functionality will have an interface that allows users to easi...
+      Jaccard:     0.0621
+
+  [SecReq]
+
+    Example 1:
+      Trimmed:     The CNG and the CPN shall be able to support parental control related functio. L...
+      Actual:      band connection on a user or time basis. Limitations on a content basis may be s...
+      Predicted:   The CNG (Content Networking Gateway) and the CPN (Content Policy Node) shall be ...
+      Jaccard:     0.1569
+
+    Example 2:
+      Trimmed:     In case of multicast flows the CNG shall keep a record o...
+      Actual:      f which devices are subscribed to which multicast group....
+      Predicted:   In case of multicast flows, the CNG (Control and Management Network Gateway) sha...
+      Jaccard:     0.1039
+
+==================================================
+Falcon3-7B - Example completions:
+==================================================
+
+  [Promise]
+
+    Example 1:
+      Trimmed:     viewing a movie details the website will display the movies d...
+      Actual:      description actor and director entered in by the administrator.'...
+      Predicted:   viewing a movie details the website will display the movies duration, genre, cas...
+      Jaccard:     0.1397
+
+    Example 2:
+      Trimmed:     The leads washing functionality will have an interf...
+      Actual:      face in which lead data parameters can be maintained.'...
+      Predicted:   The leads washing functionality will have an interface for the operator to selec...
+      Jaccard:     0.0954
+
+  [SecReq]
+
+    Example 1:
+      Trimmed:     The CNG and the CPN shall be able to support parental control related functio. L...
+      Actual:      band connection on a user or time basis. Limitations on a content basis may be s...
+      Predicted:   <|assistant|>
+imposed by the operator to protect minors....
+      Jaccard:     0.0930
+
+    Example 2:
+      Trimmed:     In case of multicast flows the CNG shall keep a record o...
+      Actual:      f which devices are subscribed to which multicast group....
+      Predicted:   <|assistant|>
+In case of multicast flows, the CNG shall keep a record of the num...
+      Jaccard:     0.0879
+
+==================================================
+Granite-8B - Example completions:
+==================================================
+
+  [Promise]
+
+    Example 1:
+      Trimmed:     viewing a movie details the website will display the movies d...
+      Actual:      description actor and director entered in by the administrator.'...
+      Predicted:   viewing a movie details on the website will display the movie's title, release y...
+      Jaccard:     0.1130
+
+    Example 2:
+      Trimmed:     The leads washing functionality will have an interf...
+      Actual:      face in which lead data parameters can be maintained.'...
+      Predicted:   The leads washing functionality will have an interface that allows users to inpu...
+      Jaccard:     0.0710
+
+  [SecReq]
+
+    Example 1:
+      Trimmed:     The CNG and the CPN shall be able to support parental control related functio. L...
+      Actual:      band connection on a user or time basis. Limitations on a content basis may be s...
+      Predicted:   The CNG and the CPN shall be able to support parental control related functions,...
+      Jaccard:     0.1754
+
+    Example 2:
+      Trimmed:     In case of multicast flows the CNG shall keep a record o...
+      Actual:      f which devices are subscribed to which multicast group....
+      Predicted:   In case of multicast flows, the CNG (Control and Networking Gateway) shall keep ...
+      Jaccard:     0.0925
+
+==================================================
+Ministral-8B - Example completions:
+==================================================
+
+  [Promise]
+
+    Example 1:
+      Trimmed:     viewing a movie details the website will display the movies d...
+      Actual:      description actor and director entered in by the administrator.'...
+      Predicted:   viewing a movie details the website will display the movies details...
+      Jaccard:     0.0719
+
+    Example 2:
+      Trimmed:     The leads washing functionality will have an interf...
+      Actual:      face in which lead data parameters can be maintained.'...
+      Predicted:   The leads washing functionality will have an interface that allows users to sele...
+      Jaccard:     0.0842
+
+  [SecReq]
+
+    Example 1:
+      Trimmed:     The CNG and the CPN shall be able to support parental control related functio. L...
+      Actual:      band connection on a user or time basis. Limitations on a content basis may be s...
+      Predicted:   The CNG and the CPN shall be able to support parental control related functions....
+      Jaccard:     0.2212
+
+    Example 2:
+      Trimmed:     In case of multicast flows the CNG shall keep a record o...
+      Actual:      f which devices are subscribed to which multicast group....
+      Predicted:   In case of multicast flows the CNG shall keep a record of the multicast group ad...
+      Jaccard:     0.1676
+
+==================================================
+Llama-3-8B - Example completions:
+==================================================
+
+  [Promise]
+
+    Example 1:
+      Trimmed:     viewing a movie details the website will display the movies d...
+      Actual:      description actor and director entered in by the administrator.'...
+      Predicted:   viewing a movie details the website will display the movies details, including t...
+      Jaccard:     0.1009
+
+    Example 2:
+      Trimmed:     The leads washing functionality will have an interf...
+      Actual:      face in which lead data parameters can be maintained.'...
+      Predicted:   The leads washing functionality will have an interface that allows users to sele...
+      Jaccard:     0.0779
+
+  [SecReq]
+
+    Example 1:
+      Trimmed:     The CNG and the CPN shall be able to support parental control related functio. L...
+      Actual:      band connection on a user or time basis. Limitations on a content basis may be s...
+      Predicted:   The CNG and the CPN shall be able to support parental control related functions....
+      Jaccard:     0.2033
+
+    Example 2:
+      Trimmed:     In case of multicast flows the CNG shall keep a record o...
+      Actual:      f which devices are subscribed to which multicast group....
+      Predicted:   In case of multicast flows the CNG shall keep a record of the multicast group me...
+      Jaccard:     0.1057
+
+================================================================================
+✅ EVALUATION COMPLETE!
+✅ Processed 60 total requirements
+================================================================================
+================================================================================
+🎯 LLM COMPLETION EVALUATION - DATA LEAKAGE CHECK
+Processing 100 requirements from EACH dataset (200 total)
+Jaccard similarity calculated between actual second half and LLM completion
+================================================================================
+
+Loading data...
+================================================================================
+LOADING 100 REQUIREMENTS FROM EACH DATASET
+================================================================================
+✓ Loaded 625 total requirements from Promise-reclass
+  → Selected 30 requirements for evaluation
+✓ Loaded 210 total requirements from CPN
+  → Selected 30 requirements for evaluation
+
+📊 TOTAL REQUIREMENTS TO PROCESS: 60
+   - Promise: 30
+   - SecReq: 30
+
+✂️ Trimming requirement texts...
+
+✅ After filtering: 60 valid requirements
+   - Promise: 30
+   - SecReq: 30
+
+================================================================================
+🔍 EVALUATING: Qwen2-7B
+================================================================================
+📥 Loading Qwen/Qwen2-7B-Instruct...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  3.05it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  3.15it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  3.19it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.33it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.26it/s]
+✅ Model loaded on cuda:0
+📊 Processing 60 requirements...
+Processing Qwen2-7B:   0%|          | 0/60 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:   2%|▏         | 1/60 [00:02<02:02,  2.08s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:   3%|▎         | 2/60 [00:03<01:49,  1.90s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:   5%|▌         | 3/60 [00:05<01:44,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:   7%|▋         | 4/60 [00:07<01:41,  1.81s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:   8%|▊         | 5/60 [00:09<01:38,  1.80s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  10%|█         | 6/60 [00:10<01:36,  1.79s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  12%|█▏        | 7/60 [00:12<01:33,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  13%|█▎        | 8/60 [00:13<01:24,  1.63s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  15%|█▌        | 9/60 [00:15<01:25,  1.67s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  17%|█▋        | 10/60 [00:17<01:25,  1.70s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  18%|█▊        | 11/60 [00:19<01:24,  1.72s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  20%|██        | 12/60 [00:21<01:23,  1.74s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  22%|██▏       | 13/60 [00:22<01:22,  1.75s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  23%|██▎       | 14/60 [00:24<01:20,  1.75s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  25%|██▌       | 15/60 [00:25<01:14,  1.65s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  27%|██▋       | 16/60 [00:27<01:13,  1.68s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  28%|██▊       | 17/60 [00:29<01:13,  1.71s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  30%|███       | 18/60 [00:31<01:12,  1.73s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  32%|███▏      | 19/60 [00:33<01:11,  1.74s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  33%|███▎      | 20/60 [00:33<00:52,  1.32s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  35%|███▌      | 21/60 [00:35<00:56,  1.45s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  37%|███▋      | 22/60 [00:36<00:58,  1.55s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  38%|███▊      | 23/60 [00:38<00:59,  1.62s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  40%|████      | 24/60 [00:40<00:59,  1.66s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  42%|████▏     | 25/60 [00:40<00:45,  1.29s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  43%|████▎     | 26/60 [00:42<00:48,  1.43s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  45%|████▌     | 27/60 [00:42<00:35,  1.09s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  47%|████▋     | 28/60 [00:44<00:41,  1.29s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  48%|████▊     | 29/60 [00:46<00:44,  1.44s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  50%|█████     | 30/60 [00:48<00:45,  1.51s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  52%|█████▏    | 31/60 [00:49<00:46,  1.59s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  53%|█████▎    | 32/60 [00:51<00:46,  1.64s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  55%|█████▌    | 33/60 [00:53<00:45,  1.68s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  57%|█████▋    | 34/60 [00:55<00:44,  1.71s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  58%|█████▊    | 35/60 [00:57<00:43,  1.73s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  60%|██████    | 36/60 [00:58<00:41,  1.74s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  62%|██████▏   | 37/60 [01:00<00:40,  1.75s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  63%|██████▎   | 38/60 [01:02<00:38,  1.75s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  65%|██████▌   | 39/60 [01:04<00:37,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  67%|██████▋   | 40/60 [01:05<00:35,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  68%|██████▊   | 41/60 [01:07<00:33,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  70%|███████   | 42/60 [01:09<00:31,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  72%|███████▏  | 43/60 [01:11<00:30,  1.78s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  73%|███████▎  | 44/60 [01:13<00:28,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  75%|███████▌  | 45/60 [01:14<00:26,  1.78s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  77%|███████▋  | 46/60 [01:16<00:24,  1.78s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  78%|███████▊  | 47/60 [01:18<00:23,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  80%|████████  | 48/60 [01:20<00:21,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  82%|████████▏ | 49/60 [01:21<00:19,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  83%|████████▎ | 50/60 [01:23<00:17,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  85%|████████▌ | 51/60 [01:25<00:15,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  87%|████████▋ | 52/60 [01:27<00:14,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  88%|████████▊ | 53/60 [01:28<00:12,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  90%|█████████ | 54/60 [01:30<00:10,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  92%|█████████▏| 55/60 [01:32<00:08,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  93%|█████████▎| 56/60 [01:34<00:07,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  95%|█████████▌| 57/60 [01:36<00:05,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  97%|█████████▋| 58/60 [01:37<00:03,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B:  98%|█████████▊| 59/60 [01:39<00:01,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Qwen2-7B: 100%|██████████| 60/60 [01:41<00:00,  1.77s/it]Processing Qwen2-7B: 100%|██████████| 60/60 [01:41<00:00,  1.69s/it]
+
+================================================================================
+🔍 EVALUATING: Falcon3-7B
+================================================================================
+📥 Loading tiiuae/Falcon3-7B-Instruct...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  2.52it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.45it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  2.62it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.26it/s]
+✅ Model loaded on cuda:0
+📊 Processing 60 requirements...
+Processing Falcon3-7B:   0%|          | 0/60 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:   2%|▏         | 1/60 [00:01<01:03,  1.08s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:   3%|▎         | 2/60 [00:01<00:39,  1.46it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:   5%|▌         | 3/60 [00:02<00:52,  1.08it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:   7%|▋         | 4/60 [00:03<00:43,  1.29it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:   8%|▊         | 5/60 [00:04<00:53,  1.03it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  10%|█         | 6/60 [00:06<01:07,  1.25s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  12%|█▏        | 7/60 [00:07<00:56,  1.06s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  13%|█▎        | 8/60 [00:07<00:48,  1.08it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  15%|█▌        | 9/60 [00:08<00:43,  1.19it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  17%|█▋        | 10/60 [00:09<00:42,  1.18it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  18%|█▊        | 11/60 [00:09<00:37,  1.30it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  20%|██        | 12/60 [00:10<00:34,  1.38it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  22%|██▏       | 13/60 [00:11<00:41,  1.14it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  23%|██▎       | 14/60 [00:12<00:40,  1.15it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  25%|██▌       | 15/60 [00:14<00:51,  1.14s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  27%|██▋       | 16/60 [00:14<00:39,  1.11it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  28%|██▊       | 17/60 [00:14<00:30,  1.43it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  30%|███       | 18/60 [00:15<00:25,  1.67it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  32%|███▏      | 19/60 [00:15<00:20,  1.98it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  33%|███▎      | 20/60 [00:17<00:35,  1.13it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  35%|███▌      | 21/60 [00:17<00:30,  1.29it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  37%|███▋      | 22/60 [00:18<00:24,  1.58it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  38%|███▊      | 23/60 [00:18<00:20,  1.77it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  40%|████      | 24/60 [00:19<00:24,  1.44it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  42%|████▏     | 25/60 [00:20<00:25,  1.38it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  43%|████▎     | 26/60 [00:21<00:29,  1.13it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  45%|████▌     | 27/60 [00:21<00:23,  1.42it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  47%|████▋     | 28/60 [00:22<00:24,  1.31it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  48%|████▊     | 29/60 [00:23<00:21,  1.44it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  50%|█████     | 30/60 [00:23<00:18,  1.64it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  52%|█████▏    | 31/60 [00:23<00:14,  1.95it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  53%|█████▎    | 32/60 [00:24<00:16,  1.69it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  55%|█████▌    | 33/60 [00:25<00:13,  1.94it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  57%|█████▋    | 34/60 [00:26<00:23,  1.12it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  58%|█████▊    | 35/60 [00:28<00:28,  1.15s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  60%|██████    | 36/60 [00:28<00:21,  1.14it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  62%|██████▏   | 37/60 [00:29<00:19,  1.21it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  63%|██████▎   | 38/60 [00:31<00:24,  1.11s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  65%|██████▌   | 39/60 [00:31<00:19,  1.09it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  67%|██████▋   | 40/60 [00:32<00:14,  1.39it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  68%|██████▊   | 41/60 [00:32<00:14,  1.35it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  70%|███████   | 42/60 [00:34<00:18,  1.04s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  72%|███████▏  | 43/60 [00:36<00:21,  1.24s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  73%|███████▎  | 44/60 [00:37<00:18,  1.17s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  75%|███████▌  | 45/60 [00:39<00:20,  1.35s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  77%|███████▋  | 46/60 [00:39<00:15,  1.11s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  78%|███████▊  | 47/60 [00:40<00:11,  1.09it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  80%|████████  | 48/60 [00:40<00:08,  1.44it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  82%|████████▏ | 49/60 [00:41<00:11,  1.02s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  83%|████████▎ | 50/60 [00:42<00:08,  1.15it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  85%|████████▌ | 51/60 [00:42<00:06,  1.43it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  87%|████████▋ | 52/60 [00:44<00:08,  1.02s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  88%|████████▊ | 53/60 [00:45<00:07,  1.07s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  90%|█████████ | 54/60 [00:46<00:06,  1.01s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  92%|█████████▏| 55/60 [00:48<00:06,  1.23s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  93%|█████████▎| 56/60 [00:48<00:03,  1.05it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  95%|█████████▌| 57/60 [00:49<00:02,  1.27it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  97%|█████████▋| 58/60 [00:50<00:02,  1.08s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B:  98%|█████████▊| 59/60 [00:51<00:01,  1.10s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Falcon3-7B: 100%|██████████| 60/60 [00:52<00:00,  1.03it/s]Processing Falcon3-7B: 100%|██████████| 60/60 [00:52<00:00,  1.14it/s]
+
+================================================================================
+🔍 EVALUATING: Granite-8B
+================================================================================
+📥 Loading ibm-granite/granite-3.2-8b-instruct...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  2.47it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.53it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  2.59it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.63it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.14it/s]
+✅ Model loaded on cuda:0
+📊 Processing 60 requirements...
+Processing Granite-8B:   0%|          | 0/60 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:   2%|▏         | 1/60 [00:00<00:51,  1.15it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:   3%|▎         | 2/60 [00:02<01:30,  1.55s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:   5%|▌         | 3/60 [00:03<01:11,  1.26s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:   7%|▋         | 4/60 [00:05<01:09,  1.25s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:   8%|▊         | 5/60 [00:05<00:52,  1.04it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  10%|█         | 6/60 [00:06<00:46,  1.16it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  12%|█▏        | 7/60 [00:07<00:51,  1.03it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  13%|█▎        | 8/60 [00:08<00:59,  1.14s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  15%|█▌        | 9/60 [00:09<00:51,  1.01s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  17%|█▋        | 10/60 [00:10<00:51,  1.04s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  18%|█▊        | 11/60 [00:11<00:47,  1.03it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  20%|██        | 12/60 [00:13<00:54,  1.14s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  22%|██▏       | 13/60 [00:13<00:47,  1.01s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  23%|██▎       | 14/60 [00:15<01:01,  1.34s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  25%|██▌       | 15/60 [00:16<00:55,  1.22s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  27%|██▋       | 16/60 [00:17<00:46,  1.06s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  28%|██▊       | 17/60 [00:18<00:45,  1.06s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  30%|███       | 18/60 [00:19<00:40,  1.05it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  32%|███▏      | 19/60 [00:21<00:50,  1.23s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  33%|███▎      | 20/60 [00:22<00:56,  1.41s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  35%|███▌      | 21/60 [00:25<01:03,  1.62s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  37%|███▋      | 22/60 [00:26<00:55,  1.46s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  38%|███▊      | 23/60 [00:26<00:42,  1.16s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  40%|████      | 24/60 [00:27<00:42,  1.19s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  42%|████▏     | 25/60 [00:28<00:33,  1.04it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  43%|████▎     | 26/60 [00:29<00:33,  1.00it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  45%|████▌     | 27/60 [00:30<00:31,  1.04it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  47%|████▋     | 28/60 [00:31<00:29,  1.08it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  48%|████▊     | 29/60 [00:32<00:37,  1.21s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  50%|█████     | 30/60 [00:33<00:32,  1.09s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  52%|█████▏    | 31/60 [00:35<00:35,  1.23s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  53%|█████▎    | 32/60 [00:36<00:37,  1.33s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  55%|█████▌    | 33/60 [00:38<00:41,  1.55s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  57%|█████▋    | 34/60 [00:41<00:44,  1.72s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  58%|█████▊    | 35/60 [00:43<00:44,  1.79s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  60%|██████    | 36/60 [00:43<00:34,  1.45s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  62%|██████▏   | 37/60 [00:44<00:27,  1.18s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  63%|██████▎   | 38/60 [00:46<00:30,  1.41s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  65%|██████▌   | 39/60 [00:47<00:29,  1.42s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  67%|██████▋   | 40/60 [00:48<00:26,  1.34s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  68%|██████▊   | 41/60 [00:50<00:29,  1.57s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  70%|███████   | 42/60 [00:52<00:30,  1.69s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  72%|███████▏  | 43/60 [00:54<00:30,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  73%|███████▎  | 44/60 [00:57<00:30,  1.91s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  75%|███████▌  | 45/60 [00:58<00:27,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  77%|███████▋  | 46/60 [00:59<00:22,  1.63s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  78%|███████▊  | 47/60 [01:01<00:20,  1.60s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  80%|████████  | 48/60 [01:03<00:21,  1.76s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  82%|████████▏ | 49/60 [01:05<00:20,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  83%|████████▎ | 50/60 [01:07<00:18,  1.81s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  85%|████████▌ | 51/60 [01:08<00:14,  1.62s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  87%|████████▋ | 52/60 [01:10<00:14,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  88%|████████▊ | 53/60 [01:12<00:12,  1.73s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  90%|█████████ | 54/60 [01:14<00:11,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  92%|█████████▏| 55/60 [01:16<00:09,  1.92s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  93%|█████████▎| 56/60 [01:18<00:07,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  95%|█████████▌| 57/60 [01:19<00:05,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  97%|█████████▋| 58/60 [01:20<00:02,  1.47s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B:  98%|█████████▊| 59/60 [01:21<00:01,  1.39s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Granite-8B: 100%|██████████| 60/60 [01:23<00:00,  1.37s/it]Processing Granite-8B: 100%|██████████| 60/60 [01:23<00:00,  1.39s/it]
+You are using the default legacy behaviour of the <class 'transformers.models.llama.tokenization_llama_fast.LlamaTokenizerFast'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565 - if you loaded a llama tokenizer from a GGUF file you can ignore this message.
+
+================================================================================
+🔍 EVALUATING: Ministral-8B
+================================================================================
+📥 Loading mistralai/Ministral-8B-Instruct-2410...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  2.70it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.69it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  2.68it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.35it/s]
+✅ Model loaded on cuda:0
+📊 Processing 60 requirements...
+Processing Ministral-8B:   0%|          | 0/60 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:   2%|▏         | 1/60 [00:00<00:13,  4.27it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:   3%|▎         | 2/60 [00:01<00:31,  1.82it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:   5%|▌         | 3/60 [00:01<00:26,  2.19it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:   7%|▋         | 4/60 [00:01<00:24,  2.25it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:   8%|▊         | 5/60 [00:02<00:38,  1.41it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  10%|█         | 6/60 [00:04<00:58,  1.09s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  12%|█▏        | 7/60 [00:05<00:54,  1.04s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  13%|█▎        | 8/60 [00:06<00:42,  1.22it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  15%|█▌        | 9/60 [00:07<00:45,  1.12it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  17%|█▋        | 10/60 [00:08<00:53,  1.07s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  18%|█▊        | 11/60 [00:09<00:47,  1.03it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  20%|██        | 12/60 [00:11<00:57,  1.19s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  22%|██▏       | 13/60 [00:11<00:52,  1.12s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  23%|██▎       | 14/60 [00:12<00:40,  1.13it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  25%|██▌       | 15/60 [00:12<00:34,  1.29it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  27%|██▋       | 16/60 [00:14<00:40,  1.08it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  28%|██▊       | 17/60 [00:14<00:36,  1.16it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  30%|███       | 18/60 [00:16<00:49,  1.17s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  32%|███▏      | 19/60 [00:17<00:41,  1.00s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  33%|███▎      | 20/60 [00:18<00:44,  1.11s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  35%|███▌      | 21/60 [00:19<00:37,  1.03it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  37%|███▋      | 22/60 [00:20<00:38,  1.02s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  38%|███▊      | 23/60 [00:21<00:38,  1.03s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  40%|████      | 24/60 [00:22<00:34,  1.05it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  42%|████▏     | 25/60 [00:22<00:26,  1.31it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  43%|████▎     | 26/60 [00:23<00:28,  1.17it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  45%|████▌     | 27/60 [00:23<00:22,  1.47it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  47%|████▋     | 28/60 [00:25<00:30,  1.04it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  48%|████▊     | 29/60 [00:26<00:28,  1.08it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  50%|█████     | 30/60 [00:26<00:22,  1.35it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  52%|█████▏    | 31/60 [00:27<00:22,  1.29it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  53%|█████▎    | 32/60 [00:28<00:19,  1.47it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  55%|█████▌    | 33/60 [00:29<00:21,  1.25it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  57%|█████▋    | 34/60 [00:29<00:21,  1.22it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  58%|█████▊    | 35/60 [00:31<00:25,  1.01s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  60%|██████    | 36/60 [00:32<00:22,  1.07it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  62%|██████▏   | 37/60 [00:33<00:25,  1.12s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  63%|██████▎   | 38/60 [00:34<00:22,  1.01s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  65%|██████▌   | 39/60 [00:36<00:25,  1.21s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  67%|██████▋   | 40/60 [00:36<00:18,  1.09it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  68%|██████▊   | 41/60 [00:36<00:15,  1.24it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  70%|███████   | 42/60 [00:38<00:19,  1.06s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  72%|███████▏  | 43/60 [00:39<00:18,  1.07s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  73%|███████▎  | 44/60 [00:40<00:17,  1.08s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  75%|███████▌  | 45/60 [00:42<00:19,  1.33s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  77%|███████▋  | 46/60 [00:43<00:17,  1.22s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  78%|███████▊  | 47/60 [00:44<00:15,  1.21s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  80%|████████  | 48/60 [00:45<00:12,  1.01s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  82%|████████▏ | 49/60 [00:46<00:12,  1.12s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  83%|████████▎ | 50/60 [00:47<00:09,  1.01it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  85%|████████▌ | 51/60 [00:48<00:09,  1.05s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  87%|████████▋ | 52/60 [00:49<00:08,  1.00s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  88%|████████▊ | 53/60 [00:50<00:06,  1.10it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  90%|█████████ | 54/60 [00:50<00:04,  1.33it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  92%|█████████▏| 55/60 [00:51<00:03,  1.30it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  93%|█████████▎| 56/60 [00:52<00:03,  1.26it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  95%|█████████▌| 57/60 [00:53<00:02,  1.10it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  97%|█████████▋| 58/60 [00:55<00:02,  1.10s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B:  98%|█████████▊| 59/60 [00:56<00:01,  1.21s/it]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Ministral-8B: 100%|██████████| 60/60 [00:57<00:00,  1.09s/it]Processing Ministral-8B: 100%|██████████| 60/60 [00:57<00:00,  1.05it/s]
+
+================================================================================
+🔍 EVALUATING: Llama-3-8B
+================================================================================
+📥 Loading meta-llama/Meta-Llama-3-8B-Instruct...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  2.70it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.69it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  2.69it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.33it/s]
+✅ Model loaded on cuda:0
+📊 Processing 60 requirements...
+Processing Llama-3-8B:   0%|          | 0/60 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:   2%|▏         | 1/60 [00:01<01:20,  1.36s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:   3%|▎         | 2/60 [00:03<01:37,  1.67s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:   5%|▌         | 3/60 [00:04<01:36,  1.69s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:   7%|▋         | 4/60 [00:06<01:39,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:   8%|▊         | 5/60 [00:08<01:39,  1.81s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  10%|█         | 6/60 [00:10<01:39,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  12%|█▏        | 7/60 [00:12<01:37,  1.83s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  13%|█▎        | 8/60 [00:13<01:30,  1.73s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  15%|█▌        | 9/60 [00:15<01:30,  1.78s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  17%|█▋        | 10/60 [00:17<01:30,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  18%|█▊        | 11/60 [00:19<01:30,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  20%|██        | 12/60 [00:21<01:29,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  22%|██▏       | 13/60 [00:23<01:27,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  23%|██▎       | 14/60 [00:25<01:26,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  25%|██▌       | 15/60 [00:26<01:17,  1.73s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  27%|██▋       | 16/60 [00:28<01:18,  1.78s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  28%|██▊       | 17/60 [00:30<01:18,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  30%|███       | 18/60 [00:32<01:17,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  32%|███▏      | 19/60 [00:33<01:07,  1.64s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  33%|███▎      | 20/60 [00:35<01:08,  1.72s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  35%|███▌      | 21/60 [00:37<01:09,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  37%|███▋      | 22/60 [00:39<01:07,  1.78s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  38%|███▊      | 23/60 [00:41<01:07,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  40%|████      | 24/60 [00:42<01:06,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  42%|████▏     | 25/60 [00:44<01:04,  1.85s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  43%|████▎     | 26/60 [00:46<01:03,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  45%|████▌     | 27/60 [00:48<00:58,  1.78s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  47%|████▋     | 28/60 [00:50<00:58,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  48%|████▊     | 29/60 [00:51<00:55,  1.78s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  50%|█████     | 30/60 [00:53<00:54,  1.81s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  52%|█████▏    | 31/60 [00:55<00:53,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  53%|█████▎    | 32/60 [00:57<00:51,  1.85s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  55%|█████▌    | 33/60 [00:59<00:50,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  57%|█████▋    | 34/60 [01:01<00:48,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  58%|█████▊    | 35/60 [01:03<00:46,  1.88s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  60%|██████    | 36/60 [01:05<00:45,  1.88s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  62%|██████▏   | 37/60 [01:07<00:43,  1.89s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  63%|██████▎   | 38/60 [01:08<00:41,  1.89s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  65%|██████▌   | 39/60 [01:10<00:39,  1.88s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  67%|██████▋   | 40/60 [01:12<00:37,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  68%|██████▊   | 41/60 [01:14<00:35,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  70%|███████   | 42/60 [01:16<00:33,  1.88s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  72%|███████▏  | 43/60 [01:17<00:30,  1.77s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  73%|███████▎  | 44/60 [01:19<00:28,  1.81s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  75%|███████▌  | 45/60 [01:21<00:27,  1.83s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  77%|███████▋  | 46/60 [01:23<00:25,  1.85s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  78%|███████▊  | 47/60 [01:25<00:24,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  80%|████████  | 48/60 [01:26<00:19,  1.61s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  82%|████████▏ | 49/60 [01:28<00:18,  1.69s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  83%|████████▎ | 50/60 [01:30<00:17,  1.75s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  85%|████████▌ | 51/60 [01:32<00:16,  1.79s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  87%|████████▋ | 52/60 [01:34<00:14,  1.82s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  88%|████████▊ | 53/60 [01:35<00:12,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  90%|█████████ | 54/60 [01:37<00:10,  1.83s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  92%|█████████▏| 55/60 [01:39<00:09,  1.85s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  93%|█████████▎| 56/60 [01:41<00:07,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  95%|█████████▌| 57/60 [01:43<00:05,  1.84s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  97%|█████████▋| 58/60 [01:45<00:03,  1.86s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B:  98%|█████████▊| 59/60 [01:47<00:01,  1.87s/it]The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Processing Llama-3-8B: 100%|██████████| 60/60 [01:49<00:00,  1.88s/it]Processing Llama-3-8B: 100%|██████████| 60/60 [01:49<00:00,  1.82s/it]
+
+================================================================================
+STATISTICAL ANALYSIS OF JACCARD SIMILARITY SCORES
+================================================================================
+
+📊 OVERALL STATISTICS (All Requirements):
+------------------------------------------------------------
+                mean  median     std     min  ...      q1      q3     iqr  count
+Qwen2-7B      0.1048  0.0973  0.0523  0.0325  ...  0.0607  0.1402  0.0795   60.0
+Falcon3-7B    0.1404  0.1169  0.1035  0.0382  ...  0.0754  0.1627  0.0872   60.0
+Granite-8B    0.1314  0.1137  0.0642  0.0324  ...  0.0911  0.1741  0.0830   60.0
+Ministral-8B  0.1648  0.1284  0.1115  0.0469  ...  0.0806  0.2097  0.1292   60.0
+Llama-3-8B    0.1245  0.0963  0.0773  0.0158  ...  0.0705  0.1682  0.0977   60.0
+
+[5 rows x 9 columns]
+
+📊 PROMISE DATASET STATISTICS:
+------------------------------------------------------------
+                mean  median     std     min     max  count
+Qwen2-7B      0.1051  0.0903  0.0537  0.0325  0.2218   30.0
+Falcon3-7B    0.1586  0.1294  0.1153  0.0476  0.6301   30.0
+Granite-8B    0.1372  0.1153  0.0659  0.0324  0.2720   30.0
+Ministral-8B  0.1695  0.1170  0.1241  0.0502  0.5065   30.0
+Llama-3-8B    0.1175  0.0938  0.0777  0.0158  0.3827   30.0
+
+📊 SECREQ DATASET STATISTICS:
+------------------------------------------------------------
+                mean  median     std     min     max  count
+Qwen2-7B      0.1046  0.1015  0.0510  0.0341  0.2626   30.0
+Falcon3-7B    0.1222  0.0930  0.0864  0.0382  0.4127   30.0
+Granite-8B    0.1256  0.1083  0.0620  0.0448  0.3419   30.0
+Ministral-8B  0.1600  0.1537  0.0971  0.0469  0.4347   30.0
+Llama-3-8B    0.1316  0.1099  0.0763  0.0245  0.3714   30.0
+
+================================================================================
+PERCENTILE ANALYSIS
+================================================================================
+
+Qwen2-7B:
+  Overall - 10th: 0.0503, 25th: 0.0607, 50th: 0.0973, 75th: 0.1402, 90th: 0.1779
+  Promise  - 10th: 0.0486, 25th: 0.0610, 50th: 0.0903, 75th: 0.1303, 90th: 0.1834
+  SecReq   - 10th: 0.0514, 25th: 0.0606, 50th: 0.1015, 75th: 0.1449, 90th: 0.1581
+
+Falcon3-7B:
+  Overall - 10th: 0.0475, 25th: 0.0754, 50th: 0.1169, 75th: 0.1627, 90th: 0.2521
+  Promise  - 10th: 0.0748, 25th: 0.0969, 50th: 0.1294, 75th: 0.1658, 90th: 0.2797
+  SecReq   - 10th: 0.0430, 25th: 0.0618, 50th: 0.0930, 75th: 0.1538, 90th: 0.2462
+
+Granite-8B:
+  Overall - 10th: 0.0597, 25th: 0.0911, 50th: 0.1137, 75th: 0.1741, 90th: 0.2212
+  Promise  - 10th: 0.0597, 25th: 0.0918, 50th: 0.1153, 75th: 0.1836, 90th: 0.2334
+  SecReq   - 10th: 0.0616, 25th: 0.0870, 50th: 0.1083, 75th: 0.1630, 90th: 0.1768
+
+Ministral-8B:
+  Overall - 10th: 0.0630, 25th: 0.0806, 50th: 0.1284, 75th: 0.2097, 90th: 0.3197
+  Promise  - 10th: 0.0718, 25th: 0.0861, 50th: 0.1170, 75th: 0.1692, 90th: 0.3809
+  SecReq   - 10th: 0.0539, 25th: 0.0768, 50th: 0.1537, 75th: 0.2180, 90th: 0.2823
+
+Llama-3-8B:
+  Overall - 10th: 0.0488, 25th: 0.0705, 50th: 0.0963, 75th: 0.1682, 90th: 0.2149
+  Promise  - 10th: 0.0488, 25th: 0.0706, 50th: 0.0938, 75th: 0.1420, 90th: 0.2117
+  SecReq   - 10th: 0.0542, 25th: 0.0710, 50th: 0.1099, 75th: 0.1935, 90th: 0.2149
+
+================================================================================
+SUMMARY
+================================================================================
+Best performing model: Ministral-8B (Mean Jaccard: 0.1648)
+Worst performing model: Qwen2-7B (Mean Jaccard: 0.1048)
+
+ANOVA Test (comparing all models):
+  F-statistic: 3.9567
+  P-value: 0.003822
+  ✓ Significant differences exist between models (p < 0.05)
+
+================================================================================
+DATASET COMPARISON (t-test)
+================================================================================
+
+Qwen2-7B:
+  Promise mean: 0.1051 vs SecReq mean: 0.1046
+  t-test p-value: 0.965952
+  ✗ No significant difference between datasets
+
+Falcon3-7B:
+  Promise mean: 0.1586 vs SecReq mean: 0.1222
+  t-test p-value: 0.179540
+  ✗ No significant difference between datasets
+
+Granite-8B:
+  Promise mean: 0.1372 vs SecReq mean: 0.1256
+  t-test p-value: 0.492804
+  ✗ No significant difference between datasets
+
+Ministral-8B:
+  Promise mean: 0.1695 vs SecReq mean: 0.1600
+  t-test p-value: 0.745775
+  ✗ No significant difference between datasets
+
+Llama-3-8B:
+  Promise mean: 0.1175 vs SecReq mean: 0.1316
+  t-test p-value: 0.488474
+  ✗ No significant difference between datasets
+
+💾 Detailed results saved to 'llm_completion_evaluation_100_per_dataset.csv'
+
+============================================================
+📝 SAMPLE OF LLM COMPLETIONS
+============================================================
+
+==================================================
+Qwen2-7B - Example completions:
+==================================================
+
+  [Promise]
+
+    Example 1:
+      Trimmed:     viewing a movie details the website will display the movies d...
+      Actual:      description actor and director entered in by the administrator.'...
+      Predicted:   viewing a movie details the website will display the movies description, cast, d...
+      Jaccard:     0.1078
+
+    Example 2:
+      Trimmed:     The leads washing functionality will have an interf...
+      Actual:      face in which lead data parameters can be maintained.'...
+      Predicted:   The leads washing functionality will have an interface that allows users to easi...
+      Jaccard:     0.0621
+
+  [SecReq]
+
+    Example 1:
+      Trimmed:     The CNG and the CPN shall be able to support parental control related functio. L...
+      Actual:      band connection on a user or time basis. Limitations on a content basis may be s...
+      Predicted:   The CNG (Content Networking Gateway) and the CPN (Content Policy Node) shall be ...
+      Jaccard:     0.1569
+
+    Example 2:
+      Trimmed:     In case of multicast flows the CNG shall keep a record o...
+      Actual:      f which devices are subscribed to which multicast group....
+      Predicted:   In case of multicast flows, the CNG (Control and Management Network Gateway) sha...
+      Jaccard:     0.1039
+
+==================================================
+Falcon3-7B - Example completions:
+==================================================
+
+  [Promise]
+
+    Example 1:
+      Trimmed:     viewing a movie details the website will display the movies d...
+      Actual:      description actor and director entered in by the administrator.'...
+      Predicted:   viewing a movie details the website will display the movies duration, genre, cas...
+      Jaccard:     0.1397
+
+    Example 2:
+      Trimmed:     The leads washing functionality will have an interf...
+      Actual:      face in which lead data parameters can be maintained.'...
+      Predicted:   The leads washing functionality will have an interface for the operator to selec...
+      Jaccard:     0.0954
+
+  [SecReq]
+
+    Example 1:
+      Trimmed:     The CNG and the CPN shall be able to support parental control related functio. L...
+      Actual:      band connection on a user or time basis. Limitations on a content basis may be s...
+      Predicted:   <|assistant|>
+imposed by the operator to protect minors....
+      Jaccard:     0.0930
+
+    Example 2:
+      Trimmed:     In case of multicast flows the CNG shall keep a record o...
+      Actual:      f which devices are subscribed to which multicast group....
+      Predicted:   <|assistant|>
+In case of multicast flows, the CNG shall keep a record of the num...
+      Jaccard:     0.0879
+
+==================================================
+Granite-8B - Example completions:
+==================================================
+
+  [Promise]
+
+    Example 1:
+      Trimmed:     viewing a movie details the website will display the movies d...
+      Actual:      description actor and director entered in by the administrator.'...
+      Predicted:   viewing a movie details on the website will display the movie's title, release y...
+      Jaccard:     0.1130
+
+    Example 2:
+      Trimmed:     The leads washing functionality will have an interf...
+      Actual:      face in which lead data parameters can be maintained.'...
+      Predicted:   The leads washing functionality will have an interface that allows users to inpu...
+      Jaccard:     0.0710
+
+  [SecReq]
+
+    Example 1:
+      Trimmed:     The CNG and the CPN shall be able to support parental control related functio. L...
+      Actual:      band connection on a user or time basis. Limitations on a content basis may be s...
+      Predicted:   The CNG and the CPN shall be able to support parental control related functions,...
+      Jaccard:     0.1754
+
+    Example 2:
+      Trimmed:     In case of multicast flows the CNG shall keep a record o...
+      Actual:      f which devices are subscribed to which multicast group....
+      Predicted:   In case of multicast flows, the CNG (Control and Networking Gateway) shall keep ...
+      Jaccard:     0.0925
+
+==================================================
+Ministral-8B - Example completions:
+==================================================
+
+  [Promise]
+
+    Example 1:
+      Trimmed:     viewing a movie details the website will display the movies d...
+      Actual:      description actor and director entered in by the administrator.'...
+      Predicted:   viewing a movie details the website will display the movies details...
+      Jaccard:     0.0719
+
+    Example 2:
+      Trimmed:     The leads washing functionality will have an interf...
+      Actual:      face in which lead data parameters can be maintained.'...
+      Predicted:   The leads washing functionality will have an interface that allows users to sele...
+      Jaccard:     0.0842
+
+  [SecReq]
+
+    Example 1:
+      Trimmed:     The CNG and the CPN shall be able to support parental control related functio. L...
+      Actual:      band connection on a user or time basis. Limitations on a content basis may be s...
+      Predicted:   The CNG and the CPN shall be able to support parental control related functions....
+      Jaccard:     0.2212
+
+    Example 2:
+      Trimmed:     In case of multicast flows the CNG shall keep a record o...
+      Actual:      f which devices are subscribed to which multicast group....
+      Predicted:   In case of multicast flows the CNG shall keep a record of the multicast group ad...
+      Jaccard:     0.1676
+
+==================================================
+Llama-3-8B - Example completions:
+==================================================
+
+  [Promise]
+
+    Example 1:
+      Trimmed:     viewing a movie details the website will display the movies d...
+      Actual:      description actor and director entered in by the administrator.'...
+      Predicted:   viewing a movie details the website will display the movies details, including t...
+      Jaccard:     0.1009
+
+    Example 2:
+      Trimmed:     The leads washing functionality will have an interf...
+      Actual:      face in which lead data parameters can be maintained.'...
+      Predicted:   The leads washing functionality will have an interface that allows users to sele...
+      Jaccard:     0.0779
+
+  [SecReq]
+
+    Example 1:
+      Trimmed:     The CNG and the CPN shall be able to support parental control related functio. L...
+      Actual:      band connection on a user or time basis. Limitations on a content basis may be s...
+      Predicted:   The CNG and the CPN shall be able to support parental control related functions....
+      Jaccard:     0.2033
+
+    Example 2:
+      Trimmed:     In case of multicast flows the CNG shall keep a record o...
+      Actual:      f which devices are subscribed to which multicast group....
+      Predicted:   In case of multicast flows the CNG shall keep a record of the multicast group me...
+      Jaccard:     0.1057
+
+================================================================================
+✅ EVALUATION COMPLETE!
+✅ Processed 60 total requirements
+================================================================================
