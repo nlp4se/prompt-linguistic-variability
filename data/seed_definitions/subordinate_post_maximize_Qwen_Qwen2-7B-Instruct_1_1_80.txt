@@ -1,1 +1,0 @@
-Quality requirements define the essential functions a system must perform, the services it must offer, and the behaviors it must exhibit under specified conditions. They focus on what the system should do�describing actions, operations, or transformations�without addressing implementation constraints. They specify inputs, outputs, and behavioral relationships.

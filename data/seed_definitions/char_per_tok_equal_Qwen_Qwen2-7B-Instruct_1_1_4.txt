@@ -1,1 +1,0 @@
-Quality Requirements Express How Well A System Should Execute Its Functions, Including Attributes Like Functional Suitability, Reliability, Performance Efficiency, Usability, Maintainability, Security, Compatibility, and Portability.

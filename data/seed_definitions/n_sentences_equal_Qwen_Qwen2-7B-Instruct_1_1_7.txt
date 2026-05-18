@@ -1,7 +1,0 @@
-Quality requirements define the extent to which a system meets or exceeds certain criteria. These include attributes such as functional suitability, reliability, performance efficiency, usability, maintainability, security, compatibility, and portability.
-
-The primary goal of quality requirements is to ensure that a system meets or exceeds the desired level of performance. This includes assessing factors such as availability, cost, ease of use, sustainability, and interoperability.
-
-In addition to ensuring that a system meets or exceeds performance criteria, quality requirements also play a critical role in promoting the overall health and well-being of users who interact with a system.
-
-Overall, quality requirements are essential for ensuring that a system meets or exceeds desired levels of performance. They not only promote the overall health and well-being of users but also contribute to the success and sustainability of any system."

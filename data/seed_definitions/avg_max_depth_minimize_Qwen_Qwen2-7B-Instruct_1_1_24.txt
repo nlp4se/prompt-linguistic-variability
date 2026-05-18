@@ -1,1 +1,0 @@
-Functional Requirements Express How Well A System Should Execute Its Functions
