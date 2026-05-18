@@ -1,0 +1,1 @@
+Functional specs outline system functions, changes, integration, fault handling, and resource use without implementation limits. || Quality specs ensure performance by addressing suitability, reliability, usability, maintainability, security, compatibility, portability, testing, accessibility, and backward compatibility.

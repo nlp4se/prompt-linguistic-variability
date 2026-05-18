@@ -1,0 +1,1 @@
+While specifying user interactions, inputs, outputs, and operational examples, functional requirements define system actions. || Although emphasizing functional suitability, reliability, usability, maintainability, security, and accessibility, quality requirements focus on system excellence.

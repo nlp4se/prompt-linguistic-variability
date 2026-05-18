@@ -1,0 +1,1 @@
+By specifying system operations, transformations, and interactions with inputs and outputs, functional requirements exclude implementation details. || While focusing on system performance in functional suitability, reliability, usability, security, maintainability, and compatibility, quality requirements encompass these aspects.

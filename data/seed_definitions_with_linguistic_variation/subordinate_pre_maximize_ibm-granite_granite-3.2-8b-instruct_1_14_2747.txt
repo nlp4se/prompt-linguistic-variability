@@ -1,0 +1,1 @@
+|| In functional suitability, reliability, usability, maintainability, security, and accessibility, quality requirements cover system performance. Including inputs, outputs, and interactions with operational examples, functional requirements define system actions.

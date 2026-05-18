@@ -1,0 +1,1 @@
+Functional needs define system functions, data changes, and user actions with data inputs, results, and examples. || Quality needs guarantee performance, including functionality, reliability, ease of use, upkeep, security, cross-platform use, and access for all.

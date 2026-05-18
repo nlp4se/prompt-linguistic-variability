@@ -1,0 +1,1 @@
+Functional needs define system processes, changes, and user engagements involving data and results. || Quality criteria guarantee optimal performance, addressing effectiveness, dependability, user-friendliness, adaptability, safety, and inclusivity.

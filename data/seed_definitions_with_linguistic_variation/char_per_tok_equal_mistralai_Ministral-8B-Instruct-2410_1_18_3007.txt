@@ -1,0 +1,1 @@
+Functional needs outline system operations, such as specific input/output processes and user interactions. || Quality criteria address system performance across areas like functionality, dependability, ease of use, adaptability, safety, interoperability, and accessibility.

@@ -1,0 +1,1 @@
+Functional requirements define system behaviors, such as interactions with external systems and error management through backup solutions, detailing required inputs and outputs. || Quality requirements uphold system standards in functional adequacy, dependability, operational efficiency, user-friendliness, and adaptability, focusing on overarching characteristics.

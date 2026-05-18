@@ -1,0 +1,1 @@
+Functional requirements specify system actions: inputs, outputs, interactions, edge cases. || Quality requirements address performance aspects like functional suitability, reliability, usability, maintainability, security, compatibility, accessibility.

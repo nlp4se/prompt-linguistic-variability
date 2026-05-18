@@ -1,0 +1,1 @@
+Functional requirements outline system behaviors, such as input/output processes, interaction protocols, and exception handling to specify exact operations. || Quality requirements emphasize key attributes like operational effectiveness, dependability, user-friendliness, and security, while ensuring cross-platform adaptability and access.

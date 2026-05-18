@@ -1,0 +1,1 @@
+Functional requirements, which outline system actions, transformations, inputs, outputs, and relationships through operational examples, define operational parameters. || Quality requirements, which guarantee effective execution, cover functional suitability, reliability, usability, maintainability, security, compatibility, and accessibility.

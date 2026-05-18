@@ -1,0 +1,1 @@
+Functional requirements specify system capabilities through actions, operations, transformations, inputs, outputs, and relationships for precise functionality, while quality requirements ensure effective execution by addressing functional suitability, reliability, performance efficiency, usability, maintainability, security, and compatibility for user satisfaction. ||

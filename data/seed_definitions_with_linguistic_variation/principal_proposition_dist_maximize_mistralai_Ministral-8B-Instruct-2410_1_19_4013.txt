@@ -1,0 +1,1 @@
+Functional requirements define processes, modifications, and engagements involving inputs, outputs, and illustrative cases. || Quality criteria guarantee operational effectiveness through attributes like functional adequacy, dependability, user-friendliness, adaptability, safety, interoperability, transferability, and navigability.

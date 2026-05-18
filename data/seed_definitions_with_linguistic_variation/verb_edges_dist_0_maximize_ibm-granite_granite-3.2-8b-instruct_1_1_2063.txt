@@ -1,0 +1,1 @@
+Functional requirements outline the core operations a system must execute, the services it must deliver, and the behaviors it must manifest under specified conditions. They focus on what the system should accomplish—detailing actions, operations, or transformations—without considering implementation constraints. They detail inputs,

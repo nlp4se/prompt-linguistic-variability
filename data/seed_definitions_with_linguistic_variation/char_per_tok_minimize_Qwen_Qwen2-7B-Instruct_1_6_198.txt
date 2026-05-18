@@ -1,0 +1,1 @@
+Functional needs specify system actions, cover integration, error handling, performance, and reliability, excluding implementation limits. || Quality needs ensure functions work well, addressing suitability, reliability, performance, usability, maintainability, and compatibility.

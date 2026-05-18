@@ -1,0 +1,1 @@
+By detailing inputs, outputs, performance metrics, and integration requirements, functional requirements specify system operations, transformations, and error handling. || Including functional suitability, reliability, usability, maintainability, and security for global system performance, quality requirements cover how well the system executes functions.

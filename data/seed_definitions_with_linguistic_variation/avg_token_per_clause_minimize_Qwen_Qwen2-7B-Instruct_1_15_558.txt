@@ -1,0 +1,1 @@
+Functional requirements define behaviors like integration, reliability, and resource management, without implementation constraints. || Quality requirements ensure execution effectiveness, addressing functional suitability, reliability, usability, maintainability, security, and compatibility.

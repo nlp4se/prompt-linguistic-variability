@@ -1,0 +1,1 @@
+Functional requirements detail aspects like operations, data transformations, input/output specifications, and example-based interactions. || Quality requirements encompass attributes like functional suitability, reliability, usability, maintainability, security, compatibility, and accessibility to guarantee global performance standards.

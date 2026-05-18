@@ -1,0 +1,1 @@
+Functional needs outline system behaviors, encompassing inputs, outputs, and connections to concrete operational scenarios. || Quality criteria guarantee efficient performance, addressing functional adequacy, dependability, usability, safety, upgradability, and alignment with benchmarks.

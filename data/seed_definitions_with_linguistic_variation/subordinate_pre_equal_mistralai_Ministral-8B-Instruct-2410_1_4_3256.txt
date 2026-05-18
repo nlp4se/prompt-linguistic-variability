@@ -1,0 +1,1 @@
+By defining system behaviors, functional requirements detail inputs, outputs, and interactions for precise operation without imposing implementation constraints. || While focusing on system excellence, quality requirements emphasize functional suitability, reliability, usability, maintainability, security, compatibility, and portability.

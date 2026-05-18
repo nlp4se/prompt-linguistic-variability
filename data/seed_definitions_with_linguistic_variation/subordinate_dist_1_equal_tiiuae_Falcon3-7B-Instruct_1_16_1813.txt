@@ -1,0 +1,1 @@
+Functional requirements, which specify system actions, processes, and transformations involving inputs, outputs, and examples, form the core of system design. || Quality requirements, which guarantee effective execution through aspects like functional suitability, reliability, usability, security, maintainability, compatibility, and portability, ensure robustness.

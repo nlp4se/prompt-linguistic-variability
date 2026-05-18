@@ -1,0 +1,1 @@
+Functional requirements specify the system's operational parameters, interaction protocols, and boundary conditions to ensure precise functionality. || Quality requirements emphasize attributes such as functional suitability, reliability, and security, alongside user-centric and technical adaptability including maintainability, compatibility, portability, and accessibility.

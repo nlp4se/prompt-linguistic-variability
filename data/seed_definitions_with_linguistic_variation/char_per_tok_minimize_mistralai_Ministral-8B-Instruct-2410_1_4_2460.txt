@@ -1,0 +1,1 @@
+Functional needs outline system actions, specifying inputs, outputs, and interactions for exact operation, ignoring implementation limits. || Quality needs emphasize system quality in functionality, reliability, usability, maintainability, security, compatibility, and portability.

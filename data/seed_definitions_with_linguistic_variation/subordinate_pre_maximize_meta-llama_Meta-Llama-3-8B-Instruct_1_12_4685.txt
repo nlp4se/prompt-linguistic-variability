@@ -1,0 +1,1 @@
+By defining system behaviors, including inputs, outputs, interactions, and edge cases, functional requirements establish precise functionality. || When considering system excellence in functional suitability, reliability, usability, maintainability, security, compatibility, and accessibility, quality requirements focus on these attributes.

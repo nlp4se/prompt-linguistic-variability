@@ -1,0 +1,1 @@
+By specifying system operations, including inputs, outputs, and interactions with precise examples, functional requirements are established. || By ensuring high performance, covering functional suitability, reliability, usability, maintainability, security, compatibility, portability, and accessibility, quality requirements are maintained.

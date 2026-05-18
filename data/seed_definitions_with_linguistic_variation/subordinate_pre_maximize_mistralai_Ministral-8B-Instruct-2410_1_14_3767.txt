@@ -1,0 +1,1 @@
+By defining system actions, transformations, and interactions with inputs, outputs, and examples, functional requirements establish the core behaviors. || Through addressing system performance in functional suitability, reliability, usability, maintainability, security, compatibility, and accessibility, quality requirements ensure non-functional attributes.

@@ -1,0 +1,1 @@
+Functional requirements mediate system operations, transformations, and user interactions with inputs, outputs, and operational examples. || Quality requirements coordinate effective execution across functional suitability, reliability, usability, maintainability, security, compatibility, and accessibility.

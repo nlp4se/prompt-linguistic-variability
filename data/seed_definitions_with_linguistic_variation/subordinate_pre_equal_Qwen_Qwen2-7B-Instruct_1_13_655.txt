@@ -1,0 +1,1 @@
+By specifying system actions, including integration, error handling, performance metrics, reliability, and fault tolerance, functional requirements ensure robust operation. || By ensuring high performance, quality requirements cover functional suitability, reliability, usability, maintainability, security, compatibility, portability, and accessibility.

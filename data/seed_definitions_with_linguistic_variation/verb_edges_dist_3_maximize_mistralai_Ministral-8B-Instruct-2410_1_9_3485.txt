@@ -1,0 +1,1 @@
+Functional requirements orchestrate system actions, operations, and transformations through the integration of inputs, generation of outputs, and establishment of relationships. || Quality requirements harmonize performance, functionality, and reliability by addressing suitability, usability, maintainability, security, compatibility, portability, and accessibility.

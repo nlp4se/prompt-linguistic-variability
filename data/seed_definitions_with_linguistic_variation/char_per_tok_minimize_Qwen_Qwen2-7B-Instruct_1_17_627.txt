@@ -1,0 +1,1 @@
+Functional requirements specify system operations, transformations, integration, fault tolerance, and resource management for reliable performance. || Quality requirements ensure high performance, encompassing functionality, reliability, usability, maintainability, security, compatibility, portability, and accessibility.

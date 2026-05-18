@@ -1,0 +1,1 @@
+Functional requirements, which define system actions, transformations, and interactions with inputs, outputs, and examples, are specified. || Quality requirements ensure effective execution, covering functional suitability, reliability, usability, maintainability, security, and compatibility, which are critical attributes.

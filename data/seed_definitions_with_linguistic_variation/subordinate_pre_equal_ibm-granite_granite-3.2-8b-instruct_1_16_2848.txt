@@ -1,0 +1,1 @@
+By defining system actions, operations, and interactions with inputs, outputs, and examples, functional requirements establish the core functionalities. || When emphasizing system excellence in functional suitability, reliability, usability, maintainability, security, and accessibility, quality requirements prioritize non-functional attributes.

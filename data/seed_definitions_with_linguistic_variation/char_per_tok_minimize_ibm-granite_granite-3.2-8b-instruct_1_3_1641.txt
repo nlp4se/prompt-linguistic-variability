@@ -1,0 +1,1 @@
+Functional needs outline system tasks, processes, and user engagement, covering inputs, outputs, and behaviors without implementation limits. || Quality needs ensure top performance in functionality, reliability, usability, maintainability, security, and accessibility, covering overall traits.

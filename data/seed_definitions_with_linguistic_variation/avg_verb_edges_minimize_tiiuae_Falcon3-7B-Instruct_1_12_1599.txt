@@ -1,0 +1,1 @@
+Functional requirements specify system behaviors and data exchanges. || Quality requirements guarantee efficient performance, encompassing core functionalities and reliability aspects, along with technical adaptability.

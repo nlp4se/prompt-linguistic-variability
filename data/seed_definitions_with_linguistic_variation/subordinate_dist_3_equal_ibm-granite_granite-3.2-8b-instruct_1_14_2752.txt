@@ -1,0 +1,1 @@
+Functional requirements, which specify system actions such as input processing, output generation, and operational example interactions, form the core of system definition. || Quality requirements, which evaluate system performance across domains including functional suitability, reliability, usability, maintainability, security, and accessibility, ensure holistic system quality.

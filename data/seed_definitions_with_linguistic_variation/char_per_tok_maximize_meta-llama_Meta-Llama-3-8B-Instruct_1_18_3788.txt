@@ -1,0 +1,1 @@
+Functional requirements establish system operations, encompassing input parameters, output responses, user interactions, and boundary conditions for exact functionalities. || Quality requirements encompass operational effectiveness across functional adequacy, dependability, user-friendliness, upgradability, data protection, cross-platform compatibility, and inclusive access.

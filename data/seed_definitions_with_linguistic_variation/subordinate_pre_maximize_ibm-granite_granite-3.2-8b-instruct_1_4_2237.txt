@@ -1,0 +1,1 @@
+By defining system behaviors, including user actions, inputs, outputs, and interactions without implementation details, functional requirements are established. || By focusing on system excellence, covering functional suitability, reliability, performance efficiency, usability, maintainability, and accessibility, quality requirements are emphasized.

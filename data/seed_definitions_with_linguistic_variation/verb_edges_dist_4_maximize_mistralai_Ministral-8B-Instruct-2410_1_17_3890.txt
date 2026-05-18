@@ -1,0 +1,1 @@
+Functional requirements outline the procedures, modifications, and engagements involving data inputs, results, and illustrative actions. || Quality requirements guarantee peak efficiency through dimensions such as operational adequacy, dependability, user-friendliness, adaptability, safety, interoperability, transportability, and inclusivity.

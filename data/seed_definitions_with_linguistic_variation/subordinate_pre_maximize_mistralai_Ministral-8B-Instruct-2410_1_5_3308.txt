@@ -1,0 +1,1 @@
+By specifying system actions, transformations, and interactions with inputs, outputs, and operational examples, functional requirements are defined. || Through ensuring high performance, including functional suitability, reliability, usability, maintainability, security, compatibility, and accessibility, quality requirements are established.

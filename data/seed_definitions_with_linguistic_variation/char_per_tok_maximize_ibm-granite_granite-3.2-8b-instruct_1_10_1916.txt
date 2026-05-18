@@ -1,0 +1,1 @@
+Functional requirements establish the operational processes, interactive mechanisms, and dynamic exchanges involving data inputs, output responses, and user interaction scenarios. || Quality requirements encompass the system's performance metrics across functional adequacy, dependability, ease of use, adaptability, cybersecurity, and inclusive access.

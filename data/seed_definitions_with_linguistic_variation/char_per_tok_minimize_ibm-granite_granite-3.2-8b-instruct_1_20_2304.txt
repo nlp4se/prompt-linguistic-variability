@@ -1,0 +1,1 @@
+Functional requirements specify actions, tasks, or changes a system needs to do for users, describing functions without technical specifics, e.g., "The user can log in with credentials." || Quality requirements cover aspects like performance, reliability, and security, including usability, access for all, and effective use, e.g., "The system must be accessible to disabled users."

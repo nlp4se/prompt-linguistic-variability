@@ -1,0 +1,1 @@
+Functional needs define system actions, changes, error handling, covering inputs, outputs, performance stats, and integration needs. || Quality needs address system efficiency in functioning effectiveness, reliability, usability, maintainability, and security for overall performance.

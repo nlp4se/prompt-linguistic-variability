@@ -1,0 +1,1 @@
+Functional needs outline system processes, encompassing instances of activities, inputs, and outputs without implementation limitations. || Quality criteria guarantee optimal performance across functional adequacy, reliability, usability, security, maintainability, compatibility, and portability through examples.

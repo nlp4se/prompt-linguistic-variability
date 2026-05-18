@@ -1,0 +1,1 @@
+Including actions, inputs, outputs, interactions, and edge cases without implementation constraints, functional requirements define system capabilities. || Covering system performance in functional suitability, reliability, usability, maintainability, security, compatibility, portability, and accessibility, quality requirements cover system performance.

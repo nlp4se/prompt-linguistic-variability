@@ -1,0 +1,1 @@
+By specifying system actions, including integration and error handling, functional requirements address performance and reliability metrics. || In covering system performance across functional suitability, reliability, usability, maintainability, security, quality requirements ensure compatibility.

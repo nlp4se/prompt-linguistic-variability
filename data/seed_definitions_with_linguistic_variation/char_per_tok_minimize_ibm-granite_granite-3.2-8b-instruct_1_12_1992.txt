@@ -1,0 +1,1 @@
+Functional needs outline system tasks, covering inputs, outputs, interactions, and usage examples. || Quality needs emphasize system quality in areas like suitability, reliability, usability, maintainability, security, and accessibility.

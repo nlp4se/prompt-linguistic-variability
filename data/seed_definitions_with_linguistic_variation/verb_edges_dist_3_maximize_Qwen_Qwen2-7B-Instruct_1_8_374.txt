@@ -1,0 +1,1 @@
+Functional requirements define the scope of system operations by integrating aspects such as performance metrics, reliability, security, and compliance with standards. || Quality requirements guarantee optimal performance across dimensions including functional suitability, usability, maintainability, compatibility, and adherence to testing guidelines.

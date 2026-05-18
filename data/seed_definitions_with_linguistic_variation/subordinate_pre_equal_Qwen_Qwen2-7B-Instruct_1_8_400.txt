@@ -1,0 +1,1 @@
+By specifying system operations, including integration, performance metrics, reliability, security, and compliance with standards, functional requirements are defined. || Through ensuring high performance in functional suitability, reliability, usability, maintainability, security, compatibility, and testing guidelines, quality requirements are established.

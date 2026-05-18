@@ -1,0 +1,1 @@
+Functional requirements map system operations, transformations, and user interactions to inputs and outputs. || Quality requirements align with high performance in functional suitability, reliability, usability, maintainability, security, and accessibility.

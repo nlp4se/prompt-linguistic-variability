@@ -1,0 +1,1 @@
+Functional requirements specify system behaviors such as integration, error handling, performance metrics, and reliability without implementation constraints, while quality requirements ensure effective execution by addressing functional suitability, reliability, performance efficiency, usability, maintainability, and compatibility. ||

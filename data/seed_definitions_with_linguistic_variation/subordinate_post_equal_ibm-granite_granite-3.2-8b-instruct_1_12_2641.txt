@@ -1,0 +1,1 @@
+System actions are outlined by functional requirements, encompassing inputs, outputs, interactions, and operational scenarios. || System excellence is emphasized by quality requirements, covering functional suitability, reliability, usability, maintainability, security, and accessibility.

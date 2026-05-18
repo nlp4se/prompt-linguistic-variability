@@ -1,0 +1,1 @@
+Functional requirements define the system's processes, changes, and engagements regarding inputs, outputs, and action examples. || Quality criteria emphasize the system's efficiency across areas like functional suitability, reliability, usability, security, maintainability, compatibility, and accessibility.

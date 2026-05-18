@@ -1,0 +1,1 @@
+Functional specifications establish system functionalities, encompassing operations, data inputs, generated outputs, user interactions, and exceptional scenarios. || Quality specifications encompass system efficiency regarding functional adequacy, dependability, user-friendliness, sustenance, data protection, interoperability, transferability, and accessibility features.

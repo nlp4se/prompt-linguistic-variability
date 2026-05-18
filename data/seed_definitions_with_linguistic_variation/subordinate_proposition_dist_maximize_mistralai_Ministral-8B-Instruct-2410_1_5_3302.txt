@@ -1,0 +1,1 @@
+"While functional requirements specify system actions, which include transformations and interactions with inputs, outputs, and operational examples, quality requirements, which ensure high performance, encompass functional suitability, reliability, usability, maintainability, security, compatibility, and accessibility." ||

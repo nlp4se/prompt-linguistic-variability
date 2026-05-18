@@ -1,0 +1,1 @@
+Functional requirements outline how systems process inputs, generate outputs, and execute actions. || Quality requirements emphasize the system's performance regarding functional adequacy, dependability, ease of use, adaptability, safety, interoperability, and inclusivity.

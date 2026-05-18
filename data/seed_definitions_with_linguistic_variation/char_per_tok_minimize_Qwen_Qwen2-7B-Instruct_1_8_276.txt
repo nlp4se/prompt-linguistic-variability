@@ -1,0 +1,1 @@
+Functional needs outline system functions, covering integration, performance, reliability, security, and standards compliance. || Quality needs guarantee top performance in suitability, reliability, usability, maintainability, security, compatibility, and testing protocols.

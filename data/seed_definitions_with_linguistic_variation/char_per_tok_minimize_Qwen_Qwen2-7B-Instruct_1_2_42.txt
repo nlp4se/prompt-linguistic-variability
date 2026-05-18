@@ -1,0 +1,1 @@
+Functional needs define system tasks, processes, and changes, covering inputs, outputs, and links without coding limits. Examples: user actions and system replies. || Quality needs guarantee proper function, including fit, trustworthiness, ease of use, and overall system traits.

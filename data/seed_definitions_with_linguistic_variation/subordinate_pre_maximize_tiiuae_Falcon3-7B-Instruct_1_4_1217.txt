@@ -1,0 +1,1 @@
+By specifying system actions, transformations, and interactions with inputs and outputs while excluding implementation details, functional requirements are defined. || By focusing on effective execution through performance, usability, reliability, security, maintainability, and compatibility for global properties, quality requirements are characterized.

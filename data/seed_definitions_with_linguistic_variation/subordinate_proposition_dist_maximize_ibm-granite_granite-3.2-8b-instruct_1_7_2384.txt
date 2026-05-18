@@ -1,0 +1,1 @@
+Functional requirements, which outline system operations, transformations, and interactions with inputs, outputs, and examples, define the core functionalities. || Quality requirements, which ensure high performance by addressing functional suitability, reliability, usability, maintainability, security, and accessibility, govern non-functional attributes.

@@ -1,0 +1,1 @@
+By defining system actions, functional requirements include inputs, outputs, interactions, and edge cases. || In covering system performance in functional suitability, reliability, usability, maintainability, security, compatibility, and accessibility, quality requirements are addressed.

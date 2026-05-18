@@ -1,0 +1,1 @@
+Functional requirements specify actions, covering inputs, outputs, and operational examples. || Quality requirements ensure performance, covering suitability, reliability, usability, security, maintainability, compatibility, portability, and accessibility.

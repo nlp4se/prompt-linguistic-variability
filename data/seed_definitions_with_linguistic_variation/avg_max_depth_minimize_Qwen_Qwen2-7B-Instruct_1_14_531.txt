@@ -1,0 +1,1 @@
+Functional requirements outline system actions, data processing, and integration with performance tracking and error handling to ensure smooth operation. || Quality requirements emphasize key qualities like effectiveness in function, dependability, efficient performance, ease of use, adaptability, and protection.

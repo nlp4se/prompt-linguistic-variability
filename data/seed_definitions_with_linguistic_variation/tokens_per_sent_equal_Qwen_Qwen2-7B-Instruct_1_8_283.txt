@@ -1,0 +1,1 @@
+Functional requirements outline system functions, such as integration, performance benchmarks, dependability, safety, and adherence to standards. || Quality requirements ensure high performance in functionality, reliability, usability, maintainability, security, compatibility, and testing guidelines.

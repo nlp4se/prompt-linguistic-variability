@@ -1,0 +1,1 @@
+By specifying system actions, processes, and transformations with inputs, outputs, and examples, functional requirements exclude implementation details. || By addressing system excellence in performance, usability, reliability, security, maintainability, compatibility, and portability, quality requirements cover performance standards.

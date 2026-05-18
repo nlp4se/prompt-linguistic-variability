@@ -1,0 +1,1 @@
+Functional needs outline system tasks, changes, and how it handles inputs, outputs, and examples. || Quality needs guarantee efficient operation, including suitability, reliability, usability, maintainability, security, compatibility, portability, and accessibility.

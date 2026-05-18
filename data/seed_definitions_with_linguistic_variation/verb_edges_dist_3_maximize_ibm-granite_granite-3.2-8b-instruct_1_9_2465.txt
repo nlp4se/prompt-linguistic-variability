@@ -1,0 +1,1 @@
+Functional requirements define the manner in which systems process inputs into outputs through user interactions, transformations, and behavioral patterns. || Quality requirements orchestrate execution efficiency by integrating functional suitability, reliability, and security, alongside usability, maintainability, and accessibility.

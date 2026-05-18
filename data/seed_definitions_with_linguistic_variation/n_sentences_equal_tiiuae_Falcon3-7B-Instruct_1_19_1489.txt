@@ -1,0 +1,1 @@
+Functional requirements define the system's operations, data transformations, and interactions with regard to inputs, outputs, and examples. || Quality requirements encompass the system's performance in terms of functional suitability, reliability, usability, security, maintainability, compatibility, and accessibility.

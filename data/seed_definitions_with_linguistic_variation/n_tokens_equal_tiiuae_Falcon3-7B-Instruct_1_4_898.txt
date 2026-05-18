@@ -1,0 +1,1 @@
+Functional needs outline system behaviors, processes, and exchanges involving inputs and outputs, excluding implementation specifics. || Quality criteria emphasize efficient operation, addressing performance, usability, reliability, security, maintainability, and compatibility to ensure system-wide attributes.

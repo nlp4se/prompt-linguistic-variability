@@ -1,0 +1,1 @@
+Functional requirements exist as system operations, encompassing inputs, outputs, and relationships with examples. || Quality requirements exist regarding system excellence in functional suitability, reliability, usability, maintainability, security, compatibility, and accessibility.

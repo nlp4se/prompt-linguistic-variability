@@ -1,0 +1,1 @@
+Functional requirements establish the scope of system functions, data processing, and compatibility with performance benchmarks and fault tolerance mechanisms to ensure smooth operation. || Quality requirements emphasize the system's proficiency in functional adequacy, dependability, operational efficiency, user-friendliness, adaptability, and data protection.

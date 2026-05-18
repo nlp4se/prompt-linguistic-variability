@@ -1,0 +1,1 @@
+Functional requirements define system operations, covering external integration, error handling with fallbacks, and input/output specifications. || Quality requirements guarantee system quality in suitability, reliability, efficiency, usability, maintainability, and overarching attributes.

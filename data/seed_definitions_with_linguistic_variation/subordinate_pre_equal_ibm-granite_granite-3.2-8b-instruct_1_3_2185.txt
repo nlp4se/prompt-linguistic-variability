@@ -1,0 +1,1 @@
+By detailing inputs, outputs, and behaviors without implementation constraints, functional requirements specify system actions, operations, and user interactions. || Addressing global properties, quality requirements ensure high performance in functional suitability, reliability, usability, maintainability, security, and accessibility.

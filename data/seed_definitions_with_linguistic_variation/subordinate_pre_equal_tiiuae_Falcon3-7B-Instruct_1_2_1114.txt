@@ -1,0 +1,1 @@
+By specifying system actions, processes, or transformations, functional requirements detail inputs, outputs, and their relationships without implementation details. || Through expressing how well the system executes functions, quality requirements cover performance, usability, reliability, and security, addressing global properties.

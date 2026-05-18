@@ -1,0 +1,1 @@
+Functional needs define system actions, inputs, outputs, and example links. || Quality needs ensure performance, addressing suitability, reliability, usability, maintainability, security, compatibility, and accessibility.

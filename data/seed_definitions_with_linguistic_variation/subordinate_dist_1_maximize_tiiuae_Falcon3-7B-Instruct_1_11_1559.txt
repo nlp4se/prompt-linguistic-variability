@@ -1,0 +1,1 @@
+While functional requirements define system operations by detailing inputs, outputs, and interactions through specific action examples, || quality requirements encompass system excellence, which is demonstrated through performance, usability, reliability, security, maintainability, and adherence to compatibility standards.

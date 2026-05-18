@@ -1,0 +1,1 @@
+Functional reqs describe system tasks, changes, and error handling, covering inputs, outputs, and integration without code specifics. || Quality reqs ensure smooth operation, including functionality, reliability, efficiency, usability, ease of maintenance, security, compat, portability, testing, and access.

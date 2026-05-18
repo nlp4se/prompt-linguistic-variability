@@ -1,0 +1,1 @@
+By defining system operations, functional requirements encompass inputs, outputs, and interactions through illustrative action scenarios. || Quality requirements ensure that the system excels in performance, usability, reliability, security, maintainability, and compatibility, adhering to performance standards.

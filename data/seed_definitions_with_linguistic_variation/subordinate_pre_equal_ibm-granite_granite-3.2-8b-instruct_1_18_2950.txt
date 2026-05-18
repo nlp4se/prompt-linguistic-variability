@@ -1,0 +1,1 @@
+By defining system actions, including inputs, outputs, interactions, and user examples, functional requirements encompass these aspects. || By addressing system performance in functional suitability, reliability, usability, maintainability, security, and accessibility, quality requirements ensure these attributes.

@@ -1,0 +1,1 @@
+By defining system actions, transformations, and interactions with inputs, outputs, and operational examples, functional requirements establish the core operational framework. || Quality requirements, which ensure effective execution, encompass functional suitability, reliability, usability, security, maintainability, compatibility, and portability.

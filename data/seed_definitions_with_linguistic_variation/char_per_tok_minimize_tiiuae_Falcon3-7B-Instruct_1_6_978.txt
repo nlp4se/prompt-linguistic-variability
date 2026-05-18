@@ -1,0 +1,1 @@
+Functional requirements define system tasks, workflows, and data changes using inputs, outputs, and examples without implementation specifics. || Quality requirements ensure system performance, ease of use, dependability, safety, adaptability, cross-platform function, and transferability under set benchmarks.

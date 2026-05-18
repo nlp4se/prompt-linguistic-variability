@@ -1,0 +1,1 @@
+By defining system actions, operations, and transformations with inputs, outputs, and relationships, functional requirements establish their scope. || Through emphasizing system excellence in functional suitability, reliability, usability, maintainability, security, compatibility, and accessibility, quality requirements highlight critical attributes.

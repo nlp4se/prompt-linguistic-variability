@@ -1,0 +1,1 @@
+While excluding implementation constraints, functional requirements specify system operations, transformations, and user interactions with inputs and outputs. || By ensuring effective execution in functional suitability, reliability, usability, maintainability, security, and accessibility, quality requirements address global properties.

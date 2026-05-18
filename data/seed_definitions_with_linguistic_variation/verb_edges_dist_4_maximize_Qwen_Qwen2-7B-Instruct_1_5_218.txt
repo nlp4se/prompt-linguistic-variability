@@ -1,0 +1,1 @@
+Functional requirements outline system operations, transformations, error handling, and integration specifics, detailing inputs, outputs, performance metrics, and integration prerequisites. || Quality requirements evaluate system function execution, addressing suitability, reliability, usability, and security for global performance.

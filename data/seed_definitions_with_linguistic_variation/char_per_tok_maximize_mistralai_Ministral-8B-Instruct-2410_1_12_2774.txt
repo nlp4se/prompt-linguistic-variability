@@ -1,0 +1,1 @@
+Functional requirements establish operational characteristics, data conversions, and engagements involving input parameters, output results, and illustrative procedures. || Quality requirements emphasize optimal performance in adequacy of functional capabilities, dependability, user-friendliness, upgradability, data protection, interoperability, and inclusive access.

@@ -1,0 +1,1 @@
+Functional requirements delineate system functionalities, data transformations, and user engagements involving input and output processes. || Non-functional requirements guarantee optimal operational efficiency, encompassing functional adequacy, dependability, user-friendliness, sustenance, data protection, and accessibility features.

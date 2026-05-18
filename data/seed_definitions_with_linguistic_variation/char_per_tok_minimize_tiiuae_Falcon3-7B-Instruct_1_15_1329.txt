@@ -1,0 +1,1 @@
+Functional reqs define system functions, covering inputs, outputs, and usage examples. || Quality needs address performance, usability, reliability, security, maintainability, compatibility, and accessibility.

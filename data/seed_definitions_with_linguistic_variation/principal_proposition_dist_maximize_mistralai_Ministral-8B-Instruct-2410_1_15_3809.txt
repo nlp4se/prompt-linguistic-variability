@@ -1,0 +1,1 @@
+Functional requirements define system behaviors through elements such as inputs, outputs, and operational scenarios. || Quality attributes focus on effective execution, encompassing aspects like functional suitability, reliability, usability, maintainability, security, compatibility, portability, and accessibility.

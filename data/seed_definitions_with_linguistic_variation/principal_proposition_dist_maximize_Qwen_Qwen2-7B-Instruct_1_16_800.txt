@@ -1,0 +1,1 @@
+Functional requirements define the system's operational behaviors, encompassing integration processes, error management, and benchmarks for performance and reliability. || Quality requirements address non-functional attributes such as functional adequacy, dependability, user-friendliness, ease of maintenance, security protocols, and cross-system compatibility.

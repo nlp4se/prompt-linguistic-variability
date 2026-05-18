@@ -1,0 +1,1 @@
+System behaviors, transformations, and user interactions with inputs and outputs are defined by functional requirements. || Effective execution is ensured by quality requirements, which address functional suitability, reliability, usability, maintainability, security, and accessibility.

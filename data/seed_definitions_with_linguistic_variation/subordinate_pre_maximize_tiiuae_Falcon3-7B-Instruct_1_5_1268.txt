@@ -1,0 +1,1 @@
+Including examples of actions, inputs, and outputs without implementation constraints, functional requirements define system operations. || In functional suitability, reliability, usability, security, maintainability, compatibility, and portability, quality requirements ensure high performance with examples.

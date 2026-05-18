@@ -1,0 +1,1 @@
+Functional requirements define the actions, processes, or transformations a system is required to perform, involving inputs, outputs, and relationships, e.g., "The user is required to

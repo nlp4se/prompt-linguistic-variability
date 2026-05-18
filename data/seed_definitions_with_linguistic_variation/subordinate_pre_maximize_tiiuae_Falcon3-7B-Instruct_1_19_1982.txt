@@ -1,0 +1,1 @@
+By specifying system operations, transformations, and interactions with inputs, outputs, and examples, functional requirements define the system's operational scope. || In ensuring system excellence in functional suitability, reliability, usability, security, maintainability, compatibility, and accessibility, quality requirements encompass non-functional attributes.
