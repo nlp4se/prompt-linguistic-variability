@@ -1,0 +1,5 @@
+# traceability Stage 2 working files (the per-pair log is shipped compressed as data/trace_predictions_per_pair.csv.gz)
+data/trace_predictions_per_pair.csv
+data/trace_stage2_logs/
+data/*.tmp
+paper/

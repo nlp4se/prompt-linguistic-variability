@@ -138,7 +138,7 @@ CSV encodings: `seed_definitions.csv` is **semicolon-separated, Windows-1252**; 
 
 - **`seed_definitions_with_linguistic_variation.csv`:** One row per variant; columns include `Description` (two definitions separated by `||`), `Variation_Metric`, `Variation_Range`, correctness metrics (after `04`), and optional efficiency columns.
 - **`linguistic_profile_f.csv`:** Profiling-UD features plus keys `Metric`, `Metric_Range`, `LLM`, `Run`, `Iteration`, `Filename`.
-- **`PROMISE.txt`:** Two columns — label (`F` / `NF`) and requirement text (comma-separated; clean with notebook `04`).
+- **`PROMISE.txt`:** Three columns — class (`FR` / `NFR`), requirement text, and NFR subtype (comma-separated; notebook `04` keeps the first two and maps `FR`/`NFR` to `F`/`NF`).
 
 ## PROMISE-NFR data leakage check (construct validity)
 
@@ -170,6 +170,29 @@ jupyter notebook DataLeakage.ipynb
 Adjust `SAMPLE_SIZE_PER_DATASET` in the parameters cell (default 30 per source file; increase toward 100 per dataset for a heavier replication). Outputs are written next to the notebook (`jaccard_similarity_analysis.png`, `llm_completion_evaluation_100_per_dataset.csv`).
 
 This analysis is **orthogonal** to the main pipeline (`01`–`05`): it does not feed the regression study; it only supports the validity discussion for PROMISE-NFR.
+
+## Traceability extension (CM1) — Stage 2
+
+Second RE task: HLR→LLR trace link recovery on a CM1 sample (`data/CM1/`), with the same pipeline and the same five LLMs.
+
+| Item | File |
+|------|------|
+| 10 literature-sourced Link / No-link definitions | `data/seed_definitions_trace_sources.csv` |
+| 100 seed definitions (10 neutral paraphrases per source, notebook `00b`) | `data/seed_definitions_trace.csv` |
+| 9,000 controlled variants (notebook `01`); Stage 2 results are written here | `data/seed_definitions_trace_with_linguistic_variation.csv` |
+| Evaluated pairs: all 44 links + 601 stratified No-links (`weight` re-weights No-links to the full set) | `data/CM1_stratified_subset.csv` |
+| Per-pair answers (compressed) | `data/trace_predictions_per_pair.csv.gz` |
+| Prompt template | `TRACE_PROMPTS` in `code/prompts.py` |
+
+Run (GPU with ~20 GB free; Hugging Face access to the five models):
+
+```bash
+pip install -r code/requirements_traceability.txt
+bash code/run_traceability_stage2.sh        # resumable: rerun after any stop or crash
+python3 code/check_traceability_progress.py  # progress
+```
+
+`04_traceability_classification.ipynb` with its default parameters evaluates all 1,164 candidate pairs instead of the subset.
 
 ## License
 
