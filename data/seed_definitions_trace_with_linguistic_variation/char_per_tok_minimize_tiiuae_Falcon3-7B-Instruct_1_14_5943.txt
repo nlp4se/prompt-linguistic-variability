@@ -1,0 +1,1 @@
+A trace link exists between HLR and LLR if they share a semantic connection as development artifacts. || No trace link exists between HLR and LLR if they lack a semantic connection as development artifacts.

@@ -1,0 +1,1 @@
+A traceability link exists from a high-level requirement (HLR) to a low-level requirement (LLR) if the LLR breaks down into the HLR, creating a parent-child hierarchy where the HLR is parent and the LLR is child. || No traceability link exists between an HLR and an LLR if the LLR neither breaks down into the HLR nor forms part of a parent-child hierarchy with it.

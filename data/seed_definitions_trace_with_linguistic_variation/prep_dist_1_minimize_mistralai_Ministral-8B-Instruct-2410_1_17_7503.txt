@@ -1,0 +1,1 @@
+A traceability link connects a high-level requirement (HLR) to a low-level requirement (LLR) if the LLR functions as a component requiring alignment to the HLR during system evolution. || No traceability link connects an HLR to an LLR if the LLR does not function as a component requiring alignment to the HLR during system evolution.

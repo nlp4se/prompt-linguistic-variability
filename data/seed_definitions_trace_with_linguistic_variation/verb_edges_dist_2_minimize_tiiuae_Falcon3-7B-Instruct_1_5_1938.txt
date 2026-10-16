@@ -1,0 +1,1 @@
+A traceability link exists when an identifiable connection can be recognized between the two entities. || A traceability link does not exist when no identifiable connection can be recognized between the two entities.

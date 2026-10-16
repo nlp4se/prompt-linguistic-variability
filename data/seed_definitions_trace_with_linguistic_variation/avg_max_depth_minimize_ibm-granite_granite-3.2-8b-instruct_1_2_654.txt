@@ -1,0 +1,1 @@
+A traceability link connects a high-level requirement (HLR) to a low-level requirement (LLR) if tracing the HLR forward through development produces the LLR, or tracing the LLR backward to its origin produces the HLR. || No traceability link exists between an HLR and an LLR if tracing the HLR forward does not yield the LLR, and tracing the LLR backward does not yield the HLR.

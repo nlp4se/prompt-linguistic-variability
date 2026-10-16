@@ -1,0 +1,1 @@
+HLR and LLR are connected if tracking the HLR during development leads to the LLR, or tracing the LLR back to its source reaches the HLR. || HLR and LLR are not connected if tracking the HLR during development does not reach the LLR, and tracing the LLR back to its source does not link to the HLR.

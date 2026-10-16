@@ -1,0 +1,1 @@
+If the LLR represents a decomposed lower-level system component of the HLR, thereby forming a parent-child connection where the HLR is the parent and the LLR is the child, a traceability link is established between them. || If the LLR is not a decomposed lower-level component of the HLR and there is no parent-child connection between them, a traceability link is not present.

@@ -1,0 +1,1 @@
+A traceable connection exists between a high-level requirement (HLR) and a low-level requirement (LLR) when a meaningful association exists between them in the context of development artifacts. || No such connection exists between an HLR and an LLR when no meaningful association exists between them in the context of development artifacts.

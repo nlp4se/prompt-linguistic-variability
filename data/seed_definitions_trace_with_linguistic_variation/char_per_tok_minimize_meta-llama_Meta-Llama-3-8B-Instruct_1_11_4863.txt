@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and LLR if they form a trace: a structured set with the HLR as source, LLR as target, and a link connecting them. || A traceability link is missing between HLR and LLR if no such trace exists—no link connects the HLR (source) to the LLR (target).

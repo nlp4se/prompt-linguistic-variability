@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR if following the HLR's development path results in the LLR, or conversely, tracing the LLR to its origin connects to the HLR. || No traceability link exists between an HLR and an LLR if following the HLR's development path does not yield the LLR, and tracing the LLR to its origin does not link to the HLR.

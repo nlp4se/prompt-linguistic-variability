@@ -1,0 +1,1 @@
+A traceability link is created between a high-level requirement (HLR) and a low-level requirement (LLR) when there is a defined connection, where the HLR is the source and the LLR is the target. || No traceability link exists between an HLR and an LLR when no defined connection exists between the HLR (as source) and the LLR (as target).

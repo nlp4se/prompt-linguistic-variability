@@ -1,0 +1,1 @@
+A traceability link forms between an HLR and an LLR when the LLR is part of what needs to stay aligned with the HLR as the system evolves. || A traceability link does not form between an HLR and an LLR when the LLR is not part of what needs to stay aligned with the HLR as the system evolves.

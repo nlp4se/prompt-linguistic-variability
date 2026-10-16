@@ -1,0 +1,1 @@
+A link connects a high-level requirement (HLR) to a low-level requirement (LLR) when tracing the HLR forward leads to the LLR, or tracing the LLR backward leads to the HLR. || No link exists between an HLR and an LLR if tracing the HLR forward doesn’t reach the LLR, and tracing the LLR backward doesn’t reach the HLR.

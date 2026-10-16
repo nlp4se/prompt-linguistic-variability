@@ -1,0 +1,1 @@
+A traceability link exists between HLR and LLR when a defined relationship is present, with the HLR as the source artifact and the LLR as the target artifact. || No traceability link exists between HLR and LLR if there's no defined relationship between the source artifact (HLR) and the target artifact (LLR).

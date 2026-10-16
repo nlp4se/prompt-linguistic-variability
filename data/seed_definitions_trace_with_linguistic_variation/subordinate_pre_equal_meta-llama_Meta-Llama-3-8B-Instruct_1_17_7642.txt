@@ -1,0 +1,1 @@
+When the LLR needs to stay aligned with the HLR during system development, a traceability link exists between the HLR and the LLR. || When the LLR is not required to maintain alignment with the HLR during system development, no traceability link exists between the HLR and the LLR.

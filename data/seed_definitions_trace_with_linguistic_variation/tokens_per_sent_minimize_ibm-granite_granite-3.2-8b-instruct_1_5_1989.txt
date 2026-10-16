@@ -1,0 +1,1 @@
+An HLR and LLR have a traceability link when their connection is clear. || They lack a traceability link if their connection is unclear.

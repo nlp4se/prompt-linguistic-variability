@@ -1,0 +1,1 @@
+The system creates a traceability link between an HLR and an LLR when the LLR functions as a component requiring alignment with the HLR during system evolution. || The system avoids creating a traceability link between an HLR and an LLR when the LLR does not function as a component requiring alignment with the HLR during system evolution.

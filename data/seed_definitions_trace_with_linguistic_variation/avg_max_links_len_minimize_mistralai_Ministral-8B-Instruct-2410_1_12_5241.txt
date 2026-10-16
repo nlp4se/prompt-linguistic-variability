@@ -1,0 +1,1 @@
+A traceability link exists between a high-level requirement (HLR) and a low-level requirement (LLR) when they form a trace: three components including the HLR as the source, the LLR as the target, and a connecting link. || No traceability link exists between an HLR and an LLR if no trace is possible—meaning no link connects the HLR (source) to the LLR (target).

@@ -1,0 +1,1 @@
+A trace link forms between an HLR and an LLR if the LLR is a broken-down part of the HLR, creating a parent-child link where the HLR is the parent and the LLR is the child. || A trace link doesn’t exist between an HLR and an LLR if the LLR isn’t a broken-down part of the HLR, and no parent-child link exists.

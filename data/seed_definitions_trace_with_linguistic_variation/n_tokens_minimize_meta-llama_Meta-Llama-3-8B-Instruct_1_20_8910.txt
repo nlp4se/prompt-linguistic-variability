@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and LLR if the LLR is a decomposed component of the HLR, forming a parent-child hierarchy (HLR as parent, LLR as child). || No traceability link exists between an HLR and LLR if the LLR is neither a decomposed part nor part of a parent-child hierarchy with the HLR.

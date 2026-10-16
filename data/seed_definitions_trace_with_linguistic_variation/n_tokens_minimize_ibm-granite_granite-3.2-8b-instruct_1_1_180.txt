@@ -1,0 +1,1 @@
+An HLR and LLR are traceable if tracking the HLR's forward development reaches the LLR, or tracing the LLR's origin leads to the HLR. || No traceability exists between an HLR and LLR if tracking the HLR's forward development fails to reach the LLR, and tracing the LLR's origin does not trace back to the HLR.

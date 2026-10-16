@@ -1,0 +1,1 @@
+A traceability link is formed when a defined association links a high-level requirement (HLR) as the source artifact to a low-level requirement (LLR) as the target artifact. || No traceability link exists between an HLR and an LLR if a defined association fails to link the HLR, identified as the source artifact, to the LLR, identified as the target artifact.

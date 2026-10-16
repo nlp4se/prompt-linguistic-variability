@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR if the LLR is in the HLR's forward path, the HLR is in the LLR's backward path, or they are interdependent. || It does not exist if the LLR is not in the HLR's forward path, the HLR is not in the LLR's backward path, and they are not interdependent.

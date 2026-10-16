@@ -1,0 +1,1 @@
+A traceability connection exists between an HLR and an LLR if they are linked through a predecessor-successor or master-subordinate dynamic during development. || A traceability connection does not exist between an HLR and an LLR if such a predecessor-successor or master-subordinate dynamic remains unestablished during development.

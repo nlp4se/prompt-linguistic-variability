@@ -1,0 +1,1 @@
+A traceability link connects an HLR to an LLR when the LLR follows the HLR's downward path or the HLR follows the LLR's upward path within the requirements hierarchy. || No link exists between them if the LLR isn't on the HLR's downward path and the HLR isn't on the LLR's upward path.

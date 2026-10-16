@@ -1,0 +1,1 @@
+A traceability connection between a high-level requirement (HLR) and a low-level requirement (LLR) exists when a verifiable relationship between the two logical constructs can be demonstrated. || A traceability connection between an HLR and an LLR does not exist when a verifiable relationship between the two logical constructs cannot be demonstrated.

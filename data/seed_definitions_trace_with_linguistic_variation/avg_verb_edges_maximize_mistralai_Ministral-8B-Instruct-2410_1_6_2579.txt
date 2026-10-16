@@ -1,0 +1,1 @@
+A traceability link connects an HLR and an LLR when the two logical entities establish a clear relationship. || A traceability link does not connect an HLR and an LLR unless the two logical entities maintain a clear relationship.

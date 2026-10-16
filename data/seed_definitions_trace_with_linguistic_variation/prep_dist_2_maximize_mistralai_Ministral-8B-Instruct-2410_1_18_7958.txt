@@ -1,0 +1,1 @@
+A traceability connection exists from a high-level requirement (HLR) to a low-level requirement (LLR) when the LLR is essential for ensuring alignment in relation to the HLR in the context of system evolution. || No such connection exists from an HLR to an LLR when the LLR does not contribute to preserving alignment in the context of system evolution.

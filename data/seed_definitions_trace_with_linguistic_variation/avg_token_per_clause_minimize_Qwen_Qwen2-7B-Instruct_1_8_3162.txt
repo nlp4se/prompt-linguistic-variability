@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR when the LLR is part of the HLR's downward path, or the HLR is part of the LLR's upward path within the requirements hierarchy. || No traceability link exists between an HLR and an LLR when the LLR is not part of any downward path from the HLR, and the HLR is not part of any upward path from the LLR.

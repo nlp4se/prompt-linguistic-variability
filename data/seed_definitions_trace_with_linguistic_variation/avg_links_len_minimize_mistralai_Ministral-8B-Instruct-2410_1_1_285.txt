@@ -1,0 +1,1 @@
+A traceability link connects an HLR to an LLR if the HLR's forward tracing through development and specification leads to the LLR, or the LLR's backward tracing to its source leads to the HLR. || No traceability link exists between an HLR and an LLR if the HLR's forward tracing does not lead to the LLR, and the LLR's backward tracing does not lead to the HLR.

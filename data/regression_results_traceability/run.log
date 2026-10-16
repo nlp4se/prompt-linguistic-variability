@@ -1,0 +1,2256 @@
+[mié 14 oct 2026 13:40:03 CEST] 02b variants
+Input Notebook:  02b_process_linguistic_profiling_files.ipynb
+Output Notebook: /home/quim-motger/prompt-linguistic-variability/data/linguistic_variation_analysis_traceability/02b_variants_executed.ipynb
+Working directory: /home/quim-motger/prompt-linguistic-variability/code
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing Cell 2---------------------------------------
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+Loaded CSV file: ../data/linguistic_profile_trace.csv
+Shape: (9000, 119)
+Columns: ['Filename', 'n_sentences', 'n_tokens', 'tokens_per_sent', 'char_per_tok', 'ttr_lemma_chunks_100', 'ttr_form_chunks_100', 'upos_dist_ADJ', 'upos_dist_ADP', 'upos_dist_ADV', 'upos_dist_AUX', 'upos_dist_CCONJ', 'upos_dist_DET', 'upos_dist_INTJ', 'upos_dist_NOUN', 'upos_dist_NUM', 'upos_dist_PART', 'upos_dist_PRON', 'upos_dist_PROPN', 'upos_dist_PUNCT', 'upos_dist_SCONJ', 'upos_dist_SYM', 'upos_dist_VERB', 'upos_dist_X', 'lexical_density', 'verbs_tense_dist_Past', 'verbs_tense_dist_Pres', 'verbs_mood_dist_Imp', 'verbs_mood_dist_Ind', 'verbs_form_dist_Fin', 'verbs_form_dist_Ger', 'verbs_form_dist_Inf', 'verbs_form_dist_Part', 'verbs_num_pers_dist_+', 'verbs_num_pers_dist_Sing+3', 'aux_tense_dist_Past', 'aux_tense_dist_Pres', 'aux_mood_dist_Ind', 'aux_form_dist_Fin', 'aux_form_dist_Ger', 'aux_form_dist_Inf', 'aux_form_dist_Part', 'aux_num_pers_dist_+', 'aux_num_pers_dist_Sing+3', 'verbal_head_per_sent', 'verbal_root_perc', 'avg_verb_edges', 'verb_edges_dist_0', 'verb_edges_dist_1', 'verb_edges_dist_2', 'verb_edges_dist_3', 'verb_edges_dist_4', 'verb_edges_dist_5', 'verb_edges_dist_6', 'avg_max_depth', 'avg_token_per_clause', 'avg_max_links_len', 'avg_links_len', 'max_links_len', 'avg_prepositional_chain_len', 'n_prepositional_chains', 'prep_dist_1', 'prep_dist_2', 'prep_dist_3', 'prep_dist_4', 'prep_dist_5', 'obj_pre', 'obj_post', 'subj_pre', 'subj_post', 'dep_dist_acl', 'dep_dist_acl:relcl', 'dep_dist_advcl', 'dep_dist_advmod', 'dep_dist_amod', 'dep_dist_appos', 'dep_dist_aux', 'dep_dist_aux:pass', 'dep_dist_case', 'dep_dist_cc', 'dep_dist_cc:preconj', 'dep_dist_ccomp', 'dep_dist_compound', 'dep_dist_compound:prt', 'dep_dist_conj', 'dep_dist_cop', 'dep_dist_csubj', 'dep_dist_det', 'dep_dist_det:predet', 'dep_dist_discourse', 'dep_dist_expl', 'dep_dist_fixed', 'dep_dist_flat', 'dep_dist_goeswith', 'dep_dist_iobj', 'dep_dist_mark', 'dep_dist_nmod', 'dep_dist_nmod:npmod', 'dep_dist_nmod:poss', 'dep_dist_nsubj', 'dep_dist_nsubj:pass', 'dep_dist_nummod', 'dep_dist_obj', 'dep_dist_obl', 'dep_dist_obl:npmod', 'dep_dist_parataxis', 'dep_dist_punct', 'dep_dist_root', 'dep_dist_xcomp', 'principal_proposition_dist', 'subordinate_proposition_dist', 'subordinate_post', 'subordinate_pre', 'avg_subordinate_chain_len', 'subordinate_dist_1', 'subordinate_dist_2', 'subordinate_dist_3', 'subordinate_dist_4', 'subordinate_dist_5']
+
+First few rows:
+
+                                            Filename  n_sentences  n_tokens  \
+0  principal_proposition_dist_equal_mistralai_Min...            2        81   
+1  subordinate_dist_1_equal_tiiuae_Falcon3-7B-Ins...            2        71   
+2  verb_edges_dist_5_maximize_ibm-granite_granite...            2        47   
+3  principal_proposition_dist_minimize_mistralai_...            2        58   
+4  max_links_len_maximize_tiiuae_Falcon3-7B-Instr...            2        86   
+
+   tokens_per_sent  char_per_tok  ttr_lemma_chunks_100  ttr_form_chunks_100  \
+0             40.5      5.202899                   0.0                  0.0   
+1             35.5      4.318182                   0.0                  0.0   
+2             23.5      4.844444                   0.0                  0.0   
+3             29.0      4.400000                   0.0                  0.0   
+4             43.0      5.181818                   0.0                  0.0   
+
+   upos_dist_ADJ  upos_dist_ADP  upos_dist_ADV  ...  \
+0       3.703704       9.876543       0.000000  ...   
+1       0.000000      11.267606       2.816901  ...   
+2       8.510638       8.510638       4.255319  ...   
+3       3.448276       6.896552       5.172414  ...   
+4       4.651163      10.465116       1.162791  ...   
+
+   principal_proposition_dist  subordinate_proposition_dist  subordinate_post  \
+0                   50.000000                     50.000000             100.0   
+1                   40.000000                     60.000000             100.0   
+2                   50.000000                     50.000000             100.0   
+3                   28.571429                     71.428571             100.0   
+4                   40.000000                     60.000000             100.0   
+
+   subordinate_pre  avg_subordinate_chain_len  subordinate_dist_1  \
+0              0.0                        1.0               100.0   
+1              0.0                        1.0               100.0   
+2              0.0                        1.0               100.0   
+3              0.0                        2.5                50.0   
+4              0.0                        1.0               100.0   
+
+   subordinate_dist_2  subordinate_dist_3  subordinate_dist_4  \
+0                 0.0                 0.0                 0.0   
+1                 0.0                 0.0                 0.0   
+2                 0.0                 0.0                 0.0   
+3                 0.0                 0.0                50.0   
+4                 0.0                 0.0                 0.0   
+
+   subordinate_dist_5  
+0                 0.0  
+1                 0.0  
+2                 0.0  
+3                 0.0  
+4                 0.0  
+
+[5 rows x 119 columns]
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+Split completed!
+
+First few rows with new columns:
+
+                                            Filename  \
+0  principal_proposition_dist_equal_mistralai_Min...   
+1  subordinate_dist_1_equal_tiiuae_Falcon3-7B-Ins...   
+2  verb_edges_dist_5_maximize_ibm-granite_granite...   
+3  principal_proposition_dist_minimize_mistralai_...   
+4  max_links_len_maximize_tiiuae_Falcon3-7B-Instr...   
+
+                       Metric Metric_Range  \
+0  principal_proposition_dist        equal   
+1          subordinate_dist_1        equal   
+2           verb_edges_dist_5     maximize   
+3  principal_proposition_dist     minimize   
+4               max_links_len     maximize   
+
+                                    LLM Run Iteration Unique_ID  n_sentences  \
+0  mistralai/Ministral-8B-Instruct-2410   1         4      1693            2   
+1            tiiuae/Falcon3-7B-Instruct   1        20      8707            2   
+2   ibm-granite/granite-3.2-8b-instruct   1         5      2045            2   
+3  mistralai/Ministral-8B-Instruct-2410   1        18      7992            2   
+4            tiiuae/Falcon3-7B-Instruct   1        17      7310            2   
+
+   n_tokens  tokens_per_sent  ...  principal_proposition_dist  \
+0        81             40.5  ...                   50.000000   
+1        71             35.5  ...                   40.000000   
+2        47             23.5  ...                   50.000000   
+3        58             29.0  ...                   28.571429   
+4        86             43.0  ...                   40.000000   
+
+   subordinate_proposition_dist  subordinate_post  subordinate_pre  \
+0                     50.000000             100.0              0.0   
+1                     60.000000             100.0              0.0   
+2                     50.000000             100.0              0.0   
+3                     71.428571             100.0              0.0   
+4                     60.000000             100.0              0.0   
+
+   avg_subordinate_chain_len  subordinate_dist_1  subordinate_dist_2  \
+0                        1.0               100.0                 0.0   
+1                        1.0               100.0                 0.0   
+2                        1.0               100.0                 0.0   
+3                        2.5                50.0                 0.0   
+4                        1.0               100.0                 0.0   
+
+   subordinate_dist_3  subordinate_dist_4  subordinate_dist_5  
+0                 0.0                 0.0                 0.0  
+1                 0.0                 0.0                 0.0  
+2                 0.0                 0.0                 0.0  
+3                 0.0                50.0                 0.0  
+4                 0.0                 0.0                 0.0  
+
+[5 rows x 125 columns]
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+Saved updated CSV to: ../data/linguistic_profile_trace_f.csv
+Shape: (9000, 125)
+
+Sample of LLM, Run, Iteration columns:
+                                    LLM Run Iteration
+0  mistralai/Ministral-8B-Instruct-2410   1         4
+1            tiiuae/Falcon3-7B-Instruct   1        20
+2   ibm-granite/granite-3.2-8b-instruct   1         5
+3  mistralai/Ministral-8B-Instruct-2410   1        18
+4            tiiuae/Falcon3-7B-Instruct   1        17
+5  mistralai/Ministral-8B-Instruct-2410   1        11
+6            tiiuae/Falcon3-7B-Instruct   1        18
+7  mistralai/Ministral-8B-Instruct-2410   1        17
+8  mistralai/Ministral-8B-Instruct-2410   1        15
+9            tiiuae/Falcon3-7B-Instruct   1         3
+
+Ending Cell 6------------------------------------------
+[mié 14 oct 2026 13:40:05 CEST] 02b seeds
+Input Notebook:  02b_process_linguistic_profiling_files.ipynb
+Output Notebook: /home/quim-motger/prompt-linguistic-variability/data/linguistic_variation_analysis_traceability/02b_seeds_executed.ipynb
+Working directory: /home/quim-motger/prompt-linguistic-variability/code
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing Cell 2---------------------------------------
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+Loaded CSV file: ../data/seed_linguistic_profile_trace.csv
+Shape: (100, 107)
+Columns: ['Filename', 'n_sentences', 'n_tokens', 'tokens_per_sent', 'char_per_tok', 'ttr_lemma_chunks_100', 'ttr_form_chunks_100', 'upos_dist_ADJ', 'upos_dist_ADP', 'upos_dist_ADV', 'upos_dist_AUX', 'upos_dist_CCONJ', 'upos_dist_DET', 'upos_dist_NOUN', 'upos_dist_NUM', 'upos_dist_PART', 'upos_dist_PRON', 'upos_dist_PROPN', 'upos_dist_PUNCT', 'upos_dist_SCONJ', 'upos_dist_SYM', 'upos_dist_VERB', 'lexical_density', 'verbs_tense_dist_Past', 'verbs_tense_dist_Pres', 'verbs_mood_dist_Ind', 'verbs_form_dist_Fin', 'verbs_form_dist_Ger', 'verbs_form_dist_Inf', 'verbs_form_dist_Part', 'verbs_num_pers_dist_+', 'verbs_num_pers_dist_Sing+3', 'aux_tense_dist_Past', 'aux_tense_dist_Pres', 'aux_mood_dist_Ind', 'aux_form_dist_Fin', 'aux_form_dist_Inf', 'aux_form_dist_Part', 'aux_num_pers_dist_+', 'aux_num_pers_dist_Sing+3', 'verbal_head_per_sent', 'verbal_root_perc', 'avg_verb_edges', 'verb_edges_dist_0', 'verb_edges_dist_1', 'verb_edges_dist_2', 'verb_edges_dist_3', 'verb_edges_dist_4', 'verb_edges_dist_5', 'verb_edges_dist_6', 'avg_max_depth', 'avg_token_per_clause', 'avg_max_links_len', 'avg_links_len', 'max_links_len', 'avg_prepositional_chain_len', 'n_prepositional_chains', 'prep_dist_1', 'prep_dist_2', 'prep_dist_3', 'obj_pre', 'obj_post', 'subj_pre', 'subj_post', 'dep_dist_acl', 'dep_dist_acl:relcl', 'dep_dist_advcl', 'dep_dist_advmod', 'dep_dist_amod', 'dep_dist_appos', 'dep_dist_aux', 'dep_dist_aux:pass', 'dep_dist_case', 'dep_dist_cc', 'dep_dist_ccomp', 'dep_dist_compound', 'dep_dist_compound:prt', 'dep_dist_conj', 'dep_dist_cop', 'dep_dist_csubj', 'dep_dist_det', 'dep_dist_det:predet', 'dep_dist_discourse', 'dep_dist_expl', 'dep_dist_fixed', 'dep_dist_mark', 'dep_dist_nmod', 'dep_dist_nmod:poss', 'dep_dist_nsubj', 'dep_dist_nsubj:pass', 'dep_dist_nummod', 'dep_dist_obj', 'dep_dist_obl', 'dep_dist_obl:npmod', 'dep_dist_parataxis', 'dep_dist_punct', 'dep_dist_root', 'dep_dist_xcomp', 'principal_proposition_dist', 'subordinate_proposition_dist', 'subordinate_post', 'subordinate_pre', 'avg_subordinate_chain_len', 'subordinate_dist_1', 'subordinate_dist_2', 'subordinate_dist_3', 'subordinate_dist_4']
+
+First few rows:
+
+                                           Filename  n_sentences  n_tokens  \
+0   ibm-granite_granite-3.2-8b-instruct_1_13.conllu            2        66   
+1    meta-llama_Meta-Llama-3-8B-Instruct_1_7.conllu            2       105   
+2  mistralai_Ministral-8B-Instruct-2410_1_10.conllu            2        86   
+3    ibm-granite_granite-3.2-8b-instruct_1_8.conllu            2       103   
+4                Qwen_Qwen2-7B-Instruct_1_17.conllu            2        74   
+
+   tokens_per_sent  char_per_tok  ttr_lemma_chunks_100  ttr_form_chunks_100  \
+0             33.0      5.034483                   0.0                  0.0   
+1             52.5      4.565217                   0.0                  0.0   
+2             43.0      4.459459                   0.0                  0.0   
+3             51.5      4.261364                   0.0                  0.0   
+4             37.0      4.196970                   0.0                  0.0   
+
+   upos_dist_ADJ  upos_dist_ADP  upos_dist_ADV  ...  dep_dist_xcomp  \
+0       7.575758      12.121212       3.030303  ...        0.000000   
+1       3.809524       8.571429       1.904762  ...        0.000000   
+2       1.162791      12.790698       2.325581  ...        0.000000   
+3       5.825243       9.708738       2.912621  ...        0.000000   
+4       4.054054       8.108108       2.702703  ...        2.702703   
+
+   principal_proposition_dist  subordinate_proposition_dist  subordinate_post  \
+0                   50.000000                     50.000000             100.0   
+1                   50.000000                     50.000000             100.0   
+2                   40.000000                     60.000000             100.0   
+3                   50.000000                     50.000000             100.0   
+4                   22.222222                     77.777778             100.0   
+
+   subordinate_pre  avg_subordinate_chain_len  subordinate_dist_1  \
+0              0.0                        1.0               100.0   
+1              0.0                        1.0               100.0   
+2              0.0                        1.0               100.0   
+3              0.0                        1.0               100.0   
+4              0.0                        3.5                 0.0   
+
+   subordinate_dist_2  subordinate_dist_3  subordinate_dist_4  
+0                 0.0                 0.0                 0.0  
+1                 0.0                 0.0                 0.0  
+2                 0.0                 0.0                 0.0  
+3                 0.0                 0.0                 0.0  
+4                 0.0                50.0                50.0  
+
+[5 rows x 107 columns]
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+Split completed!
+
+First few rows with new columns:
+
+                                           Filename Metric Metric_Range   LLM  \
+0   ibm-granite_granite-3.2-8b-instruct_1_13.conllu   None         None  None   
+1    meta-llama_Meta-Llama-3-8B-Instruct_1_7.conllu   None         None  None   
+2  mistralai_Ministral-8B-Instruct-2410_1_10.conllu   None         None  None   
+3    ibm-granite_granite-3.2-8b-instruct_1_8.conllu   None         None  None   
+4                Qwen_Qwen2-7B-Instruct_1_17.conllu   None         None  None   
+
+    Run Iteration Unique_ID  n_sentences  n_tokens  tokens_per_sent  ...  \
+0  None      None      None            2        66             33.0  ...   
+1  None      None      None            2       105             52.5  ...   
+2  None      None      None            2        86             43.0  ...   
+3  None      None      None            2       103             51.5  ...   
+4  None      None      None            2        74             37.0  ...   
+
+   dep_dist_xcomp  principal_proposition_dist  subordinate_proposition_dist  \
+0        0.000000                   50.000000                     50.000000   
+1        0.000000                   50.000000                     50.000000   
+2        0.000000                   40.000000                     60.000000   
+3        0.000000                   50.000000                     50.000000   
+4        2.702703                   22.222222                     77.777778   
+
+   subordinate_post  subordinate_pre  avg_subordinate_chain_len  \
+0             100.0              0.0                        1.0   
+1             100.0              0.0                        1.0   
+2             100.0              0.0                        1.0   
+3             100.0              0.0                        1.0   
+4             100.0              0.0                        3.5   
+
+   subordinate_dist_1  subordinate_dist_2  subordinate_dist_3  \
+0               100.0                 0.0                 0.0   
+1               100.0                 0.0                 0.0   
+2               100.0                 0.0                 0.0   
+3               100.0                 0.0                 0.0   
+4                 0.0                 0.0                50.0   
+
+   subordinate_dist_4  
+0                 0.0  
+1                 0.0  
+2                 0.0  
+3                 0.0  
+4                50.0  
+
+[5 rows x 113 columns]
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+Saved updated CSV to: ../data/seed_linguistic_profile_trace_f.csv
+Shape: (100, 113)
+
+Sample of LLM, Run, Iteration columns:
+    LLM   Run Iteration
+0  None  None      None
+1  None  None      None
+2  None  None      None
+3  None  None      None
+4  None  None      None
+5  None  None      None
+6  None  None      None
+7  None  None      None
+8  None  None      None
+9  None  None      None
+
+Ending Cell 6------------------------------------------
+[mié 14 oct 2026 13:40:06 CEST] 03 variability
+Input Notebook:  03_variability_analysis.ipynb
+Output Notebook: /home/quim-motger/prompt-linguistic-variability/data/linguistic_variation_analysis_traceability/03_executed.ipynb
+Working directory: /home/quim-motger/prompt-linguistic-variability/code
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing Cell 2---------------------------------------
+/home/quim-motger/.local/lib/python3.10/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+Output folder: ../data/linguistic_variation_analysis_traceability
+
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+Loading data from: ../data/linguistic_profile_trace_f.csv
+
+Dataset shape: (9000, 125)
+
+Columns: ['Filename', 'Metric', 'Metric_Range', 'LLM', 'Run', 'Iteration', 'Unique_ID', 'n_sentences', 'n_tokens', 'tokens_per_sent']...
+
+First few rows:
+
+                                            Filename  \
+0  principal_proposition_dist_equal_mistralai_Min...   
+1  subordinate_dist_1_equal_tiiuae_Falcon3-7B-Ins...   
+2  verb_edges_dist_5_maximize_ibm-granite_granite...   
+3  principal_proposition_dist_minimize_mistralai_...   
+4  max_links_len_maximize_tiiuae_Falcon3-7B-Instr...   
+
+                       Metric Metric_Range  \
+0  principal_proposition_dist        equal   
+1          subordinate_dist_1        equal   
+2           verb_edges_dist_5     maximize   
+3  principal_proposition_dist     minimize   
+4               max_links_len     maximize   
+
+                                    LLM  Run  Iteration  Unique_ID  \
+0  mistralai/Ministral-8B-Instruct-2410    1          4       1693   
+1            tiiuae/Falcon3-7B-Instruct    1         20       8707   
+2   ibm-granite/granite-3.2-8b-instruct    1          5       2045   
+3  mistralai/Ministral-8B-Instruct-2410    1         18       7992   
+4            tiiuae/Falcon3-7B-Instruct    1         17       7310   
+
+   n_sentences  n_tokens  tokens_per_sent  ...  principal_proposition_dist  \
+0            2        81             40.5  ...                   50.000000   
+1            2        71             35.5  ...                   40.000000   
+2            2        47             23.5  ...                   50.000000   
+3            2        58             29.0  ...                   28.571429   
+4            2        86             43.0  ...                   40.000000   
+
+   subordinate_proposition_dist  subordinate_post  subordinate_pre  \
+0                     50.000000             100.0              0.0   
+1                     60.000000             100.0              0.0   
+2                     50.000000             100.0              0.0   
+3                     71.428571             100.0              0.0   
+4                     60.000000             100.0              0.0   
+
+   avg_subordinate_chain_len  subordinate_dist_1  subordinate_dist_2  \
+0                        1.0               100.0                 0.0   
+1                        1.0               100.0                 0.0   
+2                        1.0               100.0                 0.0   
+3                        2.5                50.0                 0.0   
+4                        1.0               100.0                 0.0   
+
+   subordinate_dist_3  subordinate_dist_4  subordinate_dist_5  
+0                 0.0                 0.0                 0.0  
+1                 0.0                 0.0                 0.0  
+2                 0.0                 0.0                 0.0  
+3                 0.0                50.0                 0.0  
+4                 0.0                 0.0                 0.0  
+
+[5 rows x 125 columns]
+Ending Cell 6------------------------------------------
+Executing Cell 7---------------------------------------
+Loading allowed metrics from: ../data/group_features_raw_tree_verb_sub.json
+
+Allowed metrics from ../data/group_features_raw_tree_verb_sub.json:
+  RawText: ['n_tokens', 'char_per_tok', 'n_sentences', 'tokens_per_sent']
+  TreeStructure: ['avg_token_per_clause', 'avg_links_len', 'max_links_len', 'avg_max_links_len', 'avg_max_depth', 'n_prepositional_chains', 'avg_prepositional_chain_len', 'prep_dist_1', 'prep_dist_2']
+  VerbPredicate: ['verbal_head_per_sent', 'verbal_root_perc', 'verb_edges_dist_1', 'verb_edges_dist_2', 'verb_edges_dist_4', 'verb_edges_dist_3', 'avg_verb_edges', 'verb_edges_dist_0', 'verb_edges_dist_5']
+  Subord: ['subordinate_dist_1', 'avg_subordinate_chain_len', 'principal_proposition_dist', 'subordinate_proposition_dist', 'subordinate_post', 'subordinate_pre', 'subordinate_dist_2', 'subordinate_dist_3']
+
+Total columns in CSV: 118
+Filtered metrics to analyze: 30
+
+Metrics to analyze:
+1. n_sentences
+2. n_tokens
+3. tokens_per_sent
+4. char_per_tok
+5. verbal_head_per_sent
+6. verbal_root_perc
+7. avg_verb_edges
+8. verb_edges_dist_0
+9. verb_edges_dist_1
+10. verb_edges_dist_2
+11. verb_edges_dist_3
+12. verb_edges_dist_4
+13. verb_edges_dist_5
+14. avg_max_depth
+15. avg_token_per_clause
+16. avg_max_links_len
+17. avg_links_len
+18. max_links_len
+19. avg_prepositional_chain_len
+20. n_prepositional_chains
+21. prep_dist_1
+22. prep_dist_2
+23. principal_proposition_dist
+24. subordinate_proposition_dist
+25. subordinate_post
+26. subordinate_pre
+27. avg_subordinate_chain_len
+28. subordinate_dist_1
+29. subordinate_dist_2
+30. subordinate_dist_3
+
+Ending Cell 7------------------------------------------
+Executing Cell 8---------------------------------------
+Variation ranges in dataset:
+Metric_Range
+equal       3000
+maximize    3000
+minimize    3000
+Name: count, dtype: int64
+
+Metrics in dataset:
+Metric
+principal_proposition_dist      300
+subordinate_dist_1              300
+verb_edges_dist_5               300
+max_links_len                   300
+verb_edges_dist_1               300
+n_prepositional_chains          300
+subordinate_post                300
+char_per_tok                    300
+subordinate_pre                 300
+avg_max_links_len               300
+avg_subordinate_chain_len       300
+avg_token_per_clause            300
+verbal_root_perc                300
+verbal_head_per_sent            300
+prep_dist_2                     300
+avg_links_len                   300
+subordinate_proposition_dist    300
+n_sentences                     300
+avg_max_depth                   300
+n_tokens                        300
+prep_dist_1                     300
+verb_edges_dist_2               300
+avg_verb_edges                  300
+avg_prepositional_chain_len     300
+tokens_per_sent                 300
+verb_edges_dist_4               300
+verb_edges_dist_3               300
+verb_edges_dist_0               300
+subordinate_dist_3              300
+subordinate_dist_2              300
+Name: count, dtype: int64
+
+Ending Cell 8------------------------------------------
+Executing Cell 9---------------------------------------
+Creating boxplots for each metric...
+
+
+✓ Created boxplot for: n_sentences
+
+✓ Created boxplot for: n_tokens
+✓ Created boxplot for: tokens_per_sent
+
+✓ Created boxplot for: char_per_tok
+✓ Created boxplot for: verbal_head_per_sent
+
+✓ Created boxplot for: verbal_root_perc
+✓ Created boxplot for: avg_verb_edges
+
+✓ Created boxplot for: verb_edges_dist_0
+✓ Created boxplot for: verb_edges_dist_1
+
+✓ Created boxplot for: verb_edges_dist_2
+✓ Created boxplot for: verb_edges_dist_3
+
+✓ Created boxplot for: verb_edges_dist_4
+
+✓ Created boxplot for: verb_edges_dist_5
+✓ Created boxplot for: avg_max_depth
+
+✓ Created boxplot for: avg_token_per_clause
+
+✓ Created boxplot for: avg_max_links_len
+✓ Created boxplot for: avg_links_len
+
+✓ Created boxplot for: max_links_len
+✓ Created boxplot for: avg_prepositional_chain_len
+
+✓ Created boxplot for: n_prepositional_chains
+✓ Created boxplot for: prep_dist_1
+
+✓ Created boxplot for: prep_dist_2
+✓ Created boxplot for: principal_proposition_dist
+
+✓ Created boxplot for: subordinate_proposition_dist
+✓ Created boxplot for: subordinate_post
+
+✓ Created boxplot for: subordinate_pre
+
+✓ Created boxplot for: avg_subordinate_chain_len
+✓ Created boxplot for: subordinate_dist_1
+
+✓ Created boxplot for: subordinate_dist_2
+✓ Created boxplot for: subordinate_dist_3
+
+Successfully created 30 boxplots
+
+Ending Cell 9------------------------------------------
+Executing Cell 10--------------------------------------
+
+Creating combined figure with all boxplots...
+
+✓ Combined figure saved to: ../data/linguistic_variation_analysis_traceability/boxplot_all_metrics_combined.png
+
+Ending Cell 10-----------------------------------------
+Executing Cell 11--------------------------------------
+
+Generating summary statistics...
+✓ Summary statistics saved to: ../data/linguistic_variation_analysis_traceability/summary_statistics.csv
+
+First few rows of summary statistics:
+
+            Metric Variation_Range  Count       Mean    Median        Std  \
+0      n_sentences        minimize   3000   2.041667   2.00000   0.377683   
+1      n_sentences           equal   3000   2.001000   2.00000   0.031612   
+2      n_sentences        maximize   3000   2.090333   2.00000   0.531288   
+3         n_tokens        minimize   3000  72.789333  72.00000  19.928489   
+4         n_tokens           equal   3000  83.010333  84.00000  18.702464   
+5         n_tokens        maximize   3000  89.782667  91.00000  21.210502   
+6  tokens_per_sent        minimize   3000  36.191694  35.50000  10.404964   
+7  tokens_per_sent           equal   3000  41.489444  42.00000   9.354039   
+8  tokens_per_sent        maximize   3000  43.849631  44.50000  10.909314   
+9     char_per_tok        minimize   3000   4.657965   4.55717   0.462996   
+
+         Min         Max         Q1          Q3  
+0   1.000000    7.000000   2.000000    2.000000  
+1   2.000000    3.000000   2.000000    2.000000  
+2   1.000000   10.000000   2.000000    2.000000  
+3  23.000000  133.000000  57.000000   89.000000  
+4  32.000000  156.000000  66.000000   98.000000  
+5  40.000000  185.000000  73.000000  105.000000  
+6  11.500000   87.000000  28.500000   44.500000  
+7  16.000000   78.000000  33.000000   49.000000  
+8  14.500000   92.500000  35.000000   52.000000  
+9   3.339286    6.163265   4.351997    4.911594  
+Ending Cell 11-----------------------------------------
+Executing Cell 12--------------------------------------
+
+============================================================
+ANALYSIS COMPLETE
+============================================================
+
+Total metrics analyzed: 30
+Individual boxplots saved: 30
+Combined figure: 1
+Summary statistics file: 1
+
+All outputs saved to: ../data/linguistic_variation_analysis_traceability
+
+Metrics analyzed: n_sentences, n_tokens, tokens_per_sent, char_per_tok, verbal_head_per_sent, verbal_root_perc, avg_verb_edges, verb_edges_dist_0, verb_edges_dist_1, verb_edges_dist_2, verb_edges_dist_3, verb_edges_dist_4, verb_edges_dist_5, avg_max_depth, avg_token_per_clause, avg_max_links_len, avg_links_len, max_links_len, avg_prepositional_chain_len, n_prepositional_chains, prep_dist_1, prep_dist_2, principal_proposition_dist, subordinate_proposition_dist, subordinate_post, subordinate_pre, avg_subordinate_chain_len, subordinate_dist_1, subordinate_dist_2, subordinate_dist_3
+
+Ending Cell 12-----------------------------------------
+Executing Cell 13--------------------------------------
+<Figure size 1710x480 with 9 Axes>
+✓ Saved Figure 1: ../data/linguistic_variation_analysis_traceability/boxplot_family_normalized_targeted_vs_nontargeted.png
+
+<Figure size 1250x460 with 2 Axes>
+✓ Saved Figure 2: ../data/linguistic_variation_analysis_traceability/boxplot_summary_targeted_vs_nontargeted_normalized.png
+Families plotted: 9
+Targeted families: ['RawText', 'Subord', 'TreeStructure', 'VerbPredicate']
+
+Ending Cell 13-----------------------------------------
+Executing Cell 14--------------------------------------
+Ending Cell 14-----------------------------------------
+Executing Cell 15--------------------------------------
+<Figure size 1600x480 with 4 Axes>
+✓ Saved figure: ../data/linguistic_variation_analysis_traceability/boxplot_targeted_families_raw_values.png
+Targeted families plotted: ['Raw text', 'Parse tree structure', 'Verbal predicate structure', 'Subordination']
+
+Ending Cell 15-----------------------------------------
+Executing Cell 16--------------------------------------
+Ending Cell 16-----------------------------------------
+Executing Cell 17--------------------------------------
+Created figures: 30
+Skipped metrics (missing data in one or more categories): 0
+Output folder: ../data/linguistic_variation_analysis_traceability/per_metric_boxplots_raw
+First created metrics: ['n_tokens', 'char_per_tok', 'n_sentences', 'tokens_per_sent', 'avg_token_per_clause', 'avg_links_len', 'max_links_len', 'avg_max_links_len', 'avg_max_depth', 'n_prepositional_chains']
+
+Ending Cell 17-----------------------------------------
+Executing Cell 18--------------------------------------
+<Figure size 1200x900 with 30 Axes>
+Displayed 30 metric boxplots (no files saved).
+
+Ending Cell 18-----------------------------------------
+Executing Cell 19--------------------------------------
+<Figure size 1080x900 with 30 Axes>
+Displayed 30 boxplots in a 6×5 grid (30 metrics).
+
+Ending Cell 19-----------------------------------------
+Executing Cell 20--------------------------------------
+========================================================================
+QUANTITATIVE EFFECTIVENESS SUMMARY (TARGETED LINGUISTIC METRICS)
+========================================================================
+Metrics analyzed: 30
+Minimize success: 36.7%
+Maximize success: 43.3%
+Bidirectional success (both minimize+maximize): 23.3%
+Equal closer to baseline than extremes: 76.7%
+Median variability gain (IQR controlled / IQR baseline): 1.00x
+Metrics with IQR gain > 1: 36.4%
+========================================================================
+
+Family-level summary:
+
+          family  n_metrics  pct_minimize_success  pct_maximize_success  \
+0        RawText          4             75.000000            100.000000   
+1         Subord          8             12.500000             37.500000   
+2  TreeStructure          9             55.555556             44.444444   
+3  VerbPredicate          9             22.222222             22.222222   
+
+   pct_bidirectional_success  pct_equal_closer  
+0                  75.000000        100.000000  
+1                  12.500000         87.500000  
+2                  33.333333         66.666667  
+3                   0.000000         66.666667  
+Metric-level summary (rounded):
+
+           family                        metric  baseline_median  \
+1         RawText                  char_per_tok            4.607   
+2         RawText                   n_sentences            2.000   
+0         RawText                      n_tokens           87.000   
+3         RawText               tokens_per_sent           43.500   
+23         Subord     avg_subordinate_chain_len            1.000   
+24         Subord    principal_proposition_dist           40.000   
+22         Subord            subordinate_dist_1          100.000   
+28         Subord            subordinate_dist_2            0.000   
+29         Subord            subordinate_dist_3            0.000   
+26         Subord              subordinate_post          100.000   
+27         Subord               subordinate_pre            0.000   
+25         Subord  subordinate_proposition_dist           60.000   
+5   TreeStructure                 avg_links_len            4.323   
+8   TreeStructure                 avg_max_depth            5.500   
+7   TreeStructure             avg_max_links_len           34.750   
+10  TreeStructure   avg_prepositional_chain_len            1.000   
+4   TreeStructure          avg_token_per_clause           12.465   
+6   TreeStructure                 max_links_len           46.500   
+9   TreeStructure        n_prepositional_chains            2.000   
+11  TreeStructure                   prep_dist_1          100.000   
+12  TreeStructure                   prep_dist_2            0.000   
+19  VerbPredicate                avg_verb_edges            3.000   
+20  VerbPredicate             verb_edges_dist_0            0.000   
+15  VerbPredicate             verb_edges_dist_1            0.000   
+16  VerbPredicate             verb_edges_dist_2            0.000   
+18  VerbPredicate             verb_edges_dist_3           16.667   
+17  VerbPredicate             verb_edges_dist_4           16.667   
+21  VerbPredicate             verb_edges_dist_5           11.806   
+13  VerbPredicate          verbal_head_per_sent            4.000   
+14  VerbPredicate              verbal_root_perc          100.000   
+
+    minimize_median  equal_median  maximize_median  success_minimize  \
+1             4.238         4.649            5.259              True   
+2             2.000         2.000            4.000             False   
+0            59.000        84.500           95.500              True   
+3            21.500        42.250           50.500              True   
+23            1.000         1.000            1.200             False   
+24           50.000        40.000           40.000             False   
+22          100.000       100.000          100.000             False   
+28            0.000         0.000            0.000             False   
+29            0.000         0.000            0.000             False   
+26          100.000       100.000          100.000             False   
+27            0.000       100.000          100.000             False   
+25           50.000        60.000           66.667              True   
+5             3.769         4.121            4.135              True   
+8             5.250         5.500            6.000              True   
+7            25.000        31.750           34.500              True   
+10            1.000         1.000            1.000             False   
+4            10.208        12.500           12.817              True   
+6            34.000        42.000           50.000              True   
+9             2.000         2.000            3.000             False   
+11          100.000       100.000          100.000             False   
+12            0.000         0.000            0.000             False   
+19            3.071         3.167            3.000             False   
+20            0.000         0.000            0.000             False   
+15            0.000         0.000            0.000             False   
+16           12.500         0.000            0.000             False   
+18           25.000        25.000           25.000             False   
+17           25.000        25.000           21.111             False   
+21            0.000        14.286           11.111              True   
+13            3.000         3.000            3.000              True   
+14          100.000       100.000          100.000             False   
+
+    success_maximize  success_both  equal_closer_to_baseline  baseline_iqr  \
+1               True          True                      True         0.477   
+2               True         False                      True         0.000   
+0               True          True                      True        28.000   
+3               True          True                      True        14.000   
+23              True         False                      True         0.333   
+24             False         False                      True        16.667   
+22             False         False                      True        33.333   
+28             False         False                      True        25.000   
+29             False         False                      True         0.000   
+26             False         False                      True         0.000   
+27              True         False                     False         0.000   
+25              True          True                      True        16.667   
+5              False         False                     False         0.714   
+8               True          True                      True         1.500   
+7              False         False                     False        15.125   
+10             False         False                      True         0.000   
+4               True          True                      True         4.750   
+6               True          True                     False        16.750   
+9               True         False                      True         3.000   
+11             False         False                      True         0.000   
+12             False         False                      True         0.000   
+19             False         False                     False         1.750   
+20             False         False                      True        16.667   
+15             False         False                      True        16.667   
+16             False         False                      True        17.500   
+18              True         False                      True        33.333   
+17              True         False                     False        33.333   
+21             False         False                     False        29.762   
+13             False         False                      True         2.500   
+14             False         False                      True         0.000   
+
+    controlled_iqr  iqr_gain_ratio  
+1            0.893           1.872  
+2            2.000             NaN  
+0           36.250           1.295  
+3           23.000           1.643  
+23           0.250           0.750  
+24          16.667           1.000  
+22          25.000           0.750  
+28           4.167           0.167  
+29           0.000             NaN  
+26           0.000             NaN  
+27         100.000             NaN  
+25          16.667           1.000  
+5            0.879           1.231  
+8            1.500           1.000  
+7           17.500           1.157  
+10           0.000             NaN  
+4            4.974           1.047  
+6           19.250           1.149  
+9            3.000           1.000  
+11          50.000             NaN  
+12           0.000             NaN  
+19           0.808           0.462  
+20          14.286           0.857  
+15          12.500           0.750  
+16          25.000           1.429  
+18          25.000           0.750  
+17          27.500           0.825  
+21          25.000           0.840  
+13           2.000           0.800  
+14           0.000             NaN  
+
+Suggested report sentence:
+Controlled paraphrasing achieved directional shifts for 36.7% of targeted metrics in minimize mode and 43.3% in maximize mode; 23.3% shifted correctly in both directions.
+
+Ending Cell 20-----------------------------------------
+[mié 14 oct 2026 13:40:30 CEST] 05 regression (long)
+Input Notebook:  05_regression_modelling.ipynb
+Output Notebook: /home/quim-motger/prompt-linguistic-variability/data/regression_results_traceability/05_executed.ipynb
+Working directory: /home/quim-motger/prompt-linguistic-variability/code
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing Cell 2---------------------------------------
+
+[1m[[0m[34;49mnotice[0m[1;39;49m][0m[39;49m A new release of pip is available: [0m[31;49m26.1.1[0m[39;49m -> [0m[32;49m26.2.1[0m
+[1m[[0m[34;49mnotice[0m[1;39;49m][0m[39;49m To update, run: [0m[32;49mpython3.10 -m pip install --upgrade pip[0m
+
+Note: you may need to restart the kernel to use updated packages.
+
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+/home/quim-motger/.local/lib/python3.10/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+
+/home/quim-motger/.local/lib/python3.10/site-packages/tqdm/auto.py:21: TqdmWarning: IProgress not found. Please update jupyter and ipywidgets. See https://ipywidgets.readthedocs.io/en/stable/user_install.html
+  from .autonotebook import tqdm as notebook_tqdm
+
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+Ending Cell 6------------------------------------------
+Executing Cell 7---------------------------------------
+Profiling shape: (9000, 125)
+Metrics shape: (9000, 28)
+
+Profiling key columns: ['Metric', 'Metric_Range', 'LLM', 'Run', 'Iteration']
+Metrics key columns: ['Variation_Metric', 'Variation_Range', 'LLM', 'Run', 'Iteration']
+
+Ending Cell 7------------------------------------------
+Executing Cell 8---------------------------------------
+Unique key tuples in linguistic data: 9000
+Unique key tuples in performance data: 9000
+Unique key tuples after merge: 9000
+Merged shape: (9000, 150)
+
+Left-only rows (linguistic without outcome): 0
+
+             Variation_Metric Variation_Range                              LLM_ling                              LLM_perf  Run  Iteration
+0  principal_proposition_dist           equal  mistralai/Ministral-8B-Instruct-2410  mistralai/Ministral-8B-Instruct-2410    1          4
+1          subordinate_dist_1           equal            tiiuae/Falcon3-7B-Instruct            tiiuae/Falcon3-7B-Instruct    1         20
+2           verb_edges_dist_5        maximize   ibm-granite/granite-3.2-8b-instruct   ibm-granite/granite-3.2-8b-instruct    1          5
+3  principal_proposition_dist        minimize  mistralai/Ministral-8B-Instruct-2410  mistralai/Ministral-8B-Instruct-2410    1         18
+4               max_links_len        maximize            tiiuae/Falcon3-7B-Instruct            tiiuae/Falcon3-7B-Instruct    1         17
+Ending Cell 8------------------------------------------
+Executing Cell 9---------------------------------------
+Ending Cell 9------------------------------------------
+Executing Cell 10--------------------------------------
+Rows available for modeling: 9000
+Number of linguistic numeric features: 118
+Example features: ['n_sentences', 'n_tokens', 'tokens_per_sent', 'char_per_tok', 'ttr_lemma_chunks_100', 'ttr_form_chunks_100', 'upos_dist_ADJ', 'upos_dist_ADP', 'upos_dist_ADV', 'upos_dist_AUX']
+
+                count      mean       std       min       25%       50%       75%       max
+Average_F1     9000.0  0.630906  0.324846  0.009145  0.481043  0.695576  0.927216  0.967540
+Average_F2     9000.0  0.583528  0.334734  0.010223  0.375332  0.602084  0.914405  0.969528
+Avg_Precision  9000.0  0.959628  0.003649  0.932411  0.957281  0.960224  0.962922  0.970035
+Avg_Recall     9000.0  0.576770  0.328250  0.041003  0.353822  0.574759  0.908547  0.971884
+Ending Cell 10-----------------------------------------
+Executing Cell 11--------------------------------------
+Ending Cell 11-----------------------------------------
+Executing Cell 12--------------------------------------
+Number of strata: 90
+Min stratum size: 100
+Max stratum size: 100
+
+                                      count
+subordinate_dist_3__maximize            100
+subordinate_dist_1__equal               100
+verb_edges_dist_5__maximize             100
+principal_proposition_dist__minimize    100
+max_links_len__maximize                 100
+verb_edges_dist_1__equal                100
+n_prepositional_chains__minimize        100
+subordinate_post__minimize              100
+char_per_tok__equal                     100
+principal_proposition_dist__equal       100
+Using StratifiedKFold(n_splits=10, shuffle=True, random_state=42)
+
+Ending Cell 12-----------------------------------------
+Executing Cell 13--------------------------------------
+Configured models:
+- Decision Tree
+- Linear SVM
+- Random Forest
+- Gradient Boosting
+- Multi-layer Perceptron
+Randomized search iterations per model: 20
+APPLY_HYPERPARAM_TUNING=True
+USE_SAVED_TUNING_PARAMS=True
+RUN_STATISTICAL_SIGNIFICANCE_ANALYSIS=True
+
+Ending Cell 13-----------------------------------------
+Executing Cell 14--------------------------------------
+Ending Cell 14-----------------------------------------
+Executing Cell 15--------------------------------------
+[2026-10-14 13:40:33] [TUNING] Starting hyperparameter search for 20 target-model jobs
+[2026-10-14 13:40:33] [MODEL-CV] Target=Average_F1 | samples=9000 | models=5
+
+[2026-10-14 13:40:36] [MODEL-CV] Done 1/20 | target=Average_F1 model=Decision Tree | job=3.8s | elapsed=3.8s | ETA=1m 11.7s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+[2026-10-14 13:46:57] [MODEL-CV] Done 2/20 | target=Average_F1 model=Linear SVM | job=6m 20.5s | elapsed=6m 24.2s | ETA=57m 38.0s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-14 13:48:49] [MODEL-CV] Done 3/20 | target=Average_F1 model=Random Forest | job=1m 52.2s | elapsed=8m 16.4s | ETA=46m 53.0s
+
+[2026-10-14 13:50:29] [MODEL-CV] Done 4/20 | target=Average_F1 model=Gradient Boosting | job=1m 39.9s | elapsed=9m 56.3s | ETA=39m 45.4s
+
+[2026-10-14 13:51:27] [MODEL-CV] Done 5/20 | target=Average_F1 model=Multi-layer Perceptron | job=57.7s | elapsed=10m 54.1s | ETA=32m 42.3s
+[2026-10-14 13:51:27] [MODEL-CV] Finished target=Average_F1 in 10m 54.1s
+[2026-10-14 13:51:27] [MODEL-CV] Target=Average_F2 | samples=9000 | models=5
+
+[2026-10-14 13:51:29] [MODEL-CV] Done 6/20 | target=Average_F2 model=Decision Tree | job=2.7s | elapsed=10m 56.8s | ETA=25m 32.6s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+[2026-10-14 13:58:08] [MODEL-CV] Done 7/20 | target=Average_F2 model=Linear SVM | job=6m 38.8s | elapsed=17m 35.7s | ETA=32m 40.6s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-14 14:00:08] [MODEL-CV] Done 8/20 | target=Average_F2 model=Random Forest | job=2m 0.1s | elapsed=19m 35.8s | ETA=29m 23.6s
+
+[2026-10-14 14:01:48] [MODEL-CV] Done 9/20 | target=Average_F2 model=Gradient Boosting | job=1m 39.8s | elapsed=21m 15.6s | ETA=25m 59.0s
+
+[2026-10-14 14:02:45] [MODEL-CV] Done 10/20 | target=Average_F2 model=Multi-layer Perceptron | job=56.4s | elapsed=22m 12.0s | ETA=22m 12.0s
+[2026-10-14 14:02:45] [MODEL-CV] Finished target=Average_F2 in 11m 17.9s
+[2026-10-14 14:02:45] [MODEL-CV] Target=Avg_Precision | samples=9000 | models=5
+
+[2026-10-14 14:02:48] [MODEL-CV] Done 11/20 | target=Avg_Precision model=Decision Tree | job=3.1s | elapsed=22m 15.1s | ETA=18m 12.3s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+[2026-10-14 14:11:34] [MODEL-CV] Done 12/20 | target=Avg_Precision model=Linear SVM | job=8m 46.8s | elapsed=31m 1.9s | ETA=20m 41.2s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-14 14:13:23] [MODEL-CV] Done 13/20 | target=Avg_Precision model=Random Forest | job=1m 48.9s | elapsed=32m 50.8s | ETA=17m 41.2s
+
+[2026-10-14 14:15:02] [MODEL-CV] Done 14/20 | target=Avg_Precision model=Gradient Boosting | job=1m 39.0s | elapsed=34m 29.8s | ETA=14m 47.1s
+
+[2026-10-14 14:15:54] [MODEL-CV] Done 15/20 | target=Avg_Precision model=Multi-layer Perceptron | job=51.9s | elapsed=35m 21.7s | ETA=11m 47.2s
+[2026-10-14 14:15:54] [MODEL-CV] Finished target=Avg_Precision in 13m 9.7s
+[2026-10-14 14:15:54] [MODEL-CV] Target=Avg_Recall | samples=9000 | models=5
+
+[2026-10-14 14:15:57] [MODEL-CV] Done 16/20 | target=Avg_Recall model=Decision Tree | job=2.8s | elapsed=35m 24.6s | ETA=8m 51.1s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/quim-motger/.local/lib/python3.10/site-packages/sklearn/svm/_base.py:1249: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+
+[2026-10-14 14:22:43] [MODEL-CV] Done 17/20 | target=Avg_Recall model=Linear SVM | job=6m 45.4s | elapsed=42m 10.0s | ETA=7m 26.5s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-14 14:24:43] [MODEL-CV] Done 18/20 | target=Avg_Recall model=Random Forest | job=2m 0.4s | elapsed=44m 10.4s | ETA=4m 54.5s
+
+[2026-10-14 14:26:10] [MODEL-CV] Done 19/20 | target=Avg_Recall model=Gradient Boosting | job=1m 27.4s | elapsed=45m 37.8s | ETA=2m 24.1s
+
+[2026-10-14 14:27:06] [MODEL-CV] Done 20/20 | target=Avg_Recall model=Multi-layer Perceptron | job=55.6s | elapsed=46m 33.3s | ETA=0.0s
+[2026-10-14 14:27:06] [MODEL-CV] Finished target=Avg_Recall in 11m 11.6s
+[2026-10-14 14:27:06] [MODEL-CV] Completed all jobs in 46m 33.3s
+
+           target                   model  n_samples   r2_mean    r2_std  mae_mean   mae_std  rmse_mean  rmse_std
+2      Average_F1           Random Forest       9000  0.207299  0.018191  0.232411  0.004790   0.288957  0.004950
+3      Average_F1       Gradient Boosting       9000  0.179712  0.015743  0.239324  0.005525   0.293964  0.005622
+4      Average_F1  Multi-layer Perceptron       9000  0.130037  0.027035  0.244646  0.006286   0.302705  0.006592
+1      Average_F1              Linear SVM       9000  0.036205  0.015236  0.262066  0.006726   0.318661  0.006493
+0      Average_F1           Decision Tree       9000  0.033492  0.012739  0.262839  0.006428   0.319112  0.006395
+7      Average_F2           Random Forest       9000  0.207550  0.019507  0.244863  0.004720   0.297732  0.003804
+8      Average_F2       Gradient Boosting       9000  0.177382  0.015614  0.254300  0.004953   0.303371  0.004372
+9      Average_F2  Multi-layer Perceptron       9000  0.128522  0.025733  0.258896  0.006386   0.312241  0.006253
+6      Average_F2              Linear SVM       9000  0.037752  0.016630  0.278769  0.006411   0.328132  0.005788
+5      Average_F2           Decision Tree       9000  0.029225  0.014650  0.280052  0.006963   0.329603  0.006620
+12  Avg_Precision           Random Forest       9000  0.146743  0.030064  0.002682  0.000053   0.003368  0.000073
+13  Avg_Precision       Gradient Boosting       9000  0.121106  0.031401  0.002743  0.000047   0.003418  0.000061
+14  Avg_Precision  Multi-layer Perceptron       9000  0.076270  0.022812  0.002812  0.000051   0.003504  0.000059
+10  Avg_Precision           Decision Tree       9000  0.040875  0.024204  0.002896  0.000066   0.003571  0.000069
+11  Avg_Precision              Linear SVM       9000  0.025772  0.013084  0.002936  0.000059   0.003599  0.000065
+17     Avg_Recall           Random Forest       9000  0.206787  0.020596  0.242715  0.004464   0.292114  0.003386
+18     Avg_Recall       Gradient Boosting       9000  0.175136  0.016145  0.250552  0.005395   0.297927  0.004918
+19     Avg_Recall  Multi-layer Perceptron       9000  0.125482  0.025910  0.256945  0.005933   0.306737  0.005773
+16     Avg_Recall              Linear SVM       9000  0.038468  0.016557  0.276574  0.006021   0.321671  0.005392
+15     Avg_Recall           Decision Tree       9000  0.026880  0.014488  0.278541  0.006999   0.323627  0.006390
+           target                   model  search_best_r2                                        best_params
+0      Average_F1           Decision Tree        0.033492  {'model__min_samples_split': 5, 'model__min_sa...
+1      Average_F1              Linear SVM        0.036205  {'model__loss': 'squared_epsilon_insensitive',...
+2      Average_F1           Random Forest        0.207299  {'model__n_estimators': 400, 'model__min_sampl...
+3      Average_F1       Gradient Boosting        0.179712  {'model__subsample': 0.7, 'model__n_estimators...
+4      Average_F1  Multi-layer Perceptron        0.130037  {'model__regressor__learning_rate_init': 0.000...
+5      Average_F2           Decision Tree        0.029225  {'model__min_samples_split': 5, 'model__min_sa...
+6      Average_F2              Linear SVM        0.037752  {'model__loss': 'squared_epsilon_insensitive',...
+7      Average_F2           Random Forest        0.207550  {'model__n_estimators': 600, 'model__min_sampl...
+8      Average_F2       Gradient Boosting        0.177382  {'model__subsample': 0.7, 'model__n_estimators...
+9      Average_F2  Multi-layer Perceptron        0.128522  {'model__regressor__learning_rate_init': 0.000...
+10  Avg_Precision           Decision Tree        0.040875  {'model__min_samples_split': 2, 'model__min_sa...
+11  Avg_Precision              Linear SVM        0.025772  {'model__loss': 'squared_epsilon_insensitive',...
+12  Avg_Precision           Random Forest        0.146743  {'model__n_estimators': 400, 'model__min_sampl...
+13  Avg_Precision       Gradient Boosting        0.121106  {'model__subsample': 0.7, 'model__n_estimators...
+14  Avg_Precision  Multi-layer Perceptron        0.076270  {'model__regressor__learning_rate_init': 0.000...
+15     Avg_Recall           Decision Tree        0.026880  {'model__min_samples_split': 5, 'model__min_sa...
+16     Avg_Recall              Linear SVM        0.038468  {'model__loss': 'squared_epsilon_insensitive',...
+17     Avg_Recall           Random Forest        0.206787  {'model__n_estimators': 600, 'model__min_sampl...
+18     Avg_Recall       Gradient Boosting        0.175136  {'model__subsample': 0.85, 'model__n_estimator...
+19     Avg_Recall  Multi-layer Perceptron        0.125482  {'model__regressor__learning_rate_init': 0.000...
+Ending Cell 15-----------------------------------------
+Executing Cell 16--------------------------------------
+          target          model   r2_mean  mae_mean  rmse_mean  n_samples
+1     Average_F2  Random Forest  0.207550  0.244863   0.297732       9000
+0     Average_F1  Random Forest  0.207299  0.232411   0.288957       9000
+3     Avg_Recall  Random Forest  0.206787  0.242715   0.292114       9000
+2  Avg_Precision  Random Forest  0.146743  0.002682   0.003368       9000
+       target                   model  n_samples   r2_mean    r2_std  mae_mean   mae_std  rmse_mean  rmse_std
+0  Average_F1           Random Forest       9000  0.207299  0.018191  0.232411  0.004790   0.288957  0.004950
+1  Average_F1       Gradient Boosting       9000  0.179712  0.015743  0.239324  0.005525   0.293964  0.005622
+2  Average_F1  Multi-layer Perceptron       9000  0.130037  0.027035  0.244646  0.006286   0.302705  0.006592
+3  Average_F1              Linear SVM       9000  0.036205  0.015236  0.262066  0.006726   0.318661  0.006493
+4  Average_F1           Decision Tree       9000  0.033492  0.012739  0.262839  0.006428   0.319112  0.006395
+Ending Cell 16-----------------------------------------
+Executing Cell 17--------------------------------------
+metric                                    R2     MAE    RMSE
+target        model                                         
+Average_F1    Decision Tree           0.0335  0.2628  0.3191
+              Gradient Boosting       0.1797  0.2393  0.2940
+              Linear SVM              0.0362  0.2621  0.3187
+              Multi-layer Perceptron  0.1300  0.2446  0.3027
+              Random Forest           0.2073  0.2324  0.2890
+Average_F2    Decision Tree           0.0292  0.2801  0.3296
+              Gradient Boosting       0.1774  0.2543  0.3034
+              Linear SVM              0.0378  0.2788  0.3281
+              Multi-layer Perceptron  0.1285  0.2589  0.3122
+              Random Forest           0.2076  0.2449  0.2977
+Avg_Precision Decision Tree           0.0409  0.0029  0.0036
+              Gradient Boosting       0.1211  0.0027  0.0034
+              Linear SVM              0.0258  0.0029  0.0036
+              Multi-layer Perceptron  0.0763  0.0028  0.0035
+              Random Forest           0.1467  0.0027  0.0034
+Avg_Recall    Decision Tree           0.0269  0.2785  0.3236
+              Gradient Boosting       0.1751  0.2506  0.2979
+              Linear SVM              0.0385  0.2766  0.3217
+              Multi-layer Perceptron  0.1255  0.2569  0.3067
+              Random Forest           0.2068  0.2427  0.2921
+<Figure size 1050x420 with 2 Axes>
+<Figure size 1050x420 with 2 Axes>
+<Figure size 1050x420 with 2 Axes>
+Ending Cell 17-----------------------------------------
+Executing Cell 18--------------------------------------
+Ending Cell 18-----------------------------------------
+Executing Cell 19--------------------------------------
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+
+Target: Average_F1 | Best model: Random Forest | Top-K: 20
+
+                     feature  importance_mean  importance_std
+11             upos_dist_DET         0.109437        0.000875
+86              dep_dist_det         0.107120        0.000734
+15            upos_dist_PART         0.086669        0.000951
+42  aux_num_pers_dist_Sing+3         0.067786        0.000852
+3               char_per_tok         0.066431        0.000641
+94             dep_dist_mark         0.058586        0.000773
+41       aux_num_pers_dist_+         0.050814        0.000704
+81         dep_dist_compound         0.049365        0.000658
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+
+Target: Average_F2 | Best model: Random Forest | Top-K: 20
+
+                     feature  importance_mean  importance_std
+86              dep_dist_det         0.121837        0.000892
+11             upos_dist_DET         0.114307        0.000578
+42  aux_num_pers_dist_Sing+3         0.082095        0.001143
+3               char_per_tok         0.078659        0.001115
+15            upos_dist_PART         0.071893        0.000756
+94             dep_dist_mark         0.063714        0.000835
+41       aux_num_pers_dist_+         0.056783        0.000745
+81         dep_dist_compound         0.047546        0.000640
+
+Target: Avg_Precision | Best model: Random Forest | Top-K: 20
+
+               feature  importance_mean  importance_std
+97  dep_dist_nmod:poss         0.136887        0.002219
+78         dep_dist_cc         0.091886        0.001617
+15      upos_dist_PART         0.083192        0.001525
+20       upos_dist_SYM         0.069503        0.001517
+73       dep_dist_amod         0.054188        0.000982
+10     upos_dist_CCONJ         0.053015        0.000816
+17     upos_dist_PROPN         0.051591        0.001249
+3         char_per_tok         0.050775        0.000662
+
+Target: Avg_Recall | Best model: Random Forest | Top-K: 20
+
+                     feature  importance_mean  importance_std
+86              dep_dist_det         0.126901        0.000942
+11             upos_dist_DET         0.110998        0.000497
+42  aux_num_pers_dist_Sing+3         0.083313        0.001161
+3               char_per_tok         0.077972        0.001140
+15            upos_dist_PART         0.066123        0.000659
+94             dep_dist_mark         0.062920        0.000726
+41       aux_num_pers_dist_+         0.061481        0.000787
+16            upos_dist_PRON         0.047870        0.000635
+Ending Cell 19-----------------------------------------
+Executing Cell 20--------------------------------------
+<Figure size 900x720 with 1 Axes>
+Ending Cell 20-----------------------------------------
+Executing Cell 21--------------------------------------
+Ending Cell 21-----------------------------------------
+Executing Cell 22--------------------------------------
+Using 250 background data samples could cause slower run times. Consider using shap.sample(data, K) or shap.kmeans(data, K) to summarize the background as K samples.
+
+  0%|          | 0/120 [00:00<?, ?it/s]
+  2%|▏         | 2/120 [00:00<00:06, 19.45it/s]
+  5%|▌         | 6/120 [00:00<00:04, 28.27it/s]
+  8%|▊         | 10/120 [00:00<00:03, 31.40it/s]
+ 12%|█▏        | 14/120 [00:00<00:03, 32.92it/s]
+ 15%|█▌        | 18/120 [00:00<00:03, 33.64it/s]
+ 18%|█▊        | 22/120 [00:00<00:02, 34.30it/s]
+ 22%|██▏       | 26/120 [00:00<00:02, 34.67it/s]
+ 25%|██▌       | 30/120 [00:00<00:02, 34.79it/s]
+ 28%|██▊       | 34/120 [00:01<00:02, 34.94it/s]
+ 32%|███▏      | 38/120 [00:01<00:02, 35.09it/s]
+ 35%|███▌      | 42/120 [00:01<00:02, 35.12it/s]
+ 38%|███▊      | 46/120 [00:01<00:02, 35.07it/s]
+ 42%|████▏     | 50/120 [00:01<00:01, 35.17it/s]
+ 45%|████▌     | 54/120 [00:01<00:01, 35.13it/s]
+ 48%|████▊     | 58/120 [00:01<00:01, 35.16it/s]
+ 52%|█████▏    | 62/120 [00:01<00:01, 32.21it/s]
+ 55%|█████▌    | 66/120 [00:01<00:01, 33.06it/s]
+ 58%|█████▊    | 70/120 [00:02<00:01, 33.74it/s]
+ 62%|██████▏   | 74/120 [00:02<00:01, 34.32it/s]
+ 65%|██████▌   | 78/120 [00:02<00:01, 34.56it/s]
+ 68%|██████▊   | 82/120 [00:02<00:01, 34.77it/s]
+ 72%|███████▏  | 86/120 [00:02<00:00, 34.82it/s]
+ 75%|███████▌  | 90/120 [00:02<00:00, 34.94it/s]
+ 78%|███████▊  | 94/120 [00:02<00:00, 34.94it/s]
+ 82%|████████▏ | 98/120 [00:02<00:00, 34.41it/s]
+ 85%|████████▌ | 102/120 [00:02<00:00, 34.57it/s]
+ 88%|████████▊ | 106/120 [00:03<00:00, 34.68it/s]
+ 92%|█████████▏| 110/120 [00:03<00:00, 34.91it/s]
+ 95%|█████████▌| 114/120 [00:03<00:00, 34.94it/s]
+ 98%|█████████▊| 118/120 [00:03<00:00, 35.05it/s]
+100%|██████████| 120/120 [00:03<00:00, 34.26it/s]
+
+
+<Figure size 800x950 with 2 Axes>
+Ending Cell 22-----------------------------------------
+Executing Cell 23--------------------------------------
+                     feature  mean_abs_shap
+0            dep_dist_nummod       0.014473
+1              upos_dist_AUX       0.009132
+2              dep_dist_root       0.009074
+3        verbs_mood_dist_Ind       0.008781
+4         aux_form_dist_Part       0.008494
+5         dep_dist_nmod:poss       0.008137
+6      verbs_tense_dist_Pres       0.007964
+7          dep_dist_aux:pass       0.007908
+8              upos_dist_SYM       0.007785
+9          dep_dist_compound       0.007360
+10             dep_dist_amod       0.007119
+11       aux_tense_dist_Past       0.006920
+12              dep_dist_obj       0.006639
+13             upos_dist_ADP       0.006045
+14         verb_edges_dist_4       0.005566
+15              dep_dist_aux       0.005497
+16                  n_tokens       0.005424
+17               dep_dist_cc       0.005371
+18  aux_num_pers_dist_Sing+3       0.005320
+19             upos_dist_ADV       0.005141
+<Figure size 800x500 with 1 Axes>
+Ending Cell 23-----------------------------------------
+Executing Cell 24--------------------------------------
+Ending Cell 24-----------------------------------------
+Executing Cell 25--------------------------------------
+Ending Cell 25-----------------------------------------
+Executing Cell 26--------------------------------------
+                     feature  importance_mean  importance_std  spearman_rho direction      target          model  rank
+0              upos_dist_DET         0.109324        0.000752      0.104588  positive  Average_F1  Random Forest   1.0
+1               dep_dist_det         0.107115        0.000517      0.107505  positive  Average_F1  Random Forest   2.0
+2             upos_dist_PART         0.086462        0.001003     -0.070448  negative  Average_F1  Random Forest   3.0
+3   aux_num_pers_dist_Sing+3         0.067763        0.000791      0.044637  positive  Average_F1  Random Forest   4.0
+4               char_per_tok         0.066422        0.000695     -0.010085  negative  Average_F1  Random Forest   5.0
+5              dep_dist_mark         0.058757        0.000797      0.023172  positive  Average_F1  Random Forest   6.0
+6        aux_num_pers_dist_+         0.050861        0.000807     -0.072472  negative  Average_F1  Random Forest   7.0
+7          dep_dist_compound         0.049549        0.000665     -0.035298  negative  Average_F1  Random Forest   8.0
+8             upos_dist_PRON         0.047656        0.000774      0.022581  positive  Average_F1  Random Forest   9.0
+9               dep_dist_obl         0.046689        0.000698      0.049073  positive  Average_F1  Random Forest  10.0
+10              dep_dist_aux         0.045353        0.000313     -0.051381  negative  Average_F1  Random Forest  11.0
+11           upos_dist_CCONJ         0.044029        0.000555      0.004325  positive  Average_F1  Random Forest  12.0
+12              dep_dist_obj         0.043061        0.000330     -0.009809  negative  Average_F1  Random Forest  13.0
+13               dep_dist_cc         0.041757        0.000392      0.004246  positive  Average_F1  Random Forest  14.0
+14           dep_dist_advmod         0.039980        0.000196     -0.052822  negative  Average_F1  Random Forest  15.0
+15             dep_dist_nmod         0.036411        0.000325     -0.021647  negative  Average_F1  Random Forest  16.0
+16             dep_dist_amod         0.036156        0.000172      0.012755  positive  Average_F1  Random Forest  17.0
+17             upos_dist_AUX         0.035231        0.000288     -0.031362  negative  Average_F1  Random Forest  18.0
+18           upos_dist_PROPN         0.035014        0.000548      0.019904  positive  Average_F1  Random Forest  19.0
+19            avg_verb_edges         0.034850        0.000455     -0.016626  negative  Average_F1  Random Forest  20.0
+Ending Cell 26-----------------------------------------
+Executing Cell 27--------------------------------------
+                     feature          model  rank  importance_mean  importance_std  spearman_rho direction
+0             avg_verb_edges  Random Forest  20.0         0.034850        0.000455     -0.016626  negative
+1            upos_dist_PROPN  Random Forest  19.0         0.035014        0.000548      0.019904  positive
+2              upos_dist_AUX  Random Forest  18.0         0.035231        0.000288     -0.031362  negative
+3              dep_dist_amod  Random Forest  17.0         0.036156        0.000172      0.012755  positive
+4              dep_dist_nmod  Random Forest  16.0         0.036411        0.000325     -0.021647  negative
+5            dep_dist_advmod  Random Forest  15.0         0.039980        0.000196     -0.052822  negative
+6                dep_dist_cc  Random Forest  14.0         0.041757        0.000392      0.004246  positive
+7               dep_dist_obj  Random Forest  13.0         0.043061        0.000330     -0.009809  negative
+8            upos_dist_CCONJ  Random Forest  12.0         0.044029        0.000555      0.004325  positive
+9               dep_dist_aux  Random Forest  11.0         0.045353        0.000313     -0.051381  negative
+10              dep_dist_obl  Random Forest  10.0         0.046689        0.000698      0.049073  positive
+11            upos_dist_PRON  Random Forest   9.0         0.047656        0.000774      0.022581  positive
+12         dep_dist_compound  Random Forest   8.0         0.049549        0.000665     -0.035298  negative
+13       aux_num_pers_dist_+  Random Forest   7.0         0.050861        0.000807     -0.072472  negative
+14             dep_dist_mark  Random Forest   6.0         0.058757        0.000797      0.023172  positive
+15              char_per_tok  Random Forest   5.0         0.066422        0.000695     -0.010085  negative
+16  aux_num_pers_dist_Sing+3  Random Forest   4.0         0.067763        0.000791      0.044637  positive
+17            upos_dist_PART  Random Forest   3.0         0.086462        0.001003     -0.070448  negative
+18              dep_dist_det  Random Forest   2.0         0.107115        0.000517      0.107505  positive
+19             upos_dist_DET  Random Forest   1.0         0.109324        0.000752      0.104588  positive
+<Figure size 1000x720 with 1 Axes>
+Ending Cell 27-----------------------------------------
+Executing Cell 28--------------------------------------
+                     feature  overall_avg_rank  overall_rank_std  overall_avg_importance  avg_spearman_rho  n_targets direction
+34              dep_dist_det              4.00          5.354126                0.099550          0.076559          4  positive
+91            upos_dist_PART              4.00          1.154701                0.076826         -0.059733          4  negative
+16              char_per_tok              5.25          1.892969                0.068432         -0.006122          4  negative
+42             dep_dist_mark              8.25          4.500000                0.056451          0.029955          4  positive
+87             upos_dist_DET              8.50         13.674794                0.091620          0.074748          4  positive
+26               dep_dist_cc             10.50          5.744563                0.055695         -0.006173          4  negative
+86           upos_dist_CCONJ             10.75          3.403430                0.046271         -0.006468          4  negative
+50              dep_dist_obl             11.25          1.892969                0.044276          0.026652          4  positive
+93           upos_dist_PROPN             11.75          5.251984                0.044325          0.007668          4  positive
+92            upos_dist_PRON             12.25          7.182154                0.044145          0.010962          4  positive
+6   aux_num_pers_dist_Sing+3             13.50         20.338797                0.063347          0.018728          4  positive
+23              dep_dist_aux             13.50          1.914854                0.042798         -0.024685          4  negative
+21             dep_dist_amod             14.00          6.055301                0.041909          0.019719          4  positive
+29         dep_dist_compound             14.25         11.206397                0.043746         -0.029638          4  negative
+85             upos_dist_AUX             16.75          4.193249                0.038842         -0.015005          4  negative
+5        aux_num_pers_dist_+             18.50         23.000000                0.046081         -0.039823          4  negative
+49              dep_dist_obj             19.25         12.500000                0.039539         -0.005464          4  negative
+15            avg_verb_edges             20.00          2.160247                0.036060         -0.015049          4  negative
+20           dep_dist_advmod             20.75          6.500000                0.036672         -0.040180          4  negative
+89            upos_dist_NOUN             21.25          2.629956                0.035557         -0.027343          4  negative
+Ending Cell 28-----------------------------------------
+Executing Cell 29--------------------------------------
+Ending Cell 29-----------------------------------------
+Executing Cell 30--------------------------------------
+Using LLM column: LLM_perf
+LLMs: 5
+
+                                      rows
+LLM_perf                                  
+mistralai/Ministral-8B-Instruct-2410  1800
+tiiuae/Falcon3-7B-Instruct            1800
+ibm-granite/granite-3.2-8b-instruct   1800
+meta-llama/Meta-Llama-3-8B-Instruct   1800
+Qwen/Qwen2-7B-Instruct                1800
+Ending Cell 30-----------------------------------------
+Executing Cell 31--------------------------------------
+LLM-specific result rows: (100, 7)
+
+                   subset      target                   model  n_samples   r2_mean  mae_mean  rmse_mean
+0  Qwen/Qwen2-7B-Instruct  Average_F1           Decision Tree       1800  0.545261  0.033474   0.043196
+1  Qwen/Qwen2-7B-Instruct  Average_F1              Linear SVM       1800  0.621833  0.030853   0.039437
+2  Qwen/Qwen2-7B-Instruct  Average_F1           Random Forest       1800  0.748716  0.024507   0.032148
+3  Qwen/Qwen2-7B-Instruct  Average_F1       Gradient Boosting       1800  0.751087  0.024474   0.031951
+4  Qwen/Qwen2-7B-Instruct  Average_F1  Multi-layer Perceptron       1800  0.680961  0.027519   0.036229
+Ending Cell 31-----------------------------------------
+Executing Cell 32--------------------------------------
+                                  subset         target              model   r2_mean  mae_mean  rmse_mean  n_samples
+0                 Qwen/Qwen2-7B-Instruct     Average_F1  Gradient Boosting  0.751087  0.024474   0.031951       1800
+1                 Qwen/Qwen2-7B-Instruct     Average_F2  Gradient Boosting  0.748024  0.027750   0.036046       1800
+2                 Qwen/Qwen2-7B-Instruct  Avg_Precision      Random Forest  0.183732  0.000876   0.001155       1800
+3                 Qwen/Qwen2-7B-Instruct     Avg_Recall      Random Forest  0.737381  0.028195   0.036620       1800
+4    ibm-granite/granite-3.2-8b-instruct     Average_F1      Random Forest  0.536178  0.001873   0.002522       1800
+5    ibm-granite/granite-3.2-8b-instruct     Average_F2  Gradient Boosting  0.614432  0.002257   0.003150       1800
+6    ibm-granite/granite-3.2-8b-instruct  Avg_Precision      Random Forest  0.221831  0.001657   0.002121       1800
+7    ibm-granite/granite-3.2-8b-instruct     Avg_Recall      Random Forest  0.642516  0.002564   0.003605       1800
+8    meta-llama/Meta-Llama-3-8B-Instruct     Average_F1      Random Forest  0.452725  0.017319   0.024072       1800
+9    meta-llama/Meta-Llama-3-8B-Instruct     Average_F2  Gradient Boosting  0.441856  0.011638   0.016304       1800
+10   meta-llama/Meta-Llama-3-8B-Instruct  Avg_Precision         Linear SVM -0.122458  0.000672   0.001944       1800
+11   meta-llama/Meta-Llama-3-8B-Instruct     Avg_Recall      Random Forest  0.436724  0.009461   0.013341       1800
+12  mistralai/Ministral-8B-Instruct-2410     Average_F1  Gradient Boosting  0.681633  0.041540   0.054321       1800
+13  mistralai/Ministral-8B-Instruct-2410     Average_F2  Gradient Boosting  0.681477  0.041807   0.054984       1800
+14  mistralai/Ministral-8B-Instruct-2410  Avg_Precision      Random Forest  0.073895  0.002558   0.003147       1800
+15  mistralai/Ministral-8B-Instruct-2410     Avg_Recall      Random Forest  0.672854  0.039956   0.053059       1800
+16            tiiuae/Falcon3-7B-Instruct     Average_F1  Gradient Boosting  0.554045  0.009245   0.013981       1800
+17            tiiuae/Falcon3-7B-Instruct     Average_F2  Gradient Boosting  0.576848  0.013392   0.019959       1800
+18            tiiuae/Falcon3-7B-Instruct  Avg_Precision      Random Forest  0.451850  0.001681   0.002109       1800
+19            tiiuae/Falcon3-7B-Instruct     Avg_Recall      Random Forest  0.569181  0.014896   0.022266       1800
+                                 subset   family    avg_r2   avg_mae  avg_rmse
+0                Qwen/Qwen2-7B-Instruct  Quality  0.605056  0.020324  0.026443
+4            tiiuae/Falcon3-7B-Instruct  Quality  0.537981  0.009803  0.014579
+3  mistralai/Ministral-8B-Instruct-2410  Quality  0.527465  0.031465  0.041378
+1   ibm-granite/granite-3.2-8b-instruct  Quality  0.503739  0.002088  0.002850
+2   meta-llama/Meta-Llama-3-8B-Instruct  Quality  0.302212  0.009773  0.013915
+Ending Cell 32-----------------------------------------
+Executing Cell 33--------------------------------------
+<Figure size 1200x480 with 2 Axes>
+Ending Cell 33-----------------------------------------
+Executing Cell 34--------------------------------------
+Ending Cell 34-----------------------------------------
+Executing Cell 35--------------------------------------
+[2026-10-14 14:35:07] [LLM-RANK] Starting feature ranking for 5 LLMs on target=Average_F1
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/pandas/core/nanops.py:1632: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return spearmanr(a, b)[0]
+
+[2026-10-14 14:35:14] [LLM-RANK] Done 1/5 | LLM=Qwen/Qwen2-7B-Instruct | job=7.4s | elapsed=7.4s | ETA=29.4s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+/home/quim-motger/.local/lib/python3.10/site-packages/pandas/core/nanops.py:1632: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return spearmanr(a, b)[0]
+
+[2026-10-14 14:35:22] [LLM-RANK] Done 2/5 | LLM=ibm-granite/granite-3.2-8b-instruct | job=7.1s | elapsed=14.4s | ETA=21.7s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/pandas/core/nanops.py:1632: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return spearmanr(a, b)[0]
+
+[2026-10-14 14:35:29] [LLM-RANK] Done 3/5 | LLM=meta-llama/Meta-Llama-3-8B-Instruct | job=7.1s | elapsed=21.6s | ETA=14.4s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/pandas/core/nanops.py:1632: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return spearmanr(a, b)[0]
+
+[2026-10-14 14:35:36] [LLM-RANK] Done 4/5 | LLM=mistralai/Ministral-8B-Instruct-2410 | job=7.2s | elapsed=28.8s | ETA=7.2s
+
+[2026-10-14 14:35:43] [LLM-RANK] Done 5/5 | LLM=tiiuae/Falcon3-7B-Instruct | job=7.2s | elapsed=35.9s | ETA=0.0s
+[2026-10-14 14:35:43] [LLM-RANK] Completed in 35.9s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/pandas/core/nanops.py:1632: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return spearmanr(a, b)[0]
+
+Ending Cell 35-----------------------------------------
+Executing Cell 36--------------------------------------
+                     feature  importance_mean  importance_std  spearman_rho direction          model  rank                     LLM
+0             upos_dist_PART         0.344517        0.004651     -0.530433  negative  Random Forest   1.0  Qwen/Qwen2-7B-Instruct
+1         dep_dist_nmod:poss         0.093157        0.002592     -0.534444  negative  Random Forest   2.0  Qwen/Qwen2-7B-Instruct
+2               dep_dist_obj         0.081283        0.003845     -0.246291  negative  Random Forest   3.0  Qwen/Qwen2-7B-Instruct
+3        aux_num_pers_dist_+         0.032740        0.002431     -0.181436  negative  Random Forest   4.0  Qwen/Qwen2-7B-Instruct
+4              dep_dist_amod         0.022780        0.001431      0.280315  positive  Random Forest   5.0  Qwen/Qwen2-7B-Instruct
+5               dep_dist_det         0.019670        0.000715      0.243992  positive  Random Forest   6.0  Qwen/Qwen2-7B-Instruct
+6       verbs_form_dist_Part         0.016948        0.001039      0.292753  positive  Random Forest   7.0  Qwen/Qwen2-7B-Instruct
+7              max_links_len         0.015854        0.000824     -0.223359  negative  Random Forest   8.0  Qwen/Qwen2-7B-Instruct
+8   aux_num_pers_dist_Sing+3         0.015316        0.001740      0.083943  positive  Random Forest   9.0  Qwen/Qwen2-7B-Instruct
+9                dep_dist_cc         0.014244        0.000502     -0.066015  negative  Random Forest  10.0  Qwen/Qwen2-7B-Instruct
+10              char_per_tok         0.013990        0.000404      0.103855  positive  Random Forest  11.0  Qwen/Qwen2-7B-Instruct
+11           upos_dist_CCONJ         0.013408        0.000387     -0.066424  negative  Random Forest  12.0  Qwen/Qwen2-7B-Instruct
+12             dep_dist_case         0.010914        0.000336     -0.250181  negative  Random Forest  13.0  Qwen/Qwen2-7B-Instruct
+13             upos_dist_DET         0.010300        0.000306      0.245861  positive  Random Forest  14.0  Qwen/Qwen2-7B-Instruct
+14            dep_dist_punct         0.009814        0.000501      0.241703  positive  Random Forest  15.0  Qwen/Qwen2-7B-Instruct
+15              dep_dist_aux         0.009784        0.000137     -0.166306  negative  Random Forest  16.0  Qwen/Qwen2-7B-Instruct
+16             dep_dist_conj         0.009746        0.000252     -0.236559  negative  Random Forest  17.0  Qwen/Qwen2-7B-Instruct
+17           upos_dist_PUNCT         0.009112        0.000423      0.240633  positive  Random Forest  18.0  Qwen/Qwen2-7B-Instruct
+18       verbs_form_dist_Inf         0.008910        0.000144     -0.309491  negative  Random Forest  19.0  Qwen/Qwen2-7B-Instruct
+19            dep_dist_nsubj         0.008829        0.000218     -0.111013  negative  Random Forest  20.0  Qwen/Qwen2-7B-Instruct
+Ending Cell 36-----------------------------------------
+Executing Cell 37--------------------------------------
+               feature  avg_rank_across_llms  rank_std_across_llms  avg_importance_across_llms  avg_spearman_rho_across_llms  \
+91      upos_dist_PART                   4.2              3.420526                    0.132485                     -0.202757   
+16        char_per_tok                   4.8              4.147288                    0.082253                     -0.074769   
+57       max_links_len                   9.0              3.082207                    0.025703                     -0.118069   
+45  dep_dist_nmod:poss                  11.4             19.957455                    0.093667                     -0.203117   
+86     upos_dist_CCONJ                  11.8              6.797058                    0.039462                     -0.030461   
+26         dep_dist_cc                  12.0              8.803408                    0.049273                     -0.029573   
+34        dep_dist_det                  12.4             12.095454                    0.043493                      0.205208   
+21       dep_dist_amod                  13.4              6.949820                    0.021367                      0.025669   
+9        avg_links_len                  14.8              7.463243                    0.020833                     -0.086335   
+53      dep_dist_punct                  15.0              6.442049                    0.017472                      0.009455   
+96       upos_dist_SYM                  15.6             15.026643                    0.049843                      0.134977   
+49        dep_dist_obj                  16.0             11.157957                    0.029215                      0.004263   
+31       dep_dist_conj                  16.2             12.029131                    0.018537                     -0.082013   
+60            n_tokens                  16.4             15.646086                    0.041725                     -0.134892   
+94     upos_dist_PUNCT                  17.4              9.607289                    0.016576                      0.008034   
+82       upos_dist_ADJ                  18.2              9.121403                    0.016459                     -0.096753   
+87       upos_dist_DET                  18.8             15.482248                    0.019458                      0.202448   
+29   dep_dist_compound                  20.8             14.737707                    0.020097                      0.013435   
+20     dep_dist_advmod                  21.8             11.945711                    0.015135                     -0.063808   
+11   avg_max_links_len                  22.8              6.610598                    0.011634                     -0.112401   
+42       dep_dist_mark                  23.0              4.636809                    0.011621                      0.078109   
+54       dep_dist_root                  24.8             17.005881                    0.017973                      0.135040   
+89      upos_dist_NOUN                  25.2              8.043631                    0.011011                     -0.068182   
+79     tokens_per_sent                  26.2             16.223440                    0.015746                     -0.135040   
+22      dep_dist_appos                  26.6              8.294577                    0.011287                      0.012912   
+46      dep_dist_nsubj                  26.8             12.377399                    0.011141                     -0.051699   
+25       dep_dist_case                  26.8             10.802777                    0.010255                     -0.087281   
+50        dep_dist_obl                  29.6              7.668116                    0.009827                      0.052905   
+36  dep_dist_discourse                  30.2             13.103435                    0.010390                      0.127484   
+92      upos_dist_PRON                  30.4             12.992305                    0.009485                      0.080058   
+
+    positive_share  negative_share direction_consensus  
+91             0.2             0.8            negative  
+16             0.4             0.6            negative  
+57             0.2             0.8            negative  
+45             0.2             0.8            negative  
+86             0.2             0.8            negative  
+26             0.2             0.8            negative  
+34             0.8             0.2            positive  
+21             0.4             0.6            positive  
+9              0.2             0.8            negative  
+53             0.6             0.4            positive  
+96             0.6             0.4            positive  
+49             0.8             0.2            positive  
+31             0.2             0.8            negative  
+60             0.4             0.6            negative  
+94             0.6             0.4            positive  
+82             0.4             0.6            negative  
+87             0.8             0.2            positive  
+29             0.4             0.6            positive  
+20             0.4             0.6            negative  
+11             0.2             0.8            negative  
+42             0.6             0.4            positive  
+54             0.6             0.4            positive  
+89             0.2             0.8            negative  
+79             0.4             0.6            negative  
+22             0.6             0.4            positive  
+46             0.2             0.8            negative  
+25             0.2             0.8            negative  
+50             0.8             0.2            positive  
+36             0.6             0.4            positive  
+92             0.8             0.2            positive  
+<Figure size 1200x700 with 2 Axes>
+Ending Cell 37-----------------------------------------
+Executing Cell 38--------------------------------------
+Ending Cell 38-----------------------------------------
+Executing Cell 39--------------------------------------
+Ending Cell 39-----------------------------------------
+Executing Cell 40--------------------------------------
+           family  raw_features  resolved_features  missing_features  resolved_ratio
+7    SyntacticDep            37                 30                 7        0.810811
+2             POS            33                 18                15        0.545455
+3  VerbInflection            14                 13                 1        0.928571
+5   TreeStructure             9                  9                 0        1.000000
+4   VerbPredicate             9                  9                 0        1.000000
+8          Subord             8                  8                 0        1.000000
+0         RawText             4                  4                 0        1.000000
+6           Order             4                  4                 0        1.000000
+1      Vocabulary             6                  2                 4        0.333333
+Families with >=1 resolved feature: 9 out of 9
+
+Ending Cell 40-----------------------------------------
+Executing Cell 41--------------------------------------
+[2026-10-14 14:35:43] [FAMILY-R2] Starting 40 jobs (4 targets x 10 subsets), permutations=500
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-14 16:52:42] [FAMILY-R2] Done 1/40 | target=Average_F1 subset=ALL_FEATURES | job=2h 16m 58.3s | elapsed=2h 16m 58.3s | ETA=89h 1m 54.9s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-14 17:00:36] [FAMILY-R2] Done 2/40 | target=Average_F1 subset=RawText | job=7m 53.9s | elapsed=2h 24m 52.2s | ETA=45h 52m 32.7s
+
+[2026-10-14 17:02:38] [FAMILY-R2] Done 3/40 | target=Average_F1 subset=Vocabulary | job=2m 2.1s | elapsed=2h 26m 54.3s | ETA=30h 11m 49.8s
+
+[2026-10-14 17:33:53] [FAMILY-R2] Done 4/40 | target=Average_F1 subset=POS | job=31m 15.7s | elapsed=2h 58m 10.1s | ETA=26h 43m 30.5s
+
+[2026-10-14 17:40:11] [FAMILY-R2] Done 5/40 | target=Average_F1 subset=VerbInflection | job=6m 18.0s | elapsed=3h 4m 28.1s | ETA=21h 31m 16.5s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-14 17:48:00] [FAMILY-R2] Done 6/40 | target=Average_F1 subset=VerbPredicate | job=7m 48.3s | elapsed=3h 12m 16.4s | ETA=18h 9m 33.0s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-14 17:59:52] [FAMILY-R2] Done 7/40 | target=Average_F1 subset=TreeStructure | job=11m 52.3s | elapsed=3h 24m 8.7s | ETA=16h 2m 23.9s
+
+[2026-10-14 18:02:05] [FAMILY-R2] Done 8/40 | target=Average_F1 subset=Order | job=2m 12.7s | elapsed=3h 26m 21.5s | ETA=13h 45m 25.8s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-14 18:42:49] [FAMILY-R2] Done 9/40 | target=Average_F1 subset=SyntacticDep | job=40m 44.0s | elapsed=4h 7m 5.5s | ETA=14h 11m 5.5s
+
+[2026-10-14 18:46:05] [FAMILY-R2] Done 10/40 | target=Average_F1 subset=Subord | job=3m 15.9s | elapsed=4h 10m 21.4s | ETA=12h 31m 4.2s
+[2026-10-14 18:46:05] [FAMILY-R2] Finished target=Average_F1 in 4h 10m 21.4s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-14 22:33:21] [FAMILY-R2] Done 11/40 | target=Average_F2 subset=ALL_FEATURES | job=3h 47m 16.0s | elapsed=7h 57m 37.4s | ETA=20h 59m 11.3s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-14 22:46:57] [FAMILY-R2] Done 12/40 | target=Average_F2 subset=RawText | job=13m 36.1s | elapsed=8h 11m 13.5s | ETA=19h 6m 11.6s
+
+[2026-10-14 22:49:56] [FAMILY-R2] Done 13/40 | target=Average_F2 subset=Vocabulary | job=2m 59.4s | elapsed=8h 14m 13.0s | ETA=17h 6m 26.9s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-14 23:45:30] [FAMILY-R2] Done 14/40 | target=Average_F2 subset=POS | job=55m 33.1s | elapsed=9h 9m 46.1s | ETA=17h 0m 59.9s
+
+[2026-10-14 23:56:26] [FAMILY-R2] Done 15/40 | target=Average_F2 subset=VerbInflection | job=10m 56.4s | elapsed=9h 20m 42.5s | ETA=15h 34m 30.8s
+
+[2026-10-15 00:09:57] [FAMILY-R2] Done 16/40 | target=Average_F2 subset=VerbPredicate | job=13m 31.0s | elapsed=9h 34m 13.5s | ETA=14h 21m 20.2s
+
+[2026-10-15 00:31:53] [FAMILY-R2] Done 17/40 | target=Average_F2 subset=TreeStructure | job=21m 56.3s | elapsed=9h 56m 9.8s | ETA=13h 26m 34.4s
+
+[2026-10-15 00:35:21] [FAMILY-R2] Done 18/40 | target=Average_F2 subset=Order | job=3m 28.0s | elapsed=9h 59m 37.8s | ETA=12h 12m 52.9s
+
+[2026-10-15 01:52:11] [FAMILY-R2] Done 19/40 | target=Average_F2 subset=SyntacticDep | job=1h 16m 49.6s | elapsed=11h 16m 27.4s | ETA=12h 27m 39.8s
+
+[2026-10-15 01:57:20] [FAMILY-R2] Done 20/40 | target=Average_F2 subset=Subord | job=5m 9.1s | elapsed=11h 21m 36.5s | ETA=11h 21m 36.5s
+[2026-10-15 01:57:20] [FAMILY-R2] Finished target=Average_F2 in 7h 11m 15.2s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-15 04:08:59] [FAMILY-R2] Done 21/40 | target=Avg_Precision subset=ALL_FEATURES | job=2h 11m 38.9s | elapsed=13h 33m 15.4s | ETA=12h 15m 48.3s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-15 04:17:00] [FAMILY-R2] Done 22/40 | target=Avg_Precision subset=RawText | job=8m 1.4s | elapsed=13h 41m 16.8s | ETA=11h 11m 57.4s
+
+[2026-10-15 04:19:04] [FAMILY-R2] Done 23/40 | target=Avg_Precision subset=Vocabulary | job=2m 3.6s | elapsed=13h 43m 20.5s | ETA=10h 8m 33.4s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-15 04:51:26] [FAMILY-R2] Done 24/40 | target=Avg_Precision subset=POS | job=32m 21.8s | elapsed=14h 15m 42.2s | ETA=9h 30m 28.1s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-15 04:58:03] [FAMILY-R2] Done 25/40 | target=Avg_Precision subset=VerbInflection | job=6m 37.2s | elapsed=14h 22m 19.5s | ETA=8h 37m 23.7s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-15 05:05:59] [FAMILY-R2] Done 26/40 | target=Avg_Precision subset=VerbPredicate | job=7m 56.5s | elapsed=14h 30m 16.0s | ETA=7h 48m 36.3s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-15 05:18:06] [FAMILY-R2] Done 27/40 | target=Avg_Precision subset=TreeStructure | job=12m 6.9s | elapsed=14h 42m 22.9s | ETA=7h 4m 51.0s
+
+[2026-10-15 05:20:24] [FAMILY-R2] Done 28/40 | target=Avg_Precision subset=Order | job=2m 17.5s | elapsed=14h 44m 40.4s | ETA=6h 19m 8.7s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-15 06:02:56] [FAMILY-R2] Done 29/40 | target=Avg_Precision subset=SyntacticDep | job=42m 32.6s | elapsed=15h 27m 13.0s | ETA=5h 51m 42.2s
+
+[2026-10-15 06:06:16] [FAMILY-R2] Done 30/40 | target=Avg_Precision subset=Subord | job=3m 19.4s | elapsed=15h 30m 32.4s | ETA=5h 10m 10.8s
+[2026-10-15 06:06:16] [FAMILY-R2] Finished target=Avg_Precision in 4h 8m 55.9s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-15 09:58:24] [FAMILY-R2] Done 31/40 | target=Avg_Recall subset=ALL_FEATURES | job=3h 52m 7.7s | elapsed=19h 22m 40.1s | ETA=5h 37m 32.9s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-15 10:12:29] [FAMILY-R2] Done 32/40 | target=Avg_Recall subset=RawText | job=14m 5.8s | elapsed=19h 36m 45.9s | ETA=4h 54m 11.5s
+
+[2026-10-15 10:15:34] [FAMILY-R2] Done 33/40 | target=Avg_Recall subset=Vocabulary | job=3m 4.4s | elapsed=19h 39m 50.2s | ETA=4h 10m 16.1s
+
+/home/quim-motger/.local/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py:752: UserWarning: A worker stopped while some jobs were given to the executor. This can be caused by a too short worker timeout or by a memory leak.
+  warnings.warn(
+
+[2026-10-15 11:11:37] [FAMILY-R2] Done 34/40 | target=Avg_Recall subset=POS | job=56m 3.3s | elapsed=20h 35m 53.5s | ETA=3h 38m 5.9s
+
+[2026-10-15 11:22:24] [FAMILY-R2] Done 35/40 | target=Avg_Recall subset=VerbInflection | job=10m 47.5s | elapsed=20h 46m 41.0s | ETA=2h 58m 5.9s
+
+[2026-10-15 11:35:46] [FAMILY-R2] Done 36/40 | target=Avg_Recall subset=VerbPredicate | job=13m 21.1s | elapsed=21h 0m 2.1s | ETA=2h 20m 0.2s
+
+[2026-10-15 11:57:25] [FAMILY-R2] Done 37/40 | target=Avg_Recall subset=TreeStructure | job=21m 39.2s | elapsed=21h 21m 41.2s | ETA=1h 43m 55.2s
+
+[2026-10-15 12:00:50] [FAMILY-R2] Done 38/40 | target=Avg_Recall subset=Order | job=3m 25.7s | elapsed=21h 25m 6.9s | ETA=1h 7m 38.3s
+
+[2026-10-15 13:16:14] [FAMILY-R2] Done 39/40 | target=Avg_Recall subset=SyntacticDep | job=1h 15m 23.7s | elapsed=22h 40m 30.6s | ETA=34m 53.1s
+
+[2026-10-15 13:21:20] [FAMILY-R2] Done 40/40 | target=Avg_Recall subset=Subord | job=5m 5.9s | elapsed=22h 45m 36.5s | ETA=0.0s
+[2026-10-15 13:21:20] [FAMILY-R2] Finished target=Avg_Recall in 7h 15m 4.1s
+[2026-10-15 13:21:20] [FAMILY-R2] Completed all jobs in 22h 45m 36.5s
+
+           target          subset          model  n_features  n_samples   r2_mean    r2_std  mae_mean  rmse_mean  r2_perm_observed  \
+0      Average_F1    ALL_FEATURES  Random Forest         118       9000  0.207299  0.018191  0.232411   0.288957          0.207299   
+8      Average_F1    SyntacticDep  Random Forest          30       9000  0.180075  0.017934  0.236615   0.293897          0.180075   
+3      Average_F1             POS  Random Forest          18       9000  0.165081  0.022983  0.237645   0.296547          0.165081   
+6      Average_F1   TreeStructure  Random Forest           9       9000  0.063533  0.022717  0.256336   0.314105          0.063533   
+4      Average_F1  VerbInflection  Random Forest          13       9000  0.018846  0.020562  0.262816   0.321484          0.018846   
+9      Average_F1          Subord  Random Forest           8       9000 -0.004091  0.010872  0.269951   0.325290         -0.004091   
+7      Average_F1           Order  Random Forest           4       9000 -0.004259  0.004925  0.269348   0.325294         -0.004259   
+2      Average_F1      Vocabulary  Random Forest           2       9000 -0.009998  0.005155  0.270299   0.326222         -0.009998   
+5      Average_F1   VerbPredicate  Random Forest           9       9000 -0.021223  0.028292  0.269975   0.327998         -0.021223   
+1      Average_F1         RawText  Random Forest           4       9000 -0.119790  0.036891  0.281588   0.343434         -0.119790   
+10     Average_F2    ALL_FEATURES  Random Forest         118       9000  0.207550  0.019507  0.244863   0.297732          0.207550   
+18     Average_F2    SyntacticDep  Random Forest          30       9000  0.175967  0.021236  0.250114   0.303614          0.175967   
+13     Average_F2             POS  Random Forest          18       9000  0.166150  0.023389  0.250609   0.305411          0.166150   
+16     Average_F2   TreeStructure  Random Forest           9       9000  0.057341  0.021186  0.271451   0.324767          0.057341   
+14     Average_F2  VerbInflection  Random Forest          13       9000 -0.001004  0.022105  0.280865   0.334629         -0.001004   
+17     Average_F2           Order  Random Forest           4       9000 -0.005826  0.005220  0.286735   0.335497         -0.005826   
+19     Average_F2          Subord  Random Forest           8       9000 -0.008472  0.011486  0.287591   0.335956         -0.008472   
+12     Average_F2      Vocabulary  Random Forest           2       9000 -0.013058  0.005955  0.287580   0.336697         -0.013058   
+15     Average_F2   VerbPredicate  Random Forest           9       9000 -0.051901  0.033751  0.288631   0.343029         -0.051901   
+11     Average_F2         RawText  Random Forest           4       9000 -0.186585  0.044692  0.304329   0.364318         -0.186585   
+20  Avg_Precision    ALL_FEATURES  Random Forest         118       9000  0.146743  0.030064  0.002682   0.003368          0.146743   
+23  Avg_Precision             POS  Random Forest          18       9000  0.115288  0.025972  0.002742   0.003429          0.115288   
+28  Avg_Precision    SyntacticDep  Random Forest          30       9000  0.111500  0.028674  0.002744   0.003436          0.111500   
+26  Avg_Precision   TreeStructure  Random Forest           9       9000  0.044551  0.018328  0.002869   0.003564          0.044551   
+24  Avg_Precision  VerbInflection  Random Forest          13       9000 -0.001938  0.025590  0.002945   0.003649         -0.001938   
+27  Avg_Precision           Order  Random Forest           4       9000 -0.004659  0.006937  0.002980   0.003655         -0.004659   
+22  Avg_Precision      Vocabulary  Random Forest           2       9000 -0.007328  0.010092  0.002976   0.003660         -0.007328   
+29  Avg_Precision          Subord  Random Forest           8       9000 -0.008981  0.009383  0.002978   0.003663         -0.008981   
+25  Avg_Precision   VerbPredicate  Random Forest           9       9000 -0.030753  0.020540  0.002997   0.003702         -0.030753   
+21  Avg_Precision         RawText  Random Forest           4       9000 -0.106994  0.033118  0.003099   0.003836         -0.106994   
+
+    r2_perm_mean_null  r2_perm_std_null  r2_pvalue   elapsed_sec  r2_qvalue_fdr_bh  r2_significant_05  r2_significant_fdr_05   r2_full  \
+0           -0.033132          0.004443   0.001996   8218.329852          0.002957               True                   True  0.207299   
+8           -0.036925          0.005112   0.001996   2444.027610          0.002957               True                   True  0.207299   
+3           -0.042118          0.005344   0.001996   1875.738988          0.002957               True                   True  0.207299   
+6           -0.038635          0.005642   0.001996    712.304929          0.002957               True                   True  0.207299   
+4           -0.062358          0.005979   0.001996    378.016643          0.002957               True                   True  0.207299   
+9           -0.016273          0.002790   0.001996    195.908552          0.002957               True                   True  0.207299   
+7           -0.005793          0.001383   0.121756    132.741304          0.167940              False                  False  0.207299   
+2           -0.009601          0.001950   0.592814    122.063422          0.697429              False                  False  0.207299   
+5           -0.066889          0.007035   0.001996    468.337670          0.002957               True                   True  0.207299   
+1           -0.076884          0.012223   1.000000    473.916323          1.000000              False                  False  0.207299   
+10          -0.055127          0.005532   0.001996  13636.005028          0.002957               True                   True  0.207550   
+18          -0.062568          0.006414   0.001996   4609.590032          0.002957               True                   True  0.207550   
+13          -0.067334          0.006454   0.001996   3333.145834          0.002957               True                   True  0.207550   
+16          -0.069811          0.007216   0.001996   1316.307416          0.002957               True                   True  0.207550   
+14          -0.090328          0.007227   0.001996    656.385902          0.002957               True                   True  0.207550   
+17          -0.006993          0.001608   0.233533    208.028099          0.283070              False                  False  0.207550   
+19          -0.020007          0.003234   0.001996    309.125973          0.002957               True                   True  0.207550   
+12          -0.011940          0.002260   0.686627    179.440308          0.760584              False                  False  0.207550   
+15          -0.110460          0.008425   0.001996    810.986856          0.002957               True                   True  0.207550   
+11          -0.178900          0.014523   0.716567    816.135105          0.760584              False                  False  0.207550   
+20          -0.032185          0.004638   0.001996   7898.898495          0.002957               True                   True  0.146743   
+23          -0.041956          0.005492   0.001996   1941.758406          0.002957               True                   True  0.146743   
+28          -0.036863          0.005053   0.001996   2552.628576          0.002957               True                   True  0.146743   
+26          -0.039185          0.005154   0.001996    726.910514          0.002957               True                   True  0.146743   
+24          -0.063305          0.006128   0.001996    397.243348          0.002957               True                   True  0.146743   
+27          -0.005882          0.001511   0.199601    137.481360          0.257549              False                  False  0.146743   
+22          -0.009682          0.002210   0.145709    123.648487          0.194278              False                  False  0.146743   
+29          -0.016407          0.002899   0.005988    199.401067          0.008554               True                   True  0.146743   
+25          -0.068598          0.007293   0.001996    476.540163          0.002957               True                   True  0.146743   
+21          -0.079857          0.012522   0.986028    481.359278          1.000000              False                  False  0.146743   
+
+    delta_r2_vs_full  
+0           0.000000  
+8          -0.027224  
+3          -0.042218  
+6          -0.143766  
+4          -0.188453  
+9          -0.211390  
+7          -0.211558  
+2          -0.217297  
+5          -0.228522  
+1          -0.327089  
+10          0.000000  
+18         -0.031584  
+13         -0.041401  
+16         -0.150210  
+14         -0.208554  
+17         -0.213377  
+19         -0.216022  
+12         -0.220609  
+15         -0.259452  
+11         -0.394135  
+20          0.000000  
+23         -0.031455  
+28         -0.035243  
+26         -0.102192  
+24         -0.148682  
+27         -0.151402  
+22         -0.154071  
+29         -0.155724  
+25         -0.177497  
+21         -0.253738  
+           target          subset          model  n_features  n_samples   r2_mean    r2_std  mae_mean  rmse_mean  r2_perm_observed  \
+0      Average_F1    ALL_FEATURES  Random Forest         118       9000  0.207299  0.018191  0.232411   0.288957          0.207299   
+3      Average_F1             POS  Random Forest          18       9000  0.165081  0.022983  0.237645   0.296547          0.165081   
+4      Average_F1  VerbInflection  Random Forest          13       9000  0.018846  0.020562  0.262816   0.321484          0.018846   
+5      Average_F1   VerbPredicate  Random Forest           9       9000 -0.021223  0.028292  0.269975   0.327998         -0.021223   
+6      Average_F1   TreeStructure  Random Forest           9       9000  0.063533  0.022717  0.256336   0.314105          0.063533   
+8      Average_F1    SyntacticDep  Random Forest          30       9000  0.180075  0.017934  0.236615   0.293897          0.180075   
+9      Average_F1          Subord  Random Forest           8       9000 -0.004091  0.010872  0.269951   0.325290         -0.004091   
+7      Average_F1           Order  Random Forest           4       9000 -0.004259  0.004925  0.269348   0.325294         -0.004259   
+2      Average_F1      Vocabulary  Random Forest           2       9000 -0.009998  0.005155  0.270299   0.326222         -0.009998   
+1      Average_F1         RawText  Random Forest           4       9000 -0.119790  0.036891  0.281588   0.343434         -0.119790   
+10     Average_F2    ALL_FEATURES  Random Forest         118       9000  0.207550  0.019507  0.244863   0.297732          0.207550   
+13     Average_F2             POS  Random Forest          18       9000  0.166150  0.023389  0.250609   0.305411          0.166150   
+14     Average_F2  VerbInflection  Random Forest          13       9000 -0.001004  0.022105  0.280865   0.334629         -0.001004   
+15     Average_F2   VerbPredicate  Random Forest           9       9000 -0.051901  0.033751  0.288631   0.343029         -0.051901   
+16     Average_F2   TreeStructure  Random Forest           9       9000  0.057341  0.021186  0.271451   0.324767          0.057341   
+18     Average_F2    SyntacticDep  Random Forest          30       9000  0.175967  0.021236  0.250114   0.303614          0.175967   
+19     Average_F2          Subord  Random Forest           8       9000 -0.008472  0.011486  0.287591   0.335956         -0.008472   
+17     Average_F2           Order  Random Forest           4       9000 -0.005826  0.005220  0.286735   0.335497         -0.005826   
+12     Average_F2      Vocabulary  Random Forest           2       9000 -0.013058  0.005955  0.287580   0.336697         -0.013058   
+11     Average_F2         RawText  Random Forest           4       9000 -0.186585  0.044692  0.304329   0.364318         -0.186585   
+20  Avg_Precision    ALL_FEATURES  Random Forest         118       9000  0.146743  0.030064  0.002682   0.003368          0.146743   
+23  Avg_Precision             POS  Random Forest          18       9000  0.115288  0.025972  0.002742   0.003429          0.115288   
+24  Avg_Precision  VerbInflection  Random Forest          13       9000 -0.001938  0.025590  0.002945   0.003649         -0.001938   
+25  Avg_Precision   VerbPredicate  Random Forest           9       9000 -0.030753  0.020540  0.002997   0.003702         -0.030753   
+26  Avg_Precision   TreeStructure  Random Forest           9       9000  0.044551  0.018328  0.002869   0.003564          0.044551   
+28  Avg_Precision    SyntacticDep  Random Forest          30       9000  0.111500  0.028674  0.002744   0.003436          0.111500   
+29  Avg_Precision          Subord  Random Forest           8       9000 -0.008981  0.009383  0.002978   0.003663         -0.008981   
+22  Avg_Precision      Vocabulary  Random Forest           2       9000 -0.007328  0.010092  0.002976   0.003660         -0.007328   
+27  Avg_Precision           Order  Random Forest           4       9000 -0.004659  0.006937  0.002980   0.003655         -0.004659   
+21  Avg_Precision         RawText  Random Forest           4       9000 -0.106994  0.033118  0.003099   0.003836         -0.106994   
+
+    r2_perm_mean_null  r2_perm_std_null  r2_pvalue   elapsed_sec  r2_qvalue_fdr_bh  r2_significant_05  r2_significant_fdr_05   r2_full  \
+0           -0.033132          0.004443   0.001996   8218.329852          0.002957               True                   True  0.207299   
+3           -0.042118          0.005344   0.001996   1875.738988          0.002957               True                   True  0.207299   
+4           -0.062358          0.005979   0.001996    378.016643          0.002957               True                   True  0.207299   
+5           -0.066889          0.007035   0.001996    468.337670          0.002957               True                   True  0.207299   
+6           -0.038635          0.005642   0.001996    712.304929          0.002957               True                   True  0.207299   
+8           -0.036925          0.005112   0.001996   2444.027610          0.002957               True                   True  0.207299   
+9           -0.016273          0.002790   0.001996    195.908552          0.002957               True                   True  0.207299   
+7           -0.005793          0.001383   0.121756    132.741304          0.167940              False                  False  0.207299   
+2           -0.009601          0.001950   0.592814    122.063422          0.697429              False                  False  0.207299   
+1           -0.076884          0.012223   1.000000    473.916323          1.000000              False                  False  0.207299   
+10          -0.055127          0.005532   0.001996  13636.005028          0.002957               True                   True  0.207550   
+13          -0.067334          0.006454   0.001996   3333.145834          0.002957               True                   True  0.207550   
+14          -0.090328          0.007227   0.001996    656.385902          0.002957               True                   True  0.207550   
+15          -0.110460          0.008425   0.001996    810.986856          0.002957               True                   True  0.207550   
+16          -0.069811          0.007216   0.001996   1316.307416          0.002957               True                   True  0.207550   
+18          -0.062568          0.006414   0.001996   4609.590032          0.002957               True                   True  0.207550   
+19          -0.020007          0.003234   0.001996    309.125973          0.002957               True                   True  0.207550   
+17          -0.006993          0.001608   0.233533    208.028099          0.283070              False                  False  0.207550   
+12          -0.011940          0.002260   0.686627    179.440308          0.760584              False                  False  0.207550   
+11          -0.178900          0.014523   0.716567    816.135105          0.760584              False                  False  0.207550   
+20          -0.032185          0.004638   0.001996   7898.898495          0.002957               True                   True  0.146743   
+23          -0.041956          0.005492   0.001996   1941.758406          0.002957               True                   True  0.146743   
+24          -0.063305          0.006128   0.001996    397.243348          0.002957               True                   True  0.146743   
+25          -0.068598          0.007293   0.001996    476.540163          0.002957               True                   True  0.146743   
+26          -0.039185          0.005154   0.001996    726.910514          0.002957               True                   True  0.146743   
+28          -0.036863          0.005053   0.001996   2552.628576          0.002957               True                   True  0.146743   
+29          -0.016407          0.002899   0.005988    199.401067          0.008554               True                   True  0.146743   
+22          -0.009682          0.002210   0.145709    123.648487          0.194278              False                  False  0.146743   
+27          -0.005882          0.001511   0.199601    137.481360          0.257549              False                  False  0.146743   
+21          -0.079857          0.012522   0.986028    481.359278          1.000000              False                  False  0.146743   
+
+    delta_r2_vs_full  
+0           0.000000  
+3          -0.042218  
+4          -0.188453  
+5          -0.228522  
+6          -0.143766  
+8          -0.027224  
+9          -0.211390  
+7          -0.211558  
+2          -0.217297  
+1          -0.327089  
+10          0.000000  
+13         -0.041401  
+14         -0.208554  
+15         -0.259452  
+16         -0.150210  
+18         -0.031584  
+19         -0.216022  
+17         -0.213377  
+12         -0.220609  
+11         -0.394135  
+20          0.000000  
+23         -0.031455  
+24         -0.148682  
+25         -0.177497  
+26         -0.102192  
+28         -0.035243  
+29         -0.155724  
+22         -0.154071  
+27         -0.151402  
+21         -0.253738  
+           subset    avg_r2  avg_delta_r2  std_delta_r2  min_delta_r2  max_delta_r2  avg_pvalue  significant_tests  avg_elapsed_sec
+4    SyntacticDep  0.160751     -0.031344      0.003278     -0.035243     -0.027224    0.001996                  4      3532.475529
+1             POS  0.153014     -0.039081      0.005102     -0.042218     -0.031455    0.001996                  4      2628.479884
+5   TreeStructure  0.055637     -0.136458      0.023029     -0.150210     -0.102192    0.001996                  4      1013.672126
+6  VerbInflection  0.003378     -0.188717      0.028373     -0.209180     -0.148682    0.001996                  4       519.778801
+0           Order -0.005110     -0.197205      0.030545     -0.213377     -0.151402    0.193613                  0       170.979138
+3          Subord -0.007626     -0.199721      0.029407     -0.216022     -0.155724    0.002994                  4       252.585533
+8      Vocabulary -0.010910     -0.203005      0.032654     -0.220609     -0.154071    0.535928                  0       152.384303
+7   VerbPredicate -0.039675     -0.231770      0.039213     -0.261610     -0.177497    0.001996                  4       639.237710
+2         RawText -0.149865     -0.341960      0.066631     -0.394135     -0.253738    0.856287                  0       654.297786
+Saved:
+- ../data/regression_results_traceability/family_split_cv_results.csv
+- ../data/regression_results_traceability/family_split_global_summary.csv
+
+Ending Cell 41-----------------------------------------
+Executing Cell 42--------------------------------------
+<Figure size 1350x640 with 2 Axes>
+<Figure size 1000x400 with 1 Axes>
+       target          subset          model  n_features  n_samples   r2_mean    r2_std  mae_mean  rmse_mean  r2_perm_observed  \
+0  Average_F1    ALL_FEATURES  Random Forest         118       9000  0.207299  0.018191  0.232411   0.288957          0.207299   
+1  Average_F1    SyntacticDep  Random Forest          30       9000  0.180075  0.017934  0.236615   0.293897          0.180075   
+2  Average_F1             POS  Random Forest          18       9000  0.165081  0.022983  0.237645   0.296547          0.165081   
+3  Average_F1   TreeStructure  Random Forest           9       9000  0.063533  0.022717  0.256336   0.314105          0.063533   
+4  Average_F1  VerbInflection  Random Forest          13       9000  0.018846  0.020562  0.262816   0.321484          0.018846   
+5  Average_F1          Subord  Random Forest           8       9000 -0.004091  0.010872  0.269951   0.325290         -0.004091   
+6  Average_F1           Order  Random Forest           4       9000 -0.004259  0.004925  0.269348   0.325294         -0.004259   
+7  Average_F1      Vocabulary  Random Forest           2       9000 -0.009998  0.005155  0.270299   0.326222         -0.009998   
+8  Average_F1   VerbPredicate  Random Forest           9       9000 -0.021223  0.028292  0.269975   0.327998         -0.021223   
+9  Average_F1         RawText  Random Forest           4       9000 -0.119790  0.036891  0.281588   0.343434         -0.119790   
+
+   r2_perm_mean_null  r2_perm_std_null  r2_pvalue  elapsed_sec  r2_qvalue_fdr_bh  r2_significant_05  r2_significant_fdr_05   r2_full  \
+0          -0.033132          0.004443   0.001996  8218.329852          0.002957               True                   True  0.207299   
+1          -0.036925          0.005112   0.001996  2444.027610          0.002957               True                   True  0.207299   
+2          -0.042118          0.005344   0.001996  1875.738988          0.002957               True                   True  0.207299   
+3          -0.038635          0.005642   0.001996   712.304929          0.002957               True                   True  0.207299   
+4          -0.062358          0.005979   0.001996   378.016643          0.002957               True                   True  0.207299   
+5          -0.016273          0.002790   0.001996   195.908552          0.002957               True                   True  0.207299   
+6          -0.005793          0.001383   0.121756   132.741304          0.167940              False                  False  0.207299   
+7          -0.009601          0.001950   0.592814   122.063422          0.697429              False                  False  0.207299   
+8          -0.066889          0.007035   0.001996   468.337670          0.002957               True                   True  0.207299   
+9          -0.076884          0.012223   1.000000   473.916323          1.000000              False                  False  0.207299   
+
+   delta_r2_vs_full  
+0          0.000000  
+1         -0.027224  
+2         -0.042218  
+3         -0.143766  
+4         -0.188453  
+5         -0.211390  
+6         -0.211558  
+7         -0.217297  
+8         -0.228522  
+9         -0.327089  
+<Figure size 1350x640 with 2 Axes>
+Ending Cell 42-----------------------------------------
+Executing Cell 43--------------------------------------
+Ending Cell 43-----------------------------------------
+Executing Cell 44--------------------------------------
+CSV export directory: ../data/regression_results_traceability/csv
+Saved files:
+- ../data/regression_results_traceability/csv/model_cv_results_full.csv
+- ../data/regression_results_traceability/csv/model_tuning_best_params_full.csv
+- ../data/regression_results_traceability/csv/model_best_by_target.csv
+- ../data/regression_results_traceability/csv/family_feature_resolution.csv
+- ../data/regression_results_traceability/csv/family_split_cv_results_full.csv
+- ../data/regression_results_traceability/csv/family_split_global_summary.csv
+- ../data/regression_results_traceability/csv/feature_ranking_by_target_best_model.csv
+- ../data/regression_results_traceability/csv/feature_ranking_overall_consensus.csv
+- ../data/regression_results_traceability/csv/llm_model_performance_rows.csv
+- ../data/regression_results_traceability/csv/llm_best_model_by_target.csv
+- ../data/regression_results_traceability/csv/llm_family_summary.csv
+- ../data/regression_results_traceability/csv/llm_feature_ranking_selected_target.csv
+- ../data/regression_results_traceability/csv/llm_feature_topk_selected_target.csv
+- ../data/regression_results_traceability/csv/cross_llm_feature_consensus_selected_target.csv
+- ../data/regression_results_traceability/csv/_export_manifest.csv
+
+                                               file  rows
+13  cross_llm_feature_consensus_selected_target.csv   118
+3                     family_feature_resolution.csv     9
+4                  family_split_cv_results_full.csv    40
+5                   family_split_global_summary.csv     9
+6          feature_ranking_by_target_best_model.csv   472
+7             feature_ranking_overall_consensus.csv   118
+9                      llm_best_model_by_target.csv    20
+10                           llm_family_summary.csv     5
+11          llm_feature_ranking_selected_target.csv   590
+12             llm_feature_topk_selected_target.csv   100
+8                    llm_model_performance_rows.csv   100
+2                          model_best_by_target.csv     4
+0                         model_cv_results_full.csv    20
+1                 model_tuning_best_params_full.csv    20
+Ending Cell 44-----------------------------------------
+[jue 15 oct 2026 13:21:23 CEST] done

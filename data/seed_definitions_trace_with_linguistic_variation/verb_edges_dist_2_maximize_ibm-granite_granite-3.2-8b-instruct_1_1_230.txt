@@ -1,0 +1,1 @@
+A traceability connection exists between an HLR and an LLR if the HLR's progression produces the LLR, or the LLR's regression traces back to the HLR. || A traceability connection does not exist between an HLR and an LLR if the HLR's progression does not generate the LLR, and the LLR's regression does not originate from the HLR.

@@ -1,0 +1,1 @@
+A link exists from HLR to LLR if LLR must align with HLR as the system changes. || No link exists between HLR and LLR if LLR doesn't align with HLR as the system changes.

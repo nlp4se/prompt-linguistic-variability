@@ -1,0 +1,1 @@
+A traceability link is formed when a low-level requirement is derived from the breakdown of a high-level requirement, establishing a parent-child relationship where the HLR is the parent and the LLR is the child. || No traceability link is formed between an HLR and an LLR if the LLR is not a result of decomposing the HLR, and no parent-child connection is present.

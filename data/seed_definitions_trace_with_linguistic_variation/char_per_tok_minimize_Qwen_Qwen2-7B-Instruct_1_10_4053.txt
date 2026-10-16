@@ -1,0 +1,1 @@
+There's a trace link between HLR and LLR when a defined connection exists from HLR (source) to LLR (target). || No trace link exists between HLR and LLR if no defined connection is present from HLR (source) to LLR (target).

@@ -1,0 +1,1 @@
+A traceability link is formed when tracing an HLR forward through its development process generates an LLR, or when tracing an LLR backward to its origin produces an HLR. || A traceability link is absent when tracing an HLR forward through its development process fails to generate an LLR, and tracing an LLR backward to its origin fails to produce an HLR.

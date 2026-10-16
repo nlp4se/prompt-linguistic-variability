@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR when they form a trace: a defined structure where the HLR is the source, the LLR is the target, and the link connects them. || No traceability link exists between an HLR and an LLR if this structure cannot be formed—there is no link connecting the HLR (source) to the LLR (target).

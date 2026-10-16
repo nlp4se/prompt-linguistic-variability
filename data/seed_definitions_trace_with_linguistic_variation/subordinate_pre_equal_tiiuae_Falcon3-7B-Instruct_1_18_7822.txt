@@ -1,0 +1,1 @@
+If the LLR is part of what needs to stay aligned with the HLR as the system evolves, then a traceability link exists between the HLR and the LLR. || If the LLR is not part of what needs to stay aligned with the HLR as the system evolves, then no traceability link exists between the HLR and the LLR.

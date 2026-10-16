@@ -1,0 +1,1 @@
+An HLR and LLR are connected if the LLR is a lower-level part from decomposing the HLR. This creates a parent-child link with HLR as the parent and LLR as the child. || No link exists between HLR and LLR when the LLR isn't a decomposed part of the HLR. In this case, there's no parent-child relationship.

@@ -1,0 +1,1 @@
+A traceability link exists when a clear connection can be identified between the two logical entities. || No traceability link exists when no such connection is evident between the entities.

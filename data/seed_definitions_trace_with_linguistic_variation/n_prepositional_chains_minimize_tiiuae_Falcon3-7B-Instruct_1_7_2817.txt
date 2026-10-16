@@ -1,0 +1,1 @@
+A traceability link connects a high-level requirement (HLR) and a low-level requirement (LLR) when the LLR exists in the HLR’s downward path or the HLR exists in the LLR’s upward path within the hierarchy. || No traceability link forms between an HLR and an LLR if the LLR lacks a downward path from the HLR and the HLR lacks an upward path from the LLR.

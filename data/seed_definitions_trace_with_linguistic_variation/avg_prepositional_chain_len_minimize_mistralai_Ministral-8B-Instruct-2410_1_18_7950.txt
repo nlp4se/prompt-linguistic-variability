@@ -1,0 +1,1 @@
+A traceability link exists when a low-level requirement (LLR) is essential to ensure the system remains aligned with the corresponding high-level requirement (HLR) during evolution. || No link exists when an LLR is not essential to ensure the system remains aligned with the corresponding HLR during evolution.

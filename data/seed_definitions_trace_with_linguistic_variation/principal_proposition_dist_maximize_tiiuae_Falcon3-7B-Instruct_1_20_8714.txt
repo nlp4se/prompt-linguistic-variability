@@ -1,0 +1,1 @@
+When an LLR is derived from an HLR through decomposition, establishing a parent-child hierarchy with the HLR as the parent and the LLR as the child, a traceability link exists between them. || In cases where an LLR does not originate from an HLR’s decomposition and no hierarchical connection exists between them, no traceability link is formed.

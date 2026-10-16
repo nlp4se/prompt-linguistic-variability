@@ -1,0 +1,1 @@
+A trace exists between HLR and LLR if a predecessor-successor or master-subordinate relationship is established through the development process. || No trace exists between HLR and LLR if such a relationship is indeterminate through the development process.

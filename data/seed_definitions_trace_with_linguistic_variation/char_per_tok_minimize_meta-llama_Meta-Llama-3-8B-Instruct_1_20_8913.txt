@@ -1,0 +1,1 @@
+A traceability link is created between an HLR and an LLR when the LLR is a broken-down part of the HLR, creating a parent-child structure with the HLR as the parent and the LLR as the child. || A traceability link is not created between an HLR and an LLR when the LLR is neither a broken-down part of the HLR nor part of a parent-child structure with it.

@@ -1,0 +1,1 @@
+An HLR and an LLR exhibit a traceability link when advancing the HLR's development culminates in the LLR, or when retracing the LLR's derivation back to its origin identifies the HLR. || An HLR and an LLR lack a traceability link when advancing the HLR's development fails to culminate in the LLR, and retracing the LLR's derivation back to its origin does not identify the HLR.

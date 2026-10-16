@@ -1,0 +1,1 @@
+An HLR and an LLR are connected through a traceability link if progressing the HLR's development leads to the LLR, or retracing the LLR's origin identifies the HLR. || An HLR and an LLR lack a traceability link if advancing the HLR's development does not produce the LLR, and retracing the LLR's origin does not connect to the HLR.

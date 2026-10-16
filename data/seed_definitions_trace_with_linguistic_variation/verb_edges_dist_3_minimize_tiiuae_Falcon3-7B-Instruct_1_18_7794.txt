@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR if the LLR is part of what must remain consistent with the HLR during system evolution. || No traceability link exists between an HLR and an LLR if the LLR is not part of what must remain consistent with the HLR during system evolution.

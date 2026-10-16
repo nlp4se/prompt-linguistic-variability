@@ -1,0 +1,1 @@
+A link is made between a high-level need (HLR) and a low-level need (LLR) if HLR forward connects to LLR, or LLR backward connects to HLR. || No link is made between HLR and LLR if HLR forward doesn’t reach LLR, and LLR backward doesn’t reach HLR.

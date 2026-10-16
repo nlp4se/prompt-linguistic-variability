@@ -1,0 +1,1 @@
+A trace link exists between a high-level need (HLR) and a low-level need (LLR) if the LLR lies on the HLR’s forward path to completion (design, code, tests) or the HLR lies on the LLR’s backward path to origins, or they depend on each other. || No trace link exists if the LLR is off the HLR’s forward path, the HLR is off the LLR’s backward path, and they are unrelated.

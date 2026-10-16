@@ -1,0 +1,1 @@
+A traceability link exists from an HLR to an LLR when the LLR serves as a component requiring synchronization with the HLR during system development. || No traceability link exists from an HLR to an LLR if the LLR does not serve as a component requiring synchronization with the HLR during system development.

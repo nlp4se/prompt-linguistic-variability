@@ -1,0 +1,1 @@
+An HLR and LLR are linked if following HLR's forward path leads to LLR, or tracing LLR backward leads to HLR. || No link exists if HLR's forward path doesn't reach LLR, and LLR's backward trace doesn't reach HLR.

@@ -1,0 +1,1 @@
+An HLR and an LLR are connected via a traceable link when progressing the HLR forward produces the LLR, or when retracing the LLR to its origin connects to the HLR. || No such traceable connection exists between an HLR and an LLR when advancing the HLR forward does not yield the LLR, and retracing the LLR to its origin does not connect to the HLR.

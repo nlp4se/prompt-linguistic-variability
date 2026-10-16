@@ -1,0 +1,1 @@
+HLR and LLR are connected by a traceability link if a predecessor-successor or master-subordinate relationship can be established between them as outcomes of the development process. || HLR and LLR are not connected by a traceability link if no predecessor-successor or master-subordinate relationship can be established between them as outcomes of the development process.

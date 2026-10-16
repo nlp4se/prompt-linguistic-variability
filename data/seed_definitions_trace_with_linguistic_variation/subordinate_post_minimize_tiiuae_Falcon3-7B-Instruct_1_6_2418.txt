@@ -1,0 +1,1 @@
+When an identifiable connection exists between a high-level requirement (HLR) and a low-level requirement (LLR), a traceability link is established. || When no such connection can be identified between these entities, the traceability link does not exist.

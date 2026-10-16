@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and LLR if the LLR is on the HLR's downward allocation or flow-down path, or the HLR is on the LLR's upward derivation path within the hierarchy; || otherwise, there is no link.

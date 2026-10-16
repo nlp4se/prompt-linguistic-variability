@@ -1,0 +1,1 @@
+An HLR establishes a traceability link to an LLR when a defined association connects them, with the HLR functioning as the source artifact and the LLR as the target artifact. || An HLR fails to establish a traceability link to an LLR when no defined association connects the HLR, serving as the source artifact, to the LLR, serving as the target artifact.

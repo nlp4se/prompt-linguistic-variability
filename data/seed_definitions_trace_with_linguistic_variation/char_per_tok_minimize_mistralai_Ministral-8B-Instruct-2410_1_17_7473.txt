@@ -1,0 +1,1 @@
+A link exists between HLR and LLR if the LLR is a part requiring alignment with HLR during system changes. || No link exists between HLR and LLR if the LLR isn't a part requiring alignment with HLR during system changes.

@@ -1,0 +1,1 @@
+A traceability link between a high-level requirement (HLR) and a low-level requirement (LLR) exists when a semantic relationship between them as development artifacts is present. || No traceability link between an HLR and an LLR exists when no semantic relationship between them as development artifacts is present.

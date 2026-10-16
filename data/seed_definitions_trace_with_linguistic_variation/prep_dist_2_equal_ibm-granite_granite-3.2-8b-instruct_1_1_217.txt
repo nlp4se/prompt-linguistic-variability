@@ -1,0 +1,1 @@
+An HLR and an LLR are connected by a traceability link if tracking the progression of the HLR forward leads to the LLR, or if retracing the LLR to its origin results in the HLR. || An HLR and an LLR are not connected by a traceability link if tracking the progression of the HLR forward does not lead to the LLR, and retracing the LLR to its origin does not result in the HLR.

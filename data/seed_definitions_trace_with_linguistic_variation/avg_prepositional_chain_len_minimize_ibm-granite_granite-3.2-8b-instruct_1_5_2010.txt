@@ -1,0 +1,1 @@
+There is a traceability link connecting an HLR and an LLR when a direct relationship exists between these logical entities. || There is no traceability link connecting an HLR and an LLR when no direct relationship exists between these logical entities.

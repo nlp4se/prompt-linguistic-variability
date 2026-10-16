@@ -1,0 +1,1 @@
+A traceability link connects an HLR to an LLR when a predecessor-successor or master-subordinate relationship is established between them, resulting from the development process. || No traceability link connects an HLR to an LLR when no predecessor-successor or master-subordinate relationship is established between them, resulting from the development process.

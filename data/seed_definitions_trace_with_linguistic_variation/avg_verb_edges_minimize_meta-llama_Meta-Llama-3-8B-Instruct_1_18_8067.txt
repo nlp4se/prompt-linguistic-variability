@@ -1,0 +1,1 @@
+A high-level requirement (HLR) is linked to a low-level requirement (LLR) when the LLR must stay aligned with the HLR during system evolution. || An HLR is not linked to an LLR when the LLR does not need to align with the HLR during system evolution.

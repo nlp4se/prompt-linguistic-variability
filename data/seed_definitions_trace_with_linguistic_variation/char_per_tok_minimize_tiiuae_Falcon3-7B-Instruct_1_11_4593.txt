@@ -1,0 +1,1 @@
+A traceability link forms between an HLR and an LLR when they form a trace—a set with the HLR as source, the LLR as target, and a link connecting them. || No traceability link forms between an HLR and an LLR if such a trace can't be made—no link connects the HLR (source) to the LLR (target).

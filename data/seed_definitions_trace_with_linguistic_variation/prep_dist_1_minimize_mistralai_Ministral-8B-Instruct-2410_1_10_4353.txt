@@ -1,0 +1,1 @@
+A traceability link exists from a high-level requirement (HLR) to a low-level requirement (LLR) if a defined connection is present, where the HLR acts as the source artifact and the LLR as the target artifact. || No traceability link occurs from an HLR to an LLR if no defined connection is present between the HLR (as source artifact) and the LLR (as target artifact).

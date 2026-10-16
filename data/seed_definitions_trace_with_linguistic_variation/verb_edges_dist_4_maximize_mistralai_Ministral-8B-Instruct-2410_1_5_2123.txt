@@ -1,0 +1,1 @@
+A traceability link is established between a high-level requirement (HLR) and a low-level requirement (LLR) when a discernible association can be connected between the two entities. || No traceability link is established between an HLR and an LLR when no discernible association can be connected between the two entities.

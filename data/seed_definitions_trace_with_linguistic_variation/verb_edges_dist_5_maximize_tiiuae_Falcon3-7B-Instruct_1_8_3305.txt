@@ -1,0 +1,1 @@
+A traceability link is formed by allocating the HLR downward to the LLR or deriving the HLR upward from the LLR within the requirements hierarchy. || No traceability link exists when the LLR is not allocated along any downward path from the HLR and the HLR is not derived along any upward path from the LLR.

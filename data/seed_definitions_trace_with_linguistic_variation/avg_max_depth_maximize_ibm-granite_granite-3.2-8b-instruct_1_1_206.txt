@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR when either the progression of the HLR's development leads to the LLR or the regression of the LLR's origin traces back to the HLR. || Conversely, there is no such link if neither the HLR's forward development culminates in the LLR nor the LLR's backward tracing originates from the HLR.

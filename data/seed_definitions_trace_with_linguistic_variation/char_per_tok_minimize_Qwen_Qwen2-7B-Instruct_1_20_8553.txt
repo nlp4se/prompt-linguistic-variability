@@ -1,0 +1,1 @@
+A trace link exists between an HLR and LLR if the LLR stems from the HLR, forming a parent-child link (HLR as parent, LLR as child). || No trace link exists between an HLR and LLR if the LLR isn’t a decomposed element of the HLR, with no parent-child link.

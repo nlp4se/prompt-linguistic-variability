@@ -1,0 +1,1 @@
+A trace exists between an HLR and an LLR if they form a trace: a specific set with the HLR as source, the LLR as target, and a link connecting them. || No trace exists between an HLR and an LLR if no trace can be formed—no link connects the HLR, as source, to the LLR, as target.

@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR if the LLR follows the HLR's allocation path or the HLR follows the LLR's derivation path. || No traceability link exists if the LLR doesn't follow the HLR's allocation path and the HLR doesn't follow the LLR's derivation path.

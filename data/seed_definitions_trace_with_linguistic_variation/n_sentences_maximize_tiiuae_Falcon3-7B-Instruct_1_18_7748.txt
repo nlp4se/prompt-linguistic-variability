@@ -1,0 +1,1 @@
+A traceability link exists between a high-level requirement (HLR) and a low-level requirement (LLR) when the LLR must remain synchronized with the HLR as the system develops. || Conversely, if the LLR does not require alignment with the HLR during system evolution, no such traceability link exists between the two requirements.

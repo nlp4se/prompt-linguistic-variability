@@ -1,0 +1,1 @@
+A link exists between an HLR and an LLR if a defined relationship exists, where HLR is the source and LLR the target. || No link exists between an HLR and an LLR if no defined relationship exists, with HLR as source and LLR as target.

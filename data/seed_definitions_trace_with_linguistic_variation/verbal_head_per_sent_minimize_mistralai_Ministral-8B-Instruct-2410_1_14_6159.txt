@@ -1,0 +1,1 @@
+A traceability link is present between an HLR and an LLR when a semantic relationship between them as development artifacts exists. || The absence of a semantic relationship between an HLR and an LLR as development artifacts implies no traceability link between them.

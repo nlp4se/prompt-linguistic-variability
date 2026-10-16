@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR when a discernible relationship is established through mutual identification between the two entities. || Conversely, a traceability link does not exist between an HLR and an LLR when no discernible relationship is established through mutual identification between the two entities.

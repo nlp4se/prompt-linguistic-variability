@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR if a specified association is present between them, with the HLR being the source artifact and the LLR being the target artifact. || No traceability link exists between an HLR and an LLR if no specified association is present between the HLR, being the source artifact, and the LLR, being the target artifact.

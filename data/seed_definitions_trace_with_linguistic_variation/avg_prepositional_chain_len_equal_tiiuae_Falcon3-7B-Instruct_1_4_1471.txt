@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR when an antecedent-consequent or primary-secondary relationship is established between them through the development process. || A traceability link does not exist between an HLR and an LLR when no antecedent-consequent or primary-secondary relationship is established between them through the development process.

@@ -1,0 +1,1 @@
+A traceability link exists between a high-level requirement (HLR) and a low-level requirement (LLR) if the LLR is a decomposed part of the HLR, creating a parent-child structure with the HLR as parent and the LLR as child. || No traceability link exists between an HLR and an LLR if the LLR is neither a decomposed component of the HLR nor part of a parent-child structure with it.

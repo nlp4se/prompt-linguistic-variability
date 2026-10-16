@@ -1,0 +1,1 @@
+A traceability link exists when the LLR lies on the HLR's downward allocation/flow-down path or the HLR lies on the LLR's upward derivation path within the requirements hierarchy. || There is no traceability link if neither the LLR is on any downward allocation/flow-down path from the HLR nor the HLR is on any upward derivation path from the LLR.

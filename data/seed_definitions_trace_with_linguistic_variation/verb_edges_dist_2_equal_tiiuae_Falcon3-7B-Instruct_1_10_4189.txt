@@ -1,0 +1,1 @@
+An HLR connects to an LLR if a specified association exists between them, with the HLR as the source artifact and the LLR as the target artifact. || An HLR does not connect to an LLR if no specified association exists between the HLR, as the source artifact, and the LLR, as the target artifact.

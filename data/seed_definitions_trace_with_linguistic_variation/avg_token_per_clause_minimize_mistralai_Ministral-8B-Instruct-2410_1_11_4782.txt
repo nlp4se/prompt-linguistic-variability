@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR if they form a trace. This trace is a triplet: the HLR as the source, the LLR as the target, and the link connecting them. || No traceability link exists between an HLR and an LLR if the trace cannot be formed. This means there is no link from the HLR (source) to the LLR (target).

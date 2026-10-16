@@ -1,0 +1,1 @@
+A traceability link connects a high-level requirement (HLR) and a low-level requirement (LLR) when the two logical entities have a clear relationship. || A traceability link does not connect an HLR and an LLR when the two logical entities lack a clear relationship.

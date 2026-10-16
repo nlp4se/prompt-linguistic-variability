@@ -1,0 +1,1 @@
+An HLR and an LLR are connected by a traceability link when a distinct relationship exists between these logical components. || Conversely, there is no traceability link between an HLR and an LLR when such a distinct relationship cannot be established.

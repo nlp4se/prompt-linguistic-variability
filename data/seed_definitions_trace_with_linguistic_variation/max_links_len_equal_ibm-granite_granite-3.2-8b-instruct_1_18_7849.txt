@@ -1,0 +1,1 @@
+A traceability connection exists from a high-level requirement (HLR) to a low-level requirement (LLR) if the LLR serves as a component requiring ongoing synchronization with the HLR during system development. || A traceability connection does not exist between an HLR and an LLR if the LLR is not a component requiring ongoing synchronization with the HLR during system development.

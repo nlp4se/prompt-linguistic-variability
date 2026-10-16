@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR by establishing a predecessor-successor or master-subordinate relationship during development. || No traceability link exists between an HLR and an LLR without a predecessor-successor or master-subordinate relationship established during development.

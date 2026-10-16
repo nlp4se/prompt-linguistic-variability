@@ -1,0 +1,1 @@
+A traceability link is created when there exists a semantic connection that links these two requirements as part of the development process artifacts. || No such connection is formed in cases where no meaningful semantic association exists between these development artifacts.

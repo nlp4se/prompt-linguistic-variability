@@ -3,3 +3,8 @@ data/trace_predictions_per_pair.csv
 data/trace_stage2_logs/
 data/*.tmp
 paper/
+
+# Profiling-UD upload bundles (regenerate with 02)
+data/profiling_ud_upload/
+
+.shareddata/

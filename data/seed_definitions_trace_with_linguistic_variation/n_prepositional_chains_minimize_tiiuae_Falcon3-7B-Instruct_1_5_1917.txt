@@ -1,0 +1,1 @@
+A traceability link exists between HLR and LLR when an identifiable connection is evident. || A traceability link does not exist between HLR and LLR when no identifiable connection is evident.

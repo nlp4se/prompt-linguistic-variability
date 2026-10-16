@@ -1,0 +1,1 @@
+A traceability relationship is established between a high-level requirement (HLR) and a lower-level requirement (LLR) when an explicit and definable linkage can be formed between the two logical components. || A traceability relationship does not exist between an HLR and an LLR when an explicit and definable linkage cannot be formed between the two logical components.

@@ -1,0 +1,1 @@
+A defined relationship establishes a traceability link between an HLR and an LLR when the HLR serves as the source artifact and the LLR as the target artifact. || A defined relationship fails to establish a traceability link between an HLR and an LLR when no such relationship exists between the HLR as the source artifact and the LLR as the target artifact.

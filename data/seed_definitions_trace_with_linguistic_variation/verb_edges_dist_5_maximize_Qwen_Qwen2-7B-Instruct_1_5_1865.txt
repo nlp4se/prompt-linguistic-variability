@@ -1,0 +1,1 @@
+A high-level requirement (HLR) and a low-level requirement (LLR) are traceably linked when a distinct connection is established between these two logical entities. || An HLR and an LLR are not traceably linked when no distinct connection is established between these two logical entities.

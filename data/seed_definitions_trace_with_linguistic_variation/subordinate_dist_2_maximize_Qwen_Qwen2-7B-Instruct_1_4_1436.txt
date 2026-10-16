@@ -1,0 +1,1 @@
+A traceability link exists between a high-level requirement (HLR) and a low-level requirement (LLR) if, as a result of the development process, they exhibit a predecessor-successor or master-subordinate relationship. || Conversely, the absence of such a link occurs when the development process does not yield a predecessor-successor or master-subordinate relationship between them.

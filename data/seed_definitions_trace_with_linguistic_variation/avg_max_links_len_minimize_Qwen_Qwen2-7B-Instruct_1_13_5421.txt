@@ -1,0 +1,1 @@
+A traceability link is created between HLR and LLR when they share a semantic connection as development artifacts. || If no such connection exists, no traceability link is formed between HLR and LLR.

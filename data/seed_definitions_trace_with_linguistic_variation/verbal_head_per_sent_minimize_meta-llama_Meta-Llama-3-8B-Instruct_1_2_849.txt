@@ -1,0 +1,1 @@
+A traceability connection between an HLR and an LLR exists if the HLR's development process results in the LLR, or if tracing the LLR back to its origin results in the HLR. || A traceability connection between an HLR and an LLR does not exist if the HLR's development process does not result in the LLR, and tracing the LLR back to its origin does not connect to the HLR.

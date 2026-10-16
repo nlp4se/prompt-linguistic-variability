@@ -1,0 +1,1 @@
+A traceability link connects a high-level requirement (HLR) to a low-level requirement (LLR) when they share a semantic relationship as development artifacts. || No traceability link connects an HLR to an LLR when they lack a semantic relationship as development artifacts.

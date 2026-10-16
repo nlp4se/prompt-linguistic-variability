@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR if the LLR functions as a component requiring alignment with the HLR during system evolution. || Conversely, no such link exists when the LLR does not function as a component requiring alignment with the HLR during system evolution.

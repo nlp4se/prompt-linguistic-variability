@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR when a clear connection is identifiable between them. || No such link exists if no connection is identifiable between the two entities.

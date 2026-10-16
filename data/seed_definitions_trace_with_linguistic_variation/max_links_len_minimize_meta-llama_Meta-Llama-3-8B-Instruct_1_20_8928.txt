@@ -1,0 +1,1 @@
+A traceability link connects an HLR to an LLR if the LLR is a decomposed part of the HLR, creating a parent-child relationship with the HLR as parent and LLR as child. || No traceability link exists between HLR and LLR if the LLR is not a decomposed part of the HLR and lacks a parent-child relationship with it.

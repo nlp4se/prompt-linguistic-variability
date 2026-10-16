@@ -1,0 +1,1 @@
+A traceability link connects an HLR to an LLR when they form a trace. This trace is defined by three elements: the HLR as the source, the LLR as the target, and the connection between them. || No traceability link exists between an HLR and an LLR if no trace can be formed. This means there is no connection from the HLR (source) to the LLR (target).

@@ -1,0 +1,1 @@
+A link exists between an HLR and an LLR if a semantic connection exists between them as artifacts. || No link exists between an HLR and an LLR if no semantic connection exists between them as artifacts.

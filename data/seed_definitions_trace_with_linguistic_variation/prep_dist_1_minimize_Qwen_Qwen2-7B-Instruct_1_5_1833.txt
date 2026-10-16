@@ -1,0 +1,1 @@
+A high-level requirement (HLR) and a low-level requirement (LLR) share a traceability link when their logical connection is clear. || An HLR and an LLR lack a traceability link when their logical connection is unclear.

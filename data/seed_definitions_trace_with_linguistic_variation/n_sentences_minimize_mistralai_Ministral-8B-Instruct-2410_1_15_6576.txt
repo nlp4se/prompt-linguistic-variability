@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR if the LLR lies on the HLR’s forward implementation path (encompassing design, code, and tests), the HLR lies on the LLR’s backward origin path, or they mutually depend on each other. || No such link exists when none of these conditions apply.

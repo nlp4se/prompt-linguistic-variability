@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR when they form a trace with three elements: source artifact (HLR), target artifact (LLR), and a connecting link. || No link exists if the trace can't be formed—no connection between HLR (source) and LLR (target).

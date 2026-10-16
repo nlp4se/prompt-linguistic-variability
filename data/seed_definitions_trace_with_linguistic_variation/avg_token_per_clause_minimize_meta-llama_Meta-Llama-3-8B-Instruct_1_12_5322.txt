@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR when they establish a trace—a defined triplet with the HLR as source artifact, the LLR as target artifact, and a trace link connecting them. || No traceability link exists between an HLR and an LLR if no trace is established—no trace link connects the HLR (as source artifact) to the LLR (as target artifact).

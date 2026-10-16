@@ -1,0 +1,1 @@
+A traceability link connects an HLR to an LLR when the LLR must align with the HLR during system development. || No traceability link connects an HLR to an LLR when the LLR does not need to align with the HLR during system development.

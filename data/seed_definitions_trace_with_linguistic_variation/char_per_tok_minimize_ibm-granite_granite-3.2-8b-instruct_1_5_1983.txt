@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR if there's a clear link between the two components. || No traceability link exists between an HLR and an LLR if no clear link connects the two components.

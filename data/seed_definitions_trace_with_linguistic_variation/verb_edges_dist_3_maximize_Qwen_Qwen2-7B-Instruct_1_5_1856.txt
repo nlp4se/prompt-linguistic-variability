@@ -1,0 +1,1 @@
+A traceability link is mediated between a high-level requirement (HLR) and a low-level requirement (LLR) by a clear connection. || No traceability link is mediated between an HLR and an LLR in the absence of a clear connection.

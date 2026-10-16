@@ -1,0 +1,1 @@
+A traceability link connects an HLR and an LLR if a semantic relationship is established between them as development artifacts. || No traceability link connects an HLR and an LLR if no semantic relationship is established between them as development artifacts.

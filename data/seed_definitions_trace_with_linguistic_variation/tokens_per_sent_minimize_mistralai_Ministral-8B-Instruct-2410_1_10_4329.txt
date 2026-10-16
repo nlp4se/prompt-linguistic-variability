@@ -1,0 +1,1 @@
+A traceability link exists between HLR and LLR if they are connected, with HLR as source and LLR as target. || No link exists if no connection is defined between HLR (source) and LLR (target).

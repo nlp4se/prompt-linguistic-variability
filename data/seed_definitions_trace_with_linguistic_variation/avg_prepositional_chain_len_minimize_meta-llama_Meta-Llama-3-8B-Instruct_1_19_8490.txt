@@ -1,0 +1,1 @@
+A traceability link is formed from an HLR to an LLR when the LLR is a decomposed lower-level system component of the HLR, creating a parent-child relationship with the HLR as the parent and the LLR as the child. || A traceability link does not exist from an HLR to an LLR if the LLR is not a lower-level component of the HLR, and no parent-child relationship exists.

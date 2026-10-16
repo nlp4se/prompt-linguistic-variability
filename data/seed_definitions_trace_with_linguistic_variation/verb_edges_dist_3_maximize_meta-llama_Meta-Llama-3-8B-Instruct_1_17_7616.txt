@@ -1,0 +1,1 @@
+The system establishes a traceability link between a high-level requirement (HLR) and a low-level requirement (LLR) when the LLR must align with the HLR during system development. || The system omits a traceability link between an HLR and an LLR when the LLR does not require alignment with the HLR during system development.

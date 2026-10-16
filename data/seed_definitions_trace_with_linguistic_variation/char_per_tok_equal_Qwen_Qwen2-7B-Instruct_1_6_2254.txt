@@ -1,0 +1,1 @@
+A traceability link is formed between a high-level requirement (HLR) and a low-level requirement (LLR) if there exists a definable relationship between these two logical components. || Conversely, such a link is not formed when no discernible relationship can be identified between the HLR and LLR.

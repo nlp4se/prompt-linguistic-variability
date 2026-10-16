@@ -1,0 +1,1 @@
+A traceability link exists when an LLR must stay aligned with an HLR as the system evolves. || No traceability link exists when an LLR doesn't need to align with an HLR as the system evolves.

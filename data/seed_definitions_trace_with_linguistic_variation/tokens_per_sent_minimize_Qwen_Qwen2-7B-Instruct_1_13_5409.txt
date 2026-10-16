@@ -1,0 +1,1 @@
+A link exists between HLR and LLR when they share a semantic connection. || No link exists if no semantic connection is present.

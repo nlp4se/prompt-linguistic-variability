@@ -1,0 +1,1 @@
+A traceability link is formed between a high-level need (HLR) and a low-level need (LLR) when a direct link exists between the two elements. || No traceability link is formed between an HLR and an LLR when no direct link exists between the two elements.

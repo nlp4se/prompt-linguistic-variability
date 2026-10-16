@@ -1,0 +1,1 @@
+A trace link exists between an HLR and an LLR when they form a trace: a triplet made up of the HLR as the source, the LLR as the target, and the link joining them. || No link exists if a trace can’t be formed—no link joins the HLR (source) with the LLR (target).

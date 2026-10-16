@@ -1,0 +1,1 @@
+A traceability link exists between HLRs and LLRs when the LLR is a subordinate component from the HLR's breakdown, creating a parent-child link with the HLR as parent and LLR as child. || No traceability link exists between HLRs and LLRs if the LLR is not a component from the HLR's breakdown and no parent-child link exists.

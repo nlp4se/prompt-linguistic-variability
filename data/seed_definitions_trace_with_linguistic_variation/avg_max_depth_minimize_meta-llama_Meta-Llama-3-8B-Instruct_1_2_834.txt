@@ -1,0 +1,1 @@
+A high-level requirement (HLR) and a low-level requirement (LLR) are traceably linked if following the HLR’s development path leads to the LLR, or if retracing the LLR to its origin reveals the HLR. || An HLR and an LLR lack traceability if following the HLR’s development does not reach the LLR, and retracing the LLR’s origin does not link to the HLR.

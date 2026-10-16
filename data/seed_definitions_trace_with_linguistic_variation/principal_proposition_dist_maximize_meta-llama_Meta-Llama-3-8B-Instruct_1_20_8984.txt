@@ -1,0 +1,1 @@
+If a low-level requirement (LLR) decomposes a high-level requirement (HLR), a traceability link is created, with the HLR as the parent and the LLR as the child in a hierarchical structure. || If an LLR does not decompose an HLR and does not form a parent-child hierarchy with it, a traceability link between the two requirements is not established.

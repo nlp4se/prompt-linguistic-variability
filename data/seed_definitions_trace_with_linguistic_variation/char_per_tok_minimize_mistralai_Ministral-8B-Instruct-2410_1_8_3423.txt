@@ -1,0 +1,1 @@
+A trace link exists between HLR and LLR if LLR is on HLR's downward path or HLR is on LLR's upward path in the hierarchy. || No link exists if LLR isn't on any HLR's downward path and HLR isn't on any LLR's upward path.

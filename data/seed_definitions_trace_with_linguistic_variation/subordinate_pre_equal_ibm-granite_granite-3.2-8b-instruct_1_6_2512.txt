@@ -1,0 +1,1 @@
+When a discernible association is identifiable between the two logical entities, a traceability link is present between a high-level requirement (HLR) and a low-level requirement (LLR). || When no discernible association is identifiable between the two logical entities, there is no traceability link between an HLR and an LLR.

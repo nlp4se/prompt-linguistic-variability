@@ -1,0 +1,1 @@
+A link exists between HLR and LLR if LLR follows HLR's downward path or HLR follows LLR's upward path. || No link exists if LLR isn't on HLR's downward path and HLR isn't on LLR's upward path.

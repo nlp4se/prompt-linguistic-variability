@@ -1,0 +1,1 @@
+Tracing a high-level requirement (HLR) forward through development and specification leads to a low-level requirement (LLR), or tracing the LLR backward to its source leads to the HLR. || Tracing the HLR forward through development does not lead to the LLR, and tracing the LLR backward to its source does not lead to the HLR.

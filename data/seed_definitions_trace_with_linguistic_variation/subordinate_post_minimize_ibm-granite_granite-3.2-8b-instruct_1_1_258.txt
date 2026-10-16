@@ -1,0 +1,1 @@
+An HLR and an LLR share a traceability link if either the HLR's development forward yields the LLR or the LLR's source traces back to the HLR. || An HLR and an LLR lack a traceability link if neither the HLR's development forward yields the LLR nor the LLR's source traces back to the HLR.

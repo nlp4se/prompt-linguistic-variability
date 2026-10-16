@@ -1,0 +1,1 @@
+An HLR and LLR are linked if the HLR's development leads to the LLR, or the LLR's origin traces to the HLR. || No link exists if the HLR's development does not reach the LLR, and the LLR's origin does not trace to the HLR.

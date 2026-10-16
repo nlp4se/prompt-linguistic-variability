@@ -1,0 +1,1 @@
+A traceability link exists when a defined association connects an HLR (as the source artifact) to an LLR (as the target artifact). || If no defined association exists between an HLR (source artifact) and an LLR (target artifact), there is no traceability link.

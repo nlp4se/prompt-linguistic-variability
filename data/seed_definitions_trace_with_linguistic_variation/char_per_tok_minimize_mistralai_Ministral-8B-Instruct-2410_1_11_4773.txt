@@ -1,0 +1,1 @@
+A trace link exists between a high-level requirement (HLR) and a low-level requirement (LLR) if they form a trace: a set with the HLR as source artifact, the LLR as target artifact, and the link. || No trace link exists between an HLR and an LLR if no such trace can form—no link connects the HLR (source) to the LLR (target).

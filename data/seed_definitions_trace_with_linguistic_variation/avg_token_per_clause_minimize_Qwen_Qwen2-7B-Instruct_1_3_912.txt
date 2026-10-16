@@ -1,0 +1,1 @@
+A traceability link exists between HLR and LLR if they have a predecessor-successor or master-subordinate relationship as development process outputs. || No such link exists if no such relationship exists in the development process outputs.

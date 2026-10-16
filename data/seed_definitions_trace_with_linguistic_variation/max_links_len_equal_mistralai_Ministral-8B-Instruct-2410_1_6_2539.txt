@@ -1,0 +1,1 @@
+Traceability exists between a high-level requirement (HLR) and a low-level requirement (LLR) when a clear relationship between the two logical entities is present. || Traceability does not exist between an HLR and an LLR when a clear relationship between the two logical entities is absent.

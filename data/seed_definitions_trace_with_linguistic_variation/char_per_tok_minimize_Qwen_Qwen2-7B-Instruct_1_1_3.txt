@@ -1,0 +1,1 @@
+There's a trace link from a high-level req (HLR) to a low-level req (LLR) if tracing HLR forward through dev leads to LLR, or tracing LLR back to its source leads to HLR. || No trace link exists between HLR and LLR if tracing HLR forward doesn't reach LLR and tracing LLR back doesn't reach HLR.

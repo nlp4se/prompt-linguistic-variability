@@ -1,0 +1,1 @@
+A traceability link exists between a high-level requirement (HLR) and a low-level requirement (LLR) when the LLR is in the HLR’s forward path (design, code, tests), the HLR is in the LLR’s backward path, or they are interdependent. || No link exists when the LLR is not in the HLR’s forward path, the HLR is not in the LLR’s backward path, and they are not interdependent.

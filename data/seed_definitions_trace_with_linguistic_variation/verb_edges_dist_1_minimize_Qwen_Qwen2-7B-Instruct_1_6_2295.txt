@@ -1,0 +1,1 @@
+A clear connection establishes a traceability link between a high-level requirement (HLR) and a low-level requirement (LLR) when it can be determined between the two logical entities. || A clear connection does not establish a traceability link between an HLR and an LLR when it cannot be determined between the two logical entities.

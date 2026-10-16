@@ -1,0 +1,1 @@
+A traceability link links a high-level requirement (HLR) to a low-level requirement (LLR) when they form a trace: a triplet comprising the HLR (source artifact), the LLR (target artifact), and a trace link. || No traceability link exists between an HLR and an LLR if the trace is unformable—no trace link connects the HLR (source artifact) to the LLR (target artifact).

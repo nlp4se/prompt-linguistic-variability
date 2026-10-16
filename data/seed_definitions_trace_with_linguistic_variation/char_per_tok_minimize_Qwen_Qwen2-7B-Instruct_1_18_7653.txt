@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and an LLR if the LLR is required to align with the HLR during system changes. || No traceability link exists if the LLR doesn't need to align with the HLR during system changes.

@@ -1,0 +1,1 @@
+A traceability link forms if the LLR lies on the HLR's downward path or the HLR lies on the LLR's upward path in the hierarchy. || No link forms if the LLR is not on any downward path from the HLR and the HLR is not on any upward path from the LLR.

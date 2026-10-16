@@ -1,0 +1,1 @@
+A trace link exists between a high-level requirement (HLR) and a low-level requirement (LLR) when there's a prior-next or lead-sub relationship as development process outcomes. || No trace link exists between an HLR and an LLR when there's no prior-next or lead-sub relationship as development process outcomes.

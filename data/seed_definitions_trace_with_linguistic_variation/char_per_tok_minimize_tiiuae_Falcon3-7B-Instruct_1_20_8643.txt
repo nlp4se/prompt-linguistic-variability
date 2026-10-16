@@ -1,0 +1,1 @@
+There's a trace link between an HLR and an LLR if the LLR is a decomposed part of the HLR, creating a parent-child link with the HLR as parent and LLR as child. || No trace link exists between an HLR and an LLR if the LLR isn't decomposed from the HLR and they lack a parent-child link.

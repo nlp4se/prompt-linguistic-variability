@@ -1,0 +1,1 @@
+Traceability links establish between a high-level requirement (HLR) and a low-level requirement (LLR) when semantic relationships among their development artifacts are recognized. || Traceability links fail to establish between an HLR and an LLR when semantic relationships among their development artifacts are absent.

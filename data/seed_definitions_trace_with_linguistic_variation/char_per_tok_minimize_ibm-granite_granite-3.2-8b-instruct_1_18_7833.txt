@@ -1,0 +1,1 @@
+A traceability link is created between an HLR and an LLR if the LLR is a component that needs to stay aligned with the HLR as the system evolves. || No traceability link is created between an HLR and an LLR if the LLR is not a component that needs to stay aligned with the HLR as the system evolves.

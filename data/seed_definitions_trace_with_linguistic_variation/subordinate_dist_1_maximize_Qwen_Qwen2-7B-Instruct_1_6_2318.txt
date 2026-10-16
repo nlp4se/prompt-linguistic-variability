@@ -1,0 +1,1 @@
+When a clear connection can be determined between a high-level requirement (HLR) and a low-level requirement (LLR), a traceability link is established between the two logical entities. || When there is no clear connection that can be determined between an HLR and an LLR, a traceability link is not established between the two logical entities.

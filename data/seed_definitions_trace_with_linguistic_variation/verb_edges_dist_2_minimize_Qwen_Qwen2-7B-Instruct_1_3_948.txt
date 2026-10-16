@@ -1,0 +1,1 @@
+A traceability link connects a high-level requirement (HLR) and a low-level requirement (LLR) if they share a predecessor-successor or master-subordinate relationship as development process products. || A traceability link does not connect an HLR and an LLR if they lack such a predecessor-successor or master-subordinate relationship as development process products.

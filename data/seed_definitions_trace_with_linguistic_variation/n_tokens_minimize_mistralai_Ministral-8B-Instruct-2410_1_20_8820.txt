@@ -1,0 +1,1 @@
+A traceability link exists between an HLR and LLR when the LLR is derived from the HLR, forming a parent-child relationship (HLR as parent, LLR as child). || No link exists when the LLR isn't derived from the HLR, and no parent-child relationship is maintained.
