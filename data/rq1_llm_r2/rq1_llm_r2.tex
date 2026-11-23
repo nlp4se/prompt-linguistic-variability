@@ -1,0 +1,38 @@
+\begin{table}[t]
+\centering
+\caption{Per-LLM regression performance ($R^2$) of all models across quality targets for both tasks. Best values per task, target and LLM are \textbf{bold}. Models use the hyperparameters tuned on the pooled data; $<-1$ marks LSVM fits whose $\epsilon$-insensitive margin exceeds the variance of a near-constant per-LLM target.}
+\label{tab:rq1-llm-results}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{l l rrrrr rrrrr}
+\toprule
+& & \multicolumn{5}{c}{\textbf{Requirements Classification}} & \multicolumn{5}{c}{\textbf{Requirements Traceability}} \\
+\cmidrule(lr){3-7}\cmidrule(lr){8-12}
+\textbf{Target} & \textbf{LLM} & DT & LSVM & MLP & GB & RF & DT & LSVM & MLP & GB & RF \\
+\midrule
+\multirow{5}{*}{Avg\_F1} & Qwen2 & .366 & .351 & .400 & .578 & \textbf{.581} & .545 & .622 & .681 & \textbf{.751} & .749 \\
+ & Granite-3.2 & .055 & $-$.126 & .168 & \textbf{.291} & .290 & .320 & .079 & .471 & .532 & \textbf{.536} \\
+ & LLaMA-3 & .137 & .138 & .223 & .348 & \textbf{.360} & .224 & .330 & .356 & .445 & \textbf{.453} \\
+ & Ministral & .255 & .302 & .347 & \textbf{.462} & .457 & .390 & .525 & .623 & \textbf{.682} & .678 \\
+ & Falcon3 & .127 & .061 & .146 & .298 & \textbf{.300} & .245 & .361 & .471 & \textbf{.554} & .552 \\
+\midrule
+\multirow{5}{*}{Avg\_F2} & Qwen2 & .385 & .345 & .394 & .572 & \textbf{.581} & .538 & .594 & .674 & \textbf{.748} & .740 \\
+ & Granite-3.2 & .060 & $-$.073 & .167 & .289 & \textbf{.290} & .392 & $<-1$ & .550 & \textbf{.614} & .614 \\
+ & LLaMA-3 & .141 & .143 & .225 & .356 & \textbf{.361} & .219 & $-$.351 & .348 & \textbf{.442} & .440 \\
+ & Ministral & .259 & .304 & .348 & \textbf{.471} & .463 & .381 & .501 & .619 & \textbf{.681} & .675 \\
+ & Falcon3 & .126 & .064 & .144 & .300 & \textbf{.301} & .233 & $-$.994 & .491 & \textbf{.577} & .568 \\
+\midrule
+\multirow{5}{*}{Avg\_Precision} & Qwen2 & .394 & .385 & .410 & .598 & \textbf{.603} & .003 & .060 & .086 & .166 & \textbf{.184} \\
+ & Granite-3.2 & .018 & .138 & .159 & .263 & \textbf{.278} & .151 & .136 & .157 & .201 & \textbf{.222} \\
+ & LLaMA-3 & .033 & .161 & .212 & .314 & \textbf{.332} & $-$.191 & \textbf{$-$.122} & $-$.211 & $-$.291 & $-$.127 \\
+ & Ministral & $-$.021 & .182 & .205 & .312 & \textbf{.328} & $-$.012 & .044 & .018 & .045 & \textbf{.074} \\
+ & Falcon3 & $-$.042 & .139 & .176 & .311 & \textbf{.312} & .325 & .379 & .402 & .450 & \textbf{.452} \\
+\midrule
+\multirow{5}{*}{Avg\_Recall} & Qwen2 & .393 & .342 & .396 & .575 & \textbf{.583} & .534 & .594 & .672 & .736 & \textbf{.737} \\
+ & Granite-3.2 & .061 & $-$.146 & .170 & .286 & \textbf{.291} & .421 & $<-1$ & .583 & .623 & \textbf{.643} \\
+ & LLaMA-3 & .137 & .133 & .222 & .352 & \textbf{.361} & .218 & $<-1$ & .345 & .425 & \textbf{.437} \\
+ & Ministral & .260 & .270 & .350 & \textbf{.468} & .460 & .379 & .495 & .618 & .671 & \textbf{.673} \\
+ & Falcon3 & .129 & .046 & .153 & .301 & \textbf{.302} & .232 & $-$.589 & .492 & .557 & \textbf{.569} \\
+\bottomrule
+\end{tabular}
+\end{table}

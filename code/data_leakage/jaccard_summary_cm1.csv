@@ -1,0 +1,6 @@
+Model,CM1,Promise,SecReq
+Falcon3-7B,0.202,0.159,0.122
+Granite-8B,0.236,0.137,0.126
+Llama-3-8B,0.239,0.117,0.132
+Ministral-8B,0.287,0.17,0.16
+Qwen2-7B,0.192,0.105,0.105

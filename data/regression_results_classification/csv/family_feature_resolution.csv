@@ -1,0 +1,10 @@
+family,raw_features,resolved_features,missing_features,resolved_ratio
+SyntacticDep,37,30,7,0.8108108108108109
+POS,33,18,15,0.5454545454545454
+VerbInflection,14,13,1,0.9285714285714286
+TreeStructure,9,9,0,1.0
+VerbPredicate,9,9,0,1.0
+Subord,8,8,0,1.0
+RawText,4,4,0,1.0
+Order,4,4,0,1.0
+Vocabulary,6,2,4,0.3333333333333333

@@ -1,0 +1,130 @@
+══ comparison ══  (plots → /home/alessio/Documents/experiments/ProLiCRE/prolicre-results-new/plots/comparison)
+
+RF R² per target:
+task           classification  traceability
+target_label                               
+Avg F1                  0.418         0.207
+Avg F2                  0.413         0.208
+Avg Precision           0.377         0.147
+Avg Recall              0.410         0.207
+
+Family split, Avg F1 R² (q):
+task            classification  traceability  classification_q  traceability_q
+subset                                                                        
+ALL_FEATURES             0.418         0.207             0.002           0.003
+RawText                  0.003        -0.120             0.002           1.000
+Vocabulary               0.001        -0.010             0.002           0.697
+POS                      0.331         0.165             0.002           0.003
+VerbInflection           0.024         0.019             0.002           0.003
+VerbPredicate           -0.005        -0.021             0.002           0.003
+TreeStructure            0.210         0.064             0.002           0.003
+Order                    0.004        -0.004             0.002           0.168
+SyntacticDep             0.375         0.180             0.002           0.003
+Subord                   0.000        -0.004             0.002           0.003
+
+Shared features: 113;  only class: ['aux_mood_dist_Imp', 'dep_dist_list'];  only trace: ['aux_form_dist_Part', 'aux_tense_dist_Past', 'dep_dist_expl', 'dep_dist_nmod:npmod', 'prep_dist_5']
+Spearman ρ F1 ranks between tasks: 0.674 (p=2.8e-16)
+Spearman ρ overall consensus ranks: 0.704
+Top-20 overlap (F1): 8 -> ['char_per_tok', 'dep_dist_amod', 'dep_dist_cc', 'dep_dist_compound', 'dep_dist_nmod', 'dep_dist_obj', 'dep_dist_obl', 'upos_dist_CCONJ']
+
+Top-15 by task (F1):
+                          rank_tr direction_tr  rank_cls direction_cls
+feature                                                               
+upos_dist_DET                 1.0     positive      24.0      positive
+dep_dist_det                  2.0     positive      26.0      positive
+upos_dist_PART                3.0     negative      29.0      positive
+aux_num_pers_dist_Sing+3      4.0     positive      93.0      positive
+char_per_tok                  5.0     negative       2.0      negative
+dep_dist_mark                 6.0     positive      37.0      positive
+aux_num_pers_dist_+           7.0     negative      84.0      positive
+dep_dist_compound             8.0     negative       1.0      negative
+upos_dist_PRON                9.0     positive      34.0      positive
+dep_dist_obl                 10.0     positive      20.0      negative
+dep_dist_aux                 11.0     negative      56.0      positive
+upos_dist_CCONJ              12.0     positive       5.0      negative
+dep_dist_obj                 13.0     negative      18.0      positive
+dep_dist_cc                  14.0     positive       6.0      negative
+dep_dist_advmod              15.0     negative      74.0      positive
+                    rank_cls direction_cls  rank_tr direction_tr
+feature                                                         
+dep_dist_compound        1.0      negative      8.0     negative
+char_per_tok             2.0      negative      5.0     negative
+dep_dist_conj            3.0      negative     28.0     negative
+avg_links_len            4.0      negative     29.0     negative
+upos_dist_CCONJ          5.0      negative     12.0     positive
+dep_dist_cc              6.0      negative     14.0     positive
+upos_dist_PUNCT          7.0      negative     26.0     negative
+upos_dist_ADJ            8.0      positive     24.0     negative
+upos_dist_NOUN           9.0      negative     21.0     negative
+dep_dist_amod           10.0      positive     17.0     positive
+n_tokens                11.0      negative     61.0     negative
+dep_dist_punct          12.0      negative     25.0     negative
+upos_dist_SYM           13.0      positive     63.0     positive
+lexical_density         14.0      negative     32.0     negative
+dep_dist_discourse      15.0      positive     58.0     positive
+
+Group importance (F1):
+                     mean_imp                     sum_imp                   mean_rank             
+task           Classification Traceability Classification Traceability Classification Traceability
+group                                                                                             
+RawText                 0.062        0.021          0.247        0.083         29.750       58.250
+Vocabulary              0.000        0.000          0.000        0.001         97.000       96.000
+POS                     0.027        0.034          0.483        0.614         42.611       35.083
+VerbInflection          0.004        0.012          0.067        0.227         74.111       69.526
+VerbPredicate           0.010        0.015          0.098        0.154         48.800       52.900
+TreeStructure           0.019        0.011          0.214        0.137         54.545       66.458
+Order                   0.001        0.003          0.004        0.010         87.250       88.500
+SyntacticDep            0.026        0.022          0.998        0.847         55.500       53.026
+Subord                  0.004        0.002          0.045        0.022         71.000       89.500
+
+Profile means/std:
+task              classification        traceability       
+                            mean    std         mean    std
+n_tokens                   56.92  20.09        81.86  21.16
+char_per_tok                7.90   0.64         4.81   0.43
+dep_dist_compound           8.85   4.30         9.82   3.22
+dep_dist_conj              18.19   4.65         4.69   1.72
+upos_dist_CCONJ             5.10   1.46         4.15   1.29
+upos_dist_NOUN             42.09   4.81        30.71   3.61
+upos_dist_ADJ               7.91   2.74         3.87   2.65
+upos_dist_DET               1.86   2.56        17.23   2.76
+upos_dist_PART              0.91   1.27         2.24   2.11
+upos_dist_SCONJ             0.86   1.25         1.56   1.62
+dep_dist_mark               1.29   1.57         2.89   1.22
+lexical_density             0.78   0.07         0.53   0.04
+
+Direction flips (top-25 in either task):
+                     rank_cls direction_cls  rank_tr direction_tr  spearman_rho_cls  spearman_rho_tr
+feature                                                                                             
+upos_dist_PART           29.0      positive      3.0     negative             0.086           -0.070
+aux_num_pers_dist_+      84.0      positive      7.0     negative             0.071           -0.072
+dep_dist_obl             20.0      negative     10.0     positive            -0.008            0.049
+dep_dist_aux             56.0      positive     11.0     negative             0.096           -0.051
+upos_dist_CCONJ           5.0      negative     12.0     positive            -0.030            0.004
+dep_dist_obj             18.0      positive     13.0     negative             0.057           -0.010
+dep_dist_cc               6.0      negative     14.0     positive            -0.030            0.004
+dep_dist_advmod          74.0      positive     15.0     negative             0.022           -0.053
+dep_dist_nmod            19.0      positive     16.0     negative             0.052           -0.022
+upos_dist_AUX            59.0      positive     18.0     negative             0.079           -0.031
+upos_dist_PROPN         107.0      negative     19.0     positive            -0.015            0.020
+avg_verb_edges           31.0      positive     20.0     negative             0.028           -0.017
+dep_dist_nmod:poss       48.0      positive     23.0     negative             0.043           -0.047
+upos_dist_ADJ             8.0      positive     24.0     negative             0.039           -0.019
+
+Traceability features whose direction differs across perf metrics: 66
+target                   Average_F1 Average_F2 Avg_Precision Avg_Recall
+feature                                                                
+aux_num_pers_dist_+        negative   negative      positive   negative
+aux_num_pers_dist_Sing+3   positive   positive      negative   positive
+char_per_tok               negative   negative      positive   negative
+dep_dist_aux               negative   negative      positive   negative
+dep_dist_cc                positive   positive      negative   positive
+dep_dist_det               positive   positive      negative   positive
+dep_dist_nmod              negative   negative      positive   negative
+dep_dist_obj               negative   negative      positive   negative
+dep_dist_obl               positive   positive      negative   positive
+upos_dist_AUX              negative   negative      positive   negative
+upos_dist_CCONJ            positive   positive      negative   positive
+upos_dist_DET              positive   positive      negative   positive
+upos_dist_PRON             positive   positive      negative   positive
+upos_dist_PROPN            positive   positive      negative   positive
