@@ -1,6 +1,6 @@
-# Anonymous replication package
+# Replication package
 
-Replication materials for the study **“Predicting LLM Performance from Prompt Linguistic Features: An Empirical Study in Requirements Engineering”** (anonymous submission).
+Replication materials for the study **“Predicting LLM Performance from Prompt Linguistic Features: An Empirical Study in Requirements Engineering”**.
 
 The package supports reproduction of the two-stage methodology for two requirements engineering tasks, binary requirements classification (PROMISE-NFR) and requirements traceability (CM1): **(Stage 1)** controlled linguistic paraphrasing and variability validation, and **(Stage 2)** LLM evaluation, regression-based prediction, and feature-importance analysis.
 
