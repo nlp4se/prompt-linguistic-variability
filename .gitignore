@@ -8,3 +8,4 @@ paper/
 data/profiling_ud_upload/
 
 .shareddata/
+__pycache__/

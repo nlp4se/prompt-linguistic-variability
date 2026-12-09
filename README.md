@@ -2,21 +2,26 @@
 
 Replication materials for the study **“Predicting LLM Performance from Prompt Linguistic Features: An Empirical Study in Requirements Engineering”** (anonymous submission).
 
-The package supports reproduction of the two-stage methodology: **(Stage 1)** controlled linguistic paraphrasing and variability validation, and **(Stage 2)** LLM evaluation, regression-based prediction, and feature-importance analysis for binary requirements classification on PROMISE-NFR.
+The package supports reproduction of the two-stage methodology for two requirements engineering tasks, binary requirements classification (PROMISE-NFR) and requirements traceability (CM1): **(Stage 1)** controlled linguistic paraphrasing and variability validation, and **(Stage 2)** LLM evaluation, regression-based prediction, and feature-importance analysis.
 
 ## Study at a glance
 
+| Item | Requirements classification | Requirements traceability |
+|------|-----------------------------|---------------------------|
+| **Task** | Functional vs. Non-functional | Link vs. No-link between a high-level (HLR) and a low-level requirement (LLR) |
+| **Benchmark** | PROMISE-NFR (`data/PROMISE.txt`, 625 requirements) | CM1 (`data/CM1/`, 22 HLR × 53 LLR, 45 links); 645 evaluated pairs (`data/CM1_stratified_subset.csv`) |
+| **Seed prompts** | 100 few-shot definition pairs (`data/seed_definitions.csv`) | 100 definition pairs from 10 literature sources (`data/seed_definitions_trace.csv`) |
+| **Controlled variants** | 9,000 (100 seeds × 30 metrics × 3 targets) | 9,000 (same design) |
+
+Common to both tasks:
+
 | Item | Description |
 |------|-------------|
-| **Task** | Binary requirements classification (Functional vs. Non-functional) |
-| **Benchmark** | PROMISE-NFR (`data/PROMISE.txt`, 625 requirements) |
-| **Seed prompts** | 100 few-shot definition pairs (`data/seed_definitions.csv`) |
-| **Controlled variants** | 9,000 paraphrases (100 seeds × 30 linguistic metrics × 3 targets: minimize / equal / maximize) |
 | **Linguistic features** | 124 Profiling-UD descriptors per prompt |
-| **Evaluated LLMs** | Qwen2-7B, Falcon3-7B, Granite-3.2-8B, Ministral-8B, Llama-3-8B (Stage 2 classification) |
+| **Evaluated LLMs** | Qwen2-7B, Falcon3-7B, Granite-3.2-8B, Ministral-8B, Llama-3-8B |
 | **Targets (RQ1)** | `Avg_Precision`, `Avg_Recall`, `Average_F1`, `Average_F2` |
 | **Models (RQ1)** | Decision Tree, Linear SVM, Random Forest, Gradient Boosting, MLP |
-| **Analysis** | 10-fold stratified CV; permutation test on \(R^2\); permutation (and MLP SHAP) feature importance |
+| **Analysis** | 10-fold stratified CV; permutation test on \(R^2\); permutation feature importance |
 
 ## Repository layout
 
@@ -25,13 +30,22 @@ The package supports reproduction of the two-stage methodology: **(Stage 1)** co
 ├── README.md
 ├── LICENSE.txt
 ├── code/
+│   ├── 00b_expand_trace_seeds.ipynb       # Traceability: 10 source definitions -> 100 seeds
 │   ├── 01_linguistic_variation.ipynb      # Stage 1: controlled paraphrasing (Ollama)
 │   ├── 02_linguistic_profiling.ipynb      # Stage 1: export texts for Profiling-UD
 │   ├── 02b_process_linguistic_profiling_files.ipynb  # Post-process Profiling-UD output
 │   ├── 03_variability_analysis.ipynb      # Stage 1: variability boxplots & summary
+│   ├── 03b_variability_comparison.ipynb   # Stage 1: variability figures for both tasks
 │   ├── 04_requirements_classification.ipynb  # Stage 2: LLM classification on PROMISE
-│   ├── 05_regression_modelling.ipynb      # Stage 2: regression & importance (RQ1–RQ2)
-│   ├── prompts.py                         # Classification prompt templates
+│   ├── 04_traceability_classification.ipynb  # Stage 2: LLM trace link recovery on CM1
+│   ├── 05_regression_modelling.ipynb      # Stage 2: regression & importance (RQ1–RQ2), both tasks
+│   ├── 06_guideline_examples.ipynb        # Examples for the Discussion guidelines
+│   ├── rq1_llm_r2_table.py                # Per-LLM R2 table, both tasks
+│   ├── run_traceability_stage2.sh         # Traceability Stage 2 (resumable)
+│   ├── run_traceability_regression.sh     # Traceability 02b -> 03 -> 05
+│   ├── check_traceability_progress.py     # Progress of the traceability Stage 2 run
+│   ├── requirements_traceability.txt      # Python dependencies for traceability Stage 2
+│   ├── prompts.py                         # Classification and traceability prompt templates
 │   └── data_leakage/                      # Pre-training leakage check, PROMISE-NFR and CM1 (Threats to Validity)
 │       ├── DataLeakage.ipynb              # Main notebook (preferred)
 │       ├── DataLeakage_CM1.ipynb          # Same check on the CM1 traceability artefacts
@@ -54,10 +68,25 @@ The package supports reproduction of the two-stage methodology: **(Stage 1)** co
     ├── linguistic_profile.csv             # Raw Profiling-UD export (tab-separated)
     ├── linguistic_profile_f.csv           # Merged profiles for all variants (9,000 rows)
     ├── seed_definitions/                  # Per-variant `.txt` files for Profiling-UD (regenerate with `02`)
-    └── linguistic_variation_analysis/     # Stage 1 figures and `summary_statistics.csv`
+    ├── linguistic_variation_analysis/     # Stage 1 figures and `summary_statistics.csv`
+    ├── CM1/                               # Traceability benchmark (artefacts and answer set)
+    ├── CM1_stratified_subset.csv          # 645 evaluated pairs with No-link weights
+    ├── seed_definitions_trace_sources.csv # 10 literature-sourced Link / No-link definitions
+    ├── seed_definitions_trace.csv         # 100 traceability seed definition pairs
+    ├── seed_definitions_trace_with_linguistic_variation.csv  # 9,000 traceability variants + metrics
+    ├── trace_predictions_per_pair.csv.gz  # Per-pair traceability answers
+    ├── linguistic_profile_trace*.csv, seed_linguistic_profile_trace*.csv  # Traceability profiles
+    ├── seed_linguistic_profile_classification_100.csv  # Profiles of the 100 classification seeds
+    ├── linguistic_variation_analysis_traceability/  # Traceability Stage 1 figures
+    ├── linguistic_variation_comparison/   # Variability figures for both tasks
+    ├── regression_results_classification/ # Rerun of 05 for classification
+    ├── regression_results_traceability/   # 05 for traceability
+    ├── rq1_llm_r2/                        # Per-LLM R2 table (RQ1)
+    ├── rq2_feature_analysis/              # Feature-importance figures (RQ2)
+    └── guideline_examples/                # Discussion guideline examples
 ```
 
-Paper figures under `figures/` are not bundled here; notebook `03` regenerates variability plots into `data/linguistic_variation_analysis/`.
+Paper figures are not bundled as such. Notebooks `03` and `03b` regenerate the variability plots, and `data/rq2_feature_analysis/` holds the RQ2 figures.
 
 ## Software requirements
 
@@ -100,8 +129,6 @@ Run notebooks **in order** from the `code/` directory. Each notebook’s paramet
 - **Classification** (`04`): Uses prompts in `prompts.py` (adapted from Zadenoori et al.). Each row of `seed_definitions_with_linguistic_variation.csv` supplies class definitions; the notebook scores all PROMISE items and writes precision/recall/F1/F2 columns incrementally.
 - **Regression** (`05`): Merges on `Variation_Metric`/`Metric`, `Variation_Range`/`Metric_Range`, `LLM`, `Run`, `Iteration`. Trains regressors with features \(X \in \mathbb{R}^{124}\) and targets \(y \in \{\text{F1}, \text{F2}, P, R\}\). Produces cross-validated \(R^2\), MAE, RMSE, permutation significance, family-subset analysis, and importance rankings for RQ2.
 
-**Note:** Some cells in `05` reference absolute paths from the authors’ machine for saved tuning parameters and figure exports. Update `SAVED_TUNING_PARAMS_PATH` and `out_dir` if you re-run those optional cells.
-
 ## Reproducing without re-running heavy steps
 
 The package includes **precomputed artifacts** for analysis-focused replication:
@@ -111,8 +138,10 @@ The package includes **precomputed artifacts** for analysis-focused replication:
 | `seed_definitions_with_linguistic_variation.csv` | 9,000 | `03`, `04`, `05` |
 | `linguistic_profile_f.csv` | 9,000 | `03`, `05` |
 | `linguistic_variation_analysis/` | — | Paper Fig. linguistic variability |
+| `seed_definitions_trace_with_linguistic_variation.csv` | 9,000 | `04_traceability`, `05` (traceability) |
+| `linguistic_profile_trace_f.csv` | 9,000 | `03`, `05` (traceability) |
 
-To **reproduce RQ1/RQ2 analyses only**, run `05_regression_modelling.ipynb` after verifying the two CSV files above are present (skip `01`, `02`, Profiling-UD, and `04` if correctness columns are already filled).
+To **reproduce RQ1/RQ2 analyses only**, run `05_regression_modelling.ipynb` after verifying the two CSV files above are present (for traceability, `bash code/run_traceability_regression.sh`) (skip `01`, `02`, Profiling-UD, and `04` if correctness columns are already filled).
 
 To **reproduce variability results only**, run `03_variability_analysis.ipynb` (requires `linguistic_profile_f.csv` and `seed_linguistic_profile_f.csv`).
 
@@ -134,8 +163,8 @@ CSV encodings: `seed_definitions.csv` is **semicolon-separated, Windows-1252**; 
 
 ## Research questions mapped to outputs
 
-- **RQ1 (predictive feasibility):** `05` — CV \(R^2\), MAE, RMSE per model and target; permutation \(q\)-values; family-subset \(R^2\) (paper Table family contribution).
-- **RQ2 (predictor relevance):** `05` — permutation importance rankings; optional cross-LLM and group-level plots. `03` — metric-level controllability table for the generation stage.
+- **RQ1 (predictive feasibility):** `05` — CV \(R^2\), MAE, RMSE per model and target; permutation \(q\)-values; family-subset \(R^2\) (paper Table family contribution). `rq1_llm_r2_table.py` — per-LLM \(R^2\) for both tasks.
+- **RQ2 (predictor relevance):** `05` — permutation importance rankings per task and LLM; figures in `data/rq2_feature_analysis/`. `03`/`03b` — metric-level controllability for the generation stage.
 
 ## Data formats
 
@@ -143,13 +172,13 @@ CSV encodings: `seed_definitions.csv` is **semicolon-separated, Windows-1252**; 
 - **`linguistic_profile_f.csv`:** Profiling-UD features plus keys `Metric`, `Metric_Range`, `LLM`, `Run`, `Iteration`, `Filename`.
 - **`PROMISE.txt`:** Three columns — class (`FR` / `NFR`), requirement text, and NFR subtype (comma-separated; notebook `04` keeps the first two and maps `FR`/`NFR` to `F`/`NF`).
 
-## PROMISE-NFR data leakage check (construct validity)
+## Data leakage check (construct validity)
 
-The paper discusses a **construct-validity threat**: requirements in PROMISE-NFR may have appeared in the pre-training corpora of the evaluated LLMs, which could inflate classification performance unrelated to prompt design.
+The paper discusses a **construct-validity threat**: requirements in PROMISE-NFR and CM1 may have appeared in the pre-training corpora of the evaluated LLMs, which could inflate performance unrelated to prompt design.
 
 To mitigate this concern, we ran an **additional leakage check** (reported in *Threats to Validity*). For each requirement, we kept only the **first half** of the text, prompted each of the five Stage-2 LLMs to **continue** the requirement naturally, and compared the generated continuation with the **held-out second half** using **Jaccard similarity** on character n-grams (2–4). High similarity would suggest the model is reconstructing memorised text rather than producing a generic continuation.
 
-**Reported result (paper):** mean Jaccard scores stay **low across models**, in the interval **[0.105, 0.165]**, which argues against systematic reconstruction of hidden requirement segments.
+**Reported result (paper):** for PROMISE-NFR, mean Jaccard scores stay **low across models**, in the interval **[0.105, 0.165]**. CM1 results are described below. Both argue against systematic reconstruction of hidden requirement segments.
 
 ### Materials in `code/data_leakage/`
 
@@ -219,7 +248,7 @@ Notebooks `02`, `02b`, `03` and `05` take their paths from a papermill `paramete
 |----------|------|--------|
 | Variability figures per task and combined, controllability summary (baselines: the 100 seeds of each task) | `code/03b_variability_comparison.ipynb` | `data/linguistic_variation_comparison/` |
 | Per-LLM $R^2$ of all models, both tasks (RQ1) | `python3 code/rq1_llm_r2_table.py` | `data/rq1_llm_r2/` |
-| Feature-importance figures per task, per LLM and across tasks (RQ2) | figures produced by A. Miaschi from the `csv/` exports of `05` | `data/rq2_feature_analysis/{classification,traceability,comparison}/` |
+| Feature-importance figures per task, per LLM and across tasks (RQ2) | produced from the `csv/` exports of `05` | `data/rq2_feature_analysis/{classification,traceability,comparison}/` |
 | Illustrative examples for the Discussion guidelines | `code/06_guideline_examples.ipynb` | `data/guideline_examples/` |
 
 The same-LLM cross-task comparison (RQ2) correlates each LLM's ranking in `regression_results_{classification,traceability}/csv/llm_feature_ranking_selected_target.csv`. The paper reports the values obtained with the original classification run; the rerun in this package gives the same top-20 overlaps and Spearman $\rho$ within 0.01.
